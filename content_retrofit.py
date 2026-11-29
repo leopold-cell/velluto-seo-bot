@@ -45,7 +45,7 @@ load_dotenv(dotenv_path=os.path.join(BASE, ".env"), override=True)
 
 from ctr_optimizer import (_gsc_query, _gsc_token, fetch_page_queries,   # noqa: E402
                            STATE_PATH as CTR_STATE_PATH)
-from seo_bot import (BLOG_ID, LOCALE_LANG_NAMES, SHOP_LOCALES,           # noqa: E402
+from seo_bot import (BLOG_ID, LOCALE_LANG_NAMES, SHOP_LOCALES, TRANSLATE_LOCALES,  # noqa: E402
                      SHOPIFY_HEADERS, SHOPIFY_STORE,
                      get_translatable_digests, register_shopify_translation)
 from backfill_seo_cleanup import fetch_translations, put_body            # noqa: E402
@@ -581,7 +581,8 @@ def execute_pick(pick: dict, audit: dict, articles: list, client, products: list
         return None
     digests = get_translatable_digests(art["id"])
     native_hits = []
-    for locale in SHOP_LOCALES:
+    # only the locales we still translate into (publishing_rules.yml content.translate_locales)
+    for locale in TRANSLATE_LOCALES:
         tr = fetch_translations(art["id"], locale)
         if not tr.get("body_html"):
             continue

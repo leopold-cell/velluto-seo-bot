@@ -69,6 +69,28 @@ ARTICLE_NUM_LOG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "arti
 # DE and all other markets get locale-specific adaptations via Shopify Translate & Adapt.
 SHOP_LOCALES = ["de", "nl", "fr", "es", "it", "da", "nb", "pl", "pt-PT", "sv"]
 
+
+def _translate_locales() -> list[str]:
+    """Locales a NEW article is translated into (config content.translate_locales).
+    SHOP_LOCALES stays the full list, because existing translations in all of them still need
+    maintenance (AI label, offer expiry, link fixes); only generation is narrowed.
+    Operator decision 2026-11-29: Velluto delivers to DE/AT/CH/NL only, so German and the
+    English original are enough."""
+    try:
+        import yaml
+        rules = yaml.safe_load(open(os.path.join(
+            os.path.dirname(os.path.abspath(__file__)), "config", "publishing_rules.yml"),
+            encoding="utf-8")) or {}
+        loc = (rules.get("content") or {}).get("translate_locales")
+        if isinstance(loc, list) and loc:
+            return [l for l in loc if l in SHOP_LOCALES]
+    except Exception:
+        pass
+    return list(SHOP_LOCALES)
+
+
+TRANSLATE_LOCALES = _translate_locales()
+
 # Human-readable language name per locale (for Haiku prompts)
 LOCALE_LANG_NAMES = {
     "de":    "German",
@@ -1575,7 +1597,7 @@ def research_market_keywords(en_keyword: str, skip_volumes: bool = False,
     Graceful fallback: if DataForSEO is unavailable, falls back to Haiku-only (volume=0).
     """
     # Always include "en" for the primary article keyword, regardless of SHOP_LOCALES
-    research_locales = ["en"] + [loc for loc in SHOP_LOCALES if loc != "en"]
+    research_locales = ["en"] + [loc for loc in TRANSLATE_LOCALES if loc != "en"]
     all_locales = ["de"] + research_locales
 
     # ── Step 1: Claude Haiku — locale-native keyword selection + intent ────────
@@ -2698,7 +2720,7 @@ def publish_de_primary(kw: dict, products: list[dict], commercial: dict | None =
     except Exception as e:
         print(f"   ⚠️  Keyword research failed: {e} — using fallback")
         mkt_kws = {"de": {"keyword": keyword, "intent": "", "volume": 0}}
-        for loc in SHOP_LOCALES:
+        for loc in TRANSLATE_LOCALES:
             mkt_kws[loc] = {"keyword": keyword, "intent": "", "volume": 0}
 
     # EN keyword is the primary keyword; other locales come from market research
@@ -2830,10 +2852,10 @@ def publish_de_primary(kw: dict, products: list[dict], commercial: dict | None =
     # One Batch-API submit for all locale bodies (50% discount); per-locale live
     # calls below only run for locales the batch could not deliver.
     _all_markets = {loc: mkt_kws.get(loc, {"keyword": keyword, "intent": ""})
-                    for loc in SHOP_LOCALES}
+                    for loc in TRANSLATE_LOCALES}
     pre_bodies = batch_adapt_bodies(post, _all_markets, commercial=commercial)
 
-    for locale in SHOP_LOCALES:
+    for locale in TRANSLATE_LOCALES:
         market = _all_markets[locale]
         print(f"   Generating {locale.upper()} adaptation (kw: {market['keyword']})...")
         try:
@@ -2863,7 +2885,7 @@ def publish_de_primary(kw: dict, products: list[dict], commercial: dict | None =
         "lang":     "en",
         "phase":    kw.get("phase"),
         "tags":     post.get("tags", ""),
-        "translations": {loc: mkt_kws.get(loc, {}) for loc in SHOP_LOCALES},
+        "translations": {loc: mkt_kws.get(loc, {}) for loc in TRANSLATE_LOCALES},
     })
     json.dump(published, open(PUBLISHED_LOG, "w"), indent=2)
     print(f"   EN published: {post['title']}")
@@ -2882,10 +2904,10 @@ def readapt_all_translations(article_id: int, post: dict, commercial: dict | Non
         print(f"   ⚠️  digests failed: {e}")
         digests = {}
     kw = post.get("title", "")
-    _all_markets = {loc: {"keyword": kw, "intent": ""} for loc in SHOP_LOCALES}
+    _all_markets = {loc: {"keyword": kw, "intent": ""} for loc in TRANSLATE_LOCALES}
     pre_bodies = batch_adapt_bodies(post, _all_markets, commercial=commercial)
     done = 0
-    for locale in SHOP_LOCALES:
+    for locale in TRANSLATE_LOCALES:
         try:
             adaptation = generate_market_adaptation(post, locale, _all_markets[locale],
                                                     commercial=commercial,

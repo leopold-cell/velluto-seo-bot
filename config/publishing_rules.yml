@@ -125,3 +125,9 @@ content:
   # Weekdays with a new article, Monday=0 … Sunday=6. Default here: Mon, Wed, Fri = 3 a week.
   # Remove the line to publish daily again. daily_report.py reads the same list.
   publish_weekdays: [0, 2, 4]
+
+  # Locales a NEW article is translated into (2026-11-29). Velluto delivers to DE, AT, CH and
+  # NL only, so German (plus the English original) is enough. Existing translations stay live
+  # and are still maintained (AI label, offer expiry). Remove the line to translate into all
+  # ten locales again: de, nl, fr, es, it, da, nb, pl, pt-PT, sv.
+  translate_locales: [de]
