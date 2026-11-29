@@ -69,6 +69,8 @@ step "night glow gift link (daily)" python3 scripts/link_night_glow.py --apply
 step "merge duplicates (auto, 7d gate)" python3 scripts/merge_duplicates.py --auto
 # AI-content label on articles published before 2026-11-25 (25 per run, idempotent).
 step "ai disclosure retrofit (daily)" python3 scripts/ai_disclosure_retrofit.py --apply
+# One-line delivery notice (DE/AT/CH/NL only) on the translations for countries we do not serve.
+step "delivery notice retrofit (daily)" python3 scripts/delivery_notice_retrofit.py --apply
 step "ai act watch (7d gate)"     python3 scripts/ai_act_watch.py
 step "reddit worklist (daily)"     python3 scripts/reddit_daily.py
 # Replies to the weekly Seeding-Ziele mail (skip/done/später/reset <domain>) -> data/seeding_feedback.json
