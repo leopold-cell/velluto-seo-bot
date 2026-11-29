@@ -46,6 +46,7 @@ step "gemini geo (7d gate)"        python3 scripts/gemini_monitor.py
 step "strengthen cited pages"      python3 scripts/strengthen_cited_pages.py --apply
 step "geo summary (daily)"        python3 scripts/geo_summary.py
 step "legal watchdog (7d gate)"    python3 scripts/legal_watchdog.py
+step "gsc long queries (7d gate)"  python3 scripts/gsc_long_queries.py
 step "gsc mail watch (7d gate)"    python3 scripts/gsc_mail_watch.py
 # Orphan repair is mechanical (no LLM, no cost), idempotent, and self-limiting:
 # once an orphan has inbound links it stops being an orphan, so a daily run is a
