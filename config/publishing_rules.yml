@@ -127,7 +127,7 @@ content:
   publish_weekdays: [0, 2, 4]
 
   # Locales a NEW article is translated into (2026-11-29). Velluto delivers to DE, AT, CH and
-  # NL only, so German (plus the English original) is enough. Existing translations stay live
+  # NL only, so German and Dutch (plus the English original) are enough. Existing translations stay live
   # and are still maintained (AI label, offer expiry). Remove the line to translate into all
   # ten locales again: de, nl, fr, es, it, da, nb, pl, pt-PT, sv.
-  translate_locales: [de]
+  translate_locales: [de, nl]
