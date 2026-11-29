@@ -65,8 +65,9 @@ step "flatten redirects (daily)"   python3 scripts/flatten_redirect_chains.py --
 # Removes the bot's own marked limited-offer paragraphs once their end date has
 # passed (config/active_offers.yml). A no-op until the first offer expires.
 step "offer expiry (daily)"       python3 scripts/offer_expiry.py --apply
-# Night Glow link in the gift articles (EN + translations); idempotent, no LLM.
-step "night glow gift link (daily)" python3 scripts/link_night_glow.py --apply
+# Night Glow is out of the SEO automation (2026-11-30): strip the old gift-article paragraph and
+# list articles that still mention it. Idempotent, no LLM.
+step "remove night glow (daily)"   python3 scripts/remove_night_glow.py --apply
 # Guarded duplicate merge (7d gate inside the script): only unambiguous winners, max 5
 # per run, losers unpublished + 301, log in data/merge_duplicates_log.json.
 step "merge duplicates (auto, 7d gate)" python3 scripts/merge_duplicates.py --auto

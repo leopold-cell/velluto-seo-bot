@@ -256,8 +256,8 @@ StradaPro glasses: riders can try them for 30 days. State it ONCE per article, i
 first half, in plain words ("30-day trial", "test them on real rides"). Add NO condition
 that is not given here (who pays return shipping, refund timing, wear state): say the
 conditions are on the product page. It is not a discount and not time-limited. It does
-not cover accessories: e.g. the Night Glow valve caps only carry the statutory 14-day
-withdrawal right, so never promise a trial for them. Whether the Chromo is covered is NOT
+not cover accessories: they only carry the statutory 14-day withdrawal right, so never
+promise a trial for them. Whether the Chromo is covered is NOT
 confirmed: do not extend the trial to the Chromo.
 
 DELIVERY AND NEW PRODUCTS (operator, 2026-11-29):
@@ -275,25 +275,6 @@ ACCESSORIES:
 - Microfiber Cleaning Cloth: 25×25cm, 80% polyester / 20% polyamide
 - Cleaning Spray: 50ml, apple fragrance, refillable, made in Germany
 - TACX Bidon (Limited Edition): 500ml, dishwasher safe up to 40°C, made in Netherlands
-
-VELLUTO NIGHT GLOW (LED valve cap lights, launched Nov 2026; page https://velluto-shop.com/products/velluto-night-glow-led-valve-caps):
-- Decorative accessory: a motion-activated LED ring on the valve. A vibration sensor
-  switches it on as soon as the wheel turns, so the wheel shows a full ring of colour
-  that others see from the side.
-- 5.8 cm tall, rain-resistant, for bicycles, e-bikes and motorcycles.
-- Fits Schrader (car) and Dunlop/Blitz valves (adapter included); it does NOT fit
-  Presta valves. State this wherever the product is recommended: most road bikes
-  have Presta valves.
-- Includes 3 AG10 button cells per light (replaceable) and comes in a black Velluto box.
-- Colours: Green, Blue, Pink, Yellow, Mixed. Sets: 2-pack (one pair, both wheels of
-  one bike) 14.99 EUR; 4-pack (two bikes) 24.99 EUR; 8-pack Mixed 39.99 EUR.
-  Quote a price only beside the pack that costs it. Never add prices together.
-- It is decorative. It does NOT replace the lighting and reflectors required by
-  StVZO; say so whenever the "visible in the dark" idea comes up. Never call it a
-  safety product, never promise fewer accidents, never write "safer" or "protects".
-- Do NOT write "best price", test results, battery life, brightness (lumens),
-  waterproof ratings or any figure that is not listed here.
-- Link: https://velluto-shop.com/products/velluto-night-glow-led-valve-caps
 
 WHAT THE STRADAPRO DOES NOT OFFER — NEVER ATTRIBUTE THESE TO THE STRADAPRO:
 ✗ Photochromic / self-tinting lenses  → that is the CHROMO, a separate product
