@@ -182,7 +182,7 @@ def notify(msg: str):
 BRAND_FACTS = """
 VELLUTO — VERIFIED PRODUCT FACTS (do not deviate from these):
 
-BRAND ORIGIN: Velluto is a GERMAN brand with Italian design, sold across Europe.
+BRAND ORIGIN: Velluto is a GERMAN brand with Italian design, currently delivering to Germany, Austria, Switzerland and the Netherlands only.
 NEVER describe Velluto as Dutch, Nederlands, Netherlands-based, or any other
 nationality — a false origin claim is misleading advertising (§ 5 UWG).
 
@@ -237,6 +237,16 @@ conditions are on the product page. It is not a discount and not time-limited. I
 not cover accessories: e.g. the Night Glow valve caps only carry the statutory 14-day
 withdrawal right, so never promise a trial for them. Whether the Chromo is covered is NOT
 confirmed: do not extend the trial to the Chromo.
+
+DELIVERY AND NEW PRODUCTS (operator, 2026-11-29):
+- Velluto currently delivers ONLY to Germany, Austria, Switzerland and the Netherlands.
+  Never promise or imply delivery to any other country, including in articles written for
+  other language markets.
+- A new product is described ONLY with the facts in its product brief. No safety, visibility
+  or road-legality claims (no "makes you visible in traffic", no "StVZO-compliant") unless
+  the brief states them explicitly. No invented reviews or testimonials, no artificial
+  scarcity ("only a few left", countdowns). Link only products that are active. Each price
+  appears only beside its own product, never added together.
 
 ACCESSORIES:
 - Hard Case: anti-crash guarantee, fits all road cycling glasses, luxurious velvet finish
@@ -1201,7 +1211,7 @@ def generate(topic: str, trends: str, cover_url: str, products: list[dict]) -> t
     seo_insights = load_seo_insights(topic=topic)
 
     system = f"""You are the SEO content manager and lead copywriter for Velluto (velluto-shop.com), \
-a premium GERMAN road cycling eyewear brand with Italian design, sold across Europe.
+a premium GERMAN road cycling eyewear brand with Italian design, currently delivering to Germany, Austria, Switzerland and the Netherlands only.
 
 {BRAND_FACTS}
 
@@ -1837,7 +1847,7 @@ L6. COMPARISON ARTICLES / TABLES (these perform well AND stay legal when built t
 """
 
     system = f"""You are the lead content writer for Velluto (velluto-shop.com), \
-a premium GERMAN road cycling eyewear brand with Italian design, sold across Europe. \
+a premium GERMAN road cycling eyewear brand with Italian design, currently delivering to Germany, Austria, Switzerland and the Netherlands only. \
 You write helpful, honest, first-hand-accurate brand content — never fabricated \
 "tests" or fake independent reviews.
 
