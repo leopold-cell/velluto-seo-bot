@@ -12,6 +12,9 @@ to the next list:
   done   <domain>    contacted / handled: listed under "Schon kontaktiert", not as a target
   später <domain>    hide for 30 days
   reset  <domain>    undo skip / done / später
+  log    <domain> <text>   a report ("replied in r/cycling thread X"), kept as activity and
+                     shown in the next mail; the domain stays on the list. Meant for the Reddit
+                     agent that replies to the mail: use `log`, not `done`, for a single thread.
 
 Anything else in the reply is kept as a free-text note (read by Claude from the repo).
 Only mail FROM the operator's own address, with "Seeding-Ziele" in the subject, counts;
@@ -39,7 +42,7 @@ LATER_DAYS = 30
 DAYS_BACK = 21
 MAX_NOTES = 40
 
-_VERBS = {"skip": "skip", "raus": "skip", "nein": "skip",
+_VERBS = {"log": "log", "bericht": "log", "skip": "skip", "raus": "skip", "nein": "skip",
           "done": "done", "erledigt": "done", "kontaktiert": "done",
           "später": "later", "spaeter": "later", "later": "later",
           "reset": "reset", "zurück": "reset", "zurueck": "reset"}
@@ -48,8 +51,9 @@ _QUOTE_START = re.compile(r"^(am .+ schrieb|on .+ wrote|-{2,}\s*(original|urspr�
                           re.I)
 
 
-def parse_reply(body: str) -> tuple[list[tuple[str, str]], list[str]]:
-    """([(verb, domain)], [free-text lines]) from one reply body. Stops at the quoted mail."""
+def parse_reply(body: str) -> tuple[list[tuple[str, str, str]], list[str]]:
+    """([(verb, domain, rest_of_line)], [free-text lines]) from one reply body. Stops at the
+    quoted mail."""
     cmds, notes = [], []
     for raw in (body or "").splitlines():
         line = raw.strip()
@@ -61,16 +65,20 @@ def parse_reply(body: str) -> tuple[list[tuple[str, str]], list[str]]:
         verb = _VERBS.get(parts[0].lower().rstrip(":")) if parts else None
         m = _DOMAIN.match(parts[1].strip(",.;")) if verb and len(parts) > 1 else None
         if verb and m:
-            cmds.append((verb, m.group(1).lower()))
+            cmds.append((verb, m.group(1).lower(), parts[2][:300] if len(parts) > 2 else ""))
         else:
             notes.append(line[:300])
     return cmds, notes
 
 
-def apply(state: dict, cmds: list[tuple[str, str]], today: dt.date) -> None:
+def apply(state: dict, cmds: list[tuple[str, str, str]], today: dt.date) -> None:
     skip, done, later = set(state["skip"]), state["done"], state["later"]
-    for verb, d in cmds:
-        if verb == "skip":
+    for verb, d, rest in cmds:
+        if verb == "log":
+            state.setdefault("activity", []).append(
+                {"date": today.isoformat(), "domain": d, "text": rest})
+            state["activity"] = state["activity"][-30:]
+        elif verb == "skip":
             skip.add(d)
         elif verb == "done":
             done[d] = today.isoformat()

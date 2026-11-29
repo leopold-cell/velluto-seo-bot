@@ -220,7 +220,8 @@ def build() -> dict:
     stockist = [t for t in ranked if t["type"] == "retailer" and _open(t)][:8]
     contacted = sorted(done)
     return {"date": today, "seeding": seeding, "hard": hard, "stockist": stockist,
-            "contacted": contacted, "n_domains": len(targets)}
+            "contacted": contacted, "activity": fb.get("activity", [])[-5:],
+            "n_domains": len(targets)}
 
 
 def _why(t: dict) -> str:
@@ -253,6 +254,11 @@ def digest(data: dict) -> str:
         L.append("SCHWER ERREICHBAR (große Redaktionen mit eigenem Testprogramm, nur beobachten):")
         for t in data["hard"]:
             L.append(f"  🏛 {t['domain']} — {_why(t)}")
+    if data.get("activity"):
+        L.append("")
+        L.append("Zuletzt gemeldet (per Antwort, z. B. Reddit-Agent):")
+        for a in data["activity"]:
+            L.append(f"  • {a['date']} {a['domain']}: {a['text'][:140]}")
     if data.get("contacted"):
         L.append("")
         L.append("Schon kontaktiert: " + ", ".join(data["contacted"]))
@@ -262,7 +268,8 @@ def digest(data: dict) -> str:
     L.append("")
     L.append("ANTWORTEN MIT FEEDBACK: Antworte auf diese Mail, eine Zeile pro Domain, z. B.")
     L.append("   skip bikeradar.com      (nie wieder zeigen)")
-    L.append("   done reddit.com         (kontaktiert / erledigt)")
+    L.append("   done reddit.com         (Domain komplett erledigt, verschwindet aus der Liste)")
+    L.append("   log reddit.com <Text>   (Bericht, z. B. Antwort in einem Thread; Domain bleibt auf der Liste)")
     L.append("   später futurumshop.nl   (30 Tage zurückstellen)")
     L.append("   reset bikeradar.com     (wieder zulassen)")
     L.append("Freitext darunter wird gespeichert und von Claude gelesen. Gelesen wird beim nächsten Tageslauf.")
