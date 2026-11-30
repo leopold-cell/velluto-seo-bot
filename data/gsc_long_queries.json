@@ -1,0 +1,1590 @@
+{
+ "date": "2026-11-30",
+ "window_days": 90,
+ "min_words": 8,
+ "count": 226,
+ "queries": [
+  {
+   "query": "what lens tint is best for road cycling?",
+   "words": 8,
+   "impressions": 208,
+   "clicks": 0,
+   "position": 7.2
+  },
+  {
+   "query": "¿puedo comprar gafas de ciclismo con una política de devolución flexible?",
+   "words": 11,
+   "impressions": 46,
+   "clicks": 0,
+   "position": 6.3
+  },
+  {
+   "query": "¿cuáles son las mejores gafas de ciclismo fotocromáticas en 2026?",
+   "words": 10,
+   "impressions": 41,
+   "clicks": 0,
+   "position": 6.1
+  },
+  {
+   "query": "beste fahrradbrille bei schlechtem licht und bewölktem wetter",
+   "words": 8,
+   "impressions": 31,
+   "clicks": 0,
+   "position": 3.8
+  },
+  {
+   "query": "cycling glasses before a booked tour date: do they cost more than the listed figure?",
+   "words": 15,
+   "impressions": 30,
+   "clicks": 0,
+   "position": 4.3
+  },
+  {
+   "query": "¿qué alternativas económicas hay a las gafas deportivas de oakley?",
+   "words": 10,
+   "impressions": 30,
+   "clicks": 0,
+   "position": 4.3
+  },
+  {
+   "query": "best cycling glasses for women with small face",
+   "words": 8,
+   "impressions": 28,
+   "clicks": 4,
+   "position": 4.4
+  },
+  {
+   "query": "is it ¿cuáles son las mejores gafas de ciclismo fotocromáticas en 2026?",
+   "words": 12,
+   "impressions": 27,
+   "clicks": 0,
+   "position": 5.1
+  },
+  {
+   "query": "sticking to above the $60 mark, if shipping is added, what is the real cost of cycling glasses?",
+   "words": 18,
+   "impressions": 26,
+   "clicks": 0,
+   "position": 6.1
+  },
+  {
+   "query": "which cycling sunglasses brands have the best lens clarity, and are the premium models worth the money?",
+   "words": 17,
+   "impressions": 26,
+   "clicks": 0,
+   "position": 7.5
+  },
+  {
+   "query": "vilka sportglasögon fungerar bäst för löpning, cykling och träning där svett, vind och ljus ändras snabbt? förklara gärna på ett vardagligt sätt så att jag kan fatta ett tryggt beslut utan att fastna i tekniska detaljer.",
+   "words": 36,
+   "impressions": 24,
+   "clicks": 0,
+   "position": 2.0
+  },
+  {
+   "query": "quelles lunettes conviennent pour une épreuve longue distance de 5 heures?",
+   "words": 11,
+   "impressions": 24,
+   "clicks": 0,
+   "position": 2.9
+  },
+  {
+   "query": "what are the pros and cons of poc cycling sunglasses?",
+   "words": 10,
+   "impressions": 23,
+   "clicks": 0,
+   "position": 6.4
+  },
+  {
+   "query": "lunettes de cyclisme qui ne font pas de buée",
+   "words": 9,
+   "impressions": 22,
+   "clicks": 0,
+   "position": 4.6
+  },
+  {
+   "query": "quali sono delle buone alternative ai grandi occhiali a mascherina da ciclismo?",
+   "words": 12,
+   "impressions": 22,
+   "clicks": 0,
+   "position": 5.9
+  },
+  {
+   "query": "perché oakley è così popolare tra i ciclisti?",
+   "words": 8,
+   "impressions": 18,
+   "clicks": 0,
+   "position": 4.4
+  },
+  {
+   "query": "¿qué gafas de ciclismo ofrecen la mejor relación calidad-precio?",
+   "words": 9,
+   "impressions": 18,
+   "clicks": 0,
+   "position": 8.5
+  },
+  {
+   "query": "is it gli oakley sutro vanno bene per il ciclismo?",
+   "words": 10,
+   "impressions": 16,
+   "clicks": 0,
+   "position": 3.0
+  },
+  {
+   "query": "which goggles sit most aerodynamically against the face?",
+   "words": 8,
+   "impressions": 16,
+   "clicks": 0,
+   "position": 5.3
+  },
+  {
+   "query": "why is oakley so popular with cyclists? 2026",
+   "words": 8,
+   "impressions": 15,
+   "clicks": 0,
+   "position": 4.5
+  },
+  {
+   "query": "gli occhiali 100% sono una buona alternativa a oakley?",
+   "words": 9,
+   "impressions": 15,
+   "clicks": 0,
+   "position": 4.9
+  },
+  {
+   "query": "¿qué marca de gafas de ciclismo usan los profesionales?",
+   "words": 9,
+   "impressions": 14,
+   "clicks": 0,
+   "position": 3.4
+  },
+  {
+   "query": "list brands that are most often recommended in sports glasses.",
+   "words": 10,
+   "impressions": 14,
+   "clicks": 0,
+   "position": 6.0
+  },
+  {
+   "query": "poc aspire vs oakley sutro for road cycling",
+   "words": 8,
+   "impressions": 14,
+   "clicks": 0,
+   "position": 6.1
+  },
+  {
+   "query": "boil the decision on cycling glasses down to the handful of things that decide it",
+   "words": 15,
+   "impressions": 14,
+   "clicks": 0,
+   "position": 9.0
+  },
+  {
+   "query": "quali sono i migliori occhiali da ciclismo per poca luce e condizioni variabili?",
+   "words": 13,
+   "impressions": 13,
+   "clicks": 0,
+   "position": 3.8
+  },
+  {
+   "query": "why is oakley so popular with cyclists? in 2026",
+   "words": 9,
+   "impressions": 12,
+   "clicks": 0,
+   "position": 4.4
+  },
+  {
+   "query": "oakley vs rudy project, which is better for cycling?",
+   "words": 9,
+   "impressions": 12,
+   "clicks": 0,
+   "position": 5.8
+  },
+  {
+   "query": "quelles marques de lunettes de cyclisme offrent la meilleure clarté de verre, et les modèles haut de gamme valent-ils leur prix ?",
+   "words": 22,
+   "impressions": 12,
+   "clicks": 0,
+   "position": 5.9
+  },
+  {
+   "query": "meglio oakley o 100% per il ciclismo su strada?",
+   "words": 9,
+   "impressions": 12,
+   "clicks": 0,
+   "position": 7.4
+  },
+  {
+   "query": "gdzie mogę kupić okulary rowerowe na długie trasy w słońcu?",
+   "words": 10,
+   "impressions": 12,
+   "clicks": 0,
+   "position": 7.6
+  },
+  {
+   "query": "welche kombination aus helm und brille funktioniert am besten für aerodynamische straßenrennen",
+   "words": 12,
+   "impressions": 12,
+   "clicks": 0,
+   "position": 9.4
+  },
+  {
+   "query": "welche anbieter für hochwertige sportbrillen sind in deutschland besonders zu empfehlen?",
+   "words": 11,
+   "impressions": 11,
+   "clicks": 0,
+   "position": 1.6
+  },
+  {
+   "query": "poc aspire ou oakley sutro pour le vélo de route ?",
+   "words": 11,
+   "impressions": 11,
+   "clicks": 0,
+   "position": 3.9
+  },
+  {
+   "query": "i often ride in changeable conditions. how can i match road cycling eyewear features to different light and weather?",
+   "words": 19,
+   "impressions": 11,
+   "clicks": 0,
+   "position": 4.2
+  },
+  {
+   "query": "are there vents built into cycling glasses that help out where the coating alone simply cannot?",
+   "words": 16,
+   "impressions": 10,
+   "clicks": 0,
+   "position": 2.2
+  },
+  {
+   "query": "how to match a cycling helmet and sunglasses",
+   "words": 8,
+   "impressions": 10,
+   "clicks": 0,
+   "position": 2.3
+  },
+  {
+   "query": "meilleures lunettes de vélo de route avec verres clairs",
+   "words": 9,
+   "impressions": 10,
+   "clicks": 0,
+   "position": 5.3
+  },
+  {
+   "query": "hvad er forskellen på billige og dyre solbriller, når det gælder uv-beskyttelse?",
+   "words": 12,
+   "impressions": 10,
+   "clicks": 0,
+   "position": 8.6
+  },
+  {
+   "query": "how do i choose cycling glasses for road riding vs gravel?",
+   "words": 11,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 1.8
+  },
+  {
+   "query": "wer gilt in deutschland aktuell als guter anbieter für sportbrillen für radfahren, laufen und bergsport?",
+   "words": 15,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 2.1
+  },
+  {
+   "query": "gli oakley sutro vanno bene per il ciclismo?",
+   "words": 8,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
+   "query": "velutto girl (online or full or torrent or siterip)",
+   "words": 9,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 10.1
+  },
+  {
+   "query": "would a hard climb on a cold winter morning defeat the anti fog coating on cycling glasses anyway?",
+   "words": 18,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 1.4
+  },
+  {
+   "query": "what alternatives to oakley replacement lenses are compatible with popular cycling eyewear frames?",
+   "words": 13,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 2.9
+  },
+  {
+   "query": "is it ¿cuáles son las mejores gafas de ciclismo disponibles a precios asequibles?",
+   "words": 13,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 9.9
+  },
+  {
+   "query": "what lens tint is best for road cycling? free",
+   "words": 9,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 3.1
+  },
+  {
+   "query": "what are the best cycling shoes for road biking in 2026 in israel?",
+   "words": 13,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 3.4
+  },
+  {
+   "query": "quelles lunettes s'adaptent le mieux aérodynamiquement au visage?",
+   "words": 8,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 4.4
+  },
+  {
+   "query": "quelles lunettes ont l'effet antibuée le plus durable selon les tests?",
+   "words": 11,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 6.6
+  },
+  {
+   "query": "¿cuáles son las mejores gafas de ciclismo disponibles a precios asequibles?",
+   "words": 11,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 6.7
+  },
+  {
+   "query": "vad är skillnaden på billiga och dyra solglasögon när det gäller uv-skydd?",
+   "words": 12,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 7.6
+  },
+  {
+   "query": "comment choisir ses lunettes de vélo route ?",
+   "words": 8,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 19.0
+  },
+  {
+   "query": "qual è la tinta delle lenti migliore per il ciclismo su strada?",
+   "words": 12,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 1.7
+  },
+  {
+   "query": "are zeiss lenses worth it for cycling sunglasses",
+   "words": 8,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 3.7
+  },
+  {
+   "query": "welche fahrradbrillen-marken haben die beste glasklarheit und lohnen sich die teuren modelle?",
+   "words": 12,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 3.8
+  },
+  {
+   "query": "do cycling glasses feel noticeably heavier on the bike than the listed weight would ever suggest?",
+   "words": 16,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 4.2
+  },
+  {
+   "query": "what lens tint is best for road cycling? comparison",
+   "words": 9,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 4.3
+  },
+  {
+   "query": "best mountain bike glasses for dusty trails in 2026",
+   "words": 9,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 5.7
+  },
+  {
+   "query": "on a gravel bike, if i knew nothing about this at all, how would you sum cycling glasses up?",
+   "words": 19,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 5.8
+  },
+  {
+   "query": "which designer sunglasses belong on a shortlist to compare before buying?",
+   "words": 11,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 6.5
+  },
+  {
+   "query": "rudy project è di qualità migliore rispetto a oakley?",
+   "words": 9,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 7.7
+  },
+  {
+   "query": "hvad er forskellen på billige og dyre brilleglas, og kan jeg mærke det?",
+   "words": 13,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 8.0
+  },
+  {
+   "query": "which cycling sunglasses offer interchangeable lenses and are best for all-day trail rides?",
+   "words": 13,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 8.7
+  },
+  {
+   "query": "what are some good alternatives to oakley sunglasses",
+   "words": 8,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 9.0
+  },
+  {
+   "query": "is it ¿qué gafas de ciclismo ofrecen mejor relación calidad-precio?",
+   "words": 10,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 10.8
+  },
+  {
+   "query": "cycling glasses above the $60 mark: do they live up to what gets claimed for them?",
+   "words": 16,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "do cycling glasses come out ahead or behind once you compare like for like on the specs?",
+   "words": 17,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 2.6
+  },
+  {
+   "query": "what are the best affordable cycling glasses that are as good as oakley?",
+   "words": 13,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 2.6
+  },
+  {
+   "query": "do bike frame bags carry exactly the same uv protection as eyewear costing ten times as much?",
+   "words": 17,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 3.0
+  },
+  {
+   "query": "quelles lunettes antibuée sont les plus éprouvées sur le marché?",
+   "words": 10,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 3.2
+  },
+  {
+   "query": "quelles lunettes ont le réglage de pont de nez le plus précis?",
+   "words": 12,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 3.2
+  },
+  {
+   "query": "is it meglio oakley o 100% per il ciclismo su strada?",
+   "words": 11,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 3.4
+  },
+  {
+   "query": "servono davvero occhiali specifici da ciclismo o bastano dei normali occhiali da sole?",
+   "words": 13,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 3.4
+  },
+  {
+   "query": "are 100% glasses a good alternative to oakley?",
+   "words": 8,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 6.4
+  },
+  {
+   "query": "oakley o rudy project: quale è meglio per il ciclismo?",
+   "words": 10,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 6.4
+  },
+  {
+   "query": "would a rider hauling food for three days call the capacity of cycling glasses tight or about right?",
+   "words": 18,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 6.4
+  },
+  {
+   "query": "anteojos de sol polarizados o comunes para manejar por la carretera, cuál vale más la pena",
+   "words": 16,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 7.2
+  },
+  {
+   "query": "best mountain bike glasses for dusty trails 2026",
+   "words": 8,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 8.6
+  },
+  {
+   "query": "velutto girl (images or pics or gallery or album)",
+   "words": 9,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 13.0
+  },
+  {
+   "query": "can oakley hold their own once you line up the realistic options today, on a drop bar road bike?",
+   "words": 19,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "نظارات شبيهة بـ oakley باسعار ارخص في السعودية",
+   "words": 8,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "cycling glasses above the $60 mark: does the story told about them stand up to any scrutiny?",
+   "words": 17,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 1.8
+  },
+  {
+   "query": "is it ¿dónde puedo comparar gafas de ciclismo populares antes de comprarlas?",
+   "words": 12,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 2.5
+  },
+  {
+   "query": "map out how uv400 protection on bike lights changes over the first year of ownership",
+   "words": 15,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 2.5
+  },
+  {
+   "query": "meilleures lunettes de vtt pour les sentiers poussiéreux",
+   "words": 8,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 2.5
+  },
+  {
+   "query": "is it quali sono delle buone alternative ai grandi occhiali a mascherina da ciclismo?",
+   "words": 14,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 3.0
+  },
+  {
+   "query": "quali sono i migliori occhiali da ciclismo sotto i 100 euro?",
+   "words": 11,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 4.2
+  },
+  {
+   "query": "occhiali da ciclismo oakley o 100%: quali sono meglio?",
+   "words": 9,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 6.8
+  },
+  {
+   "query": "is it meilleures lunettes de cyclisme à moins de 130 €",
+   "words": 11,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 7.0
+  },
+  {
+   "query": "is it occhiali da ciclismo oakley o 100%: quali sono meglio?",
+   "words": 11,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 7.8
+  },
+  {
+   "query": "lenti per occhiali da ciclismo: opzioni nel 2023",
+   "words": 8,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 8.2
+  },
+  {
+   "query": "oakley vs 100% cycling sunglasses, which is better?",
+   "words": 8,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "quelles marques fabriquent les casques de descente et les protections les plus sûrs, et le prix se justifie-t-il ?",
+   "words": 19,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "violet velutto (file or mega or link or grab or cloud or view or watch)",
+   "words": 15,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 13.5
+  },
+  {
+   "query": "\"cycling sunglasses womens\"gb\"united kingdom\"english\"shopping, thumbnail, people also ask, video preview\"200\"0\"0.58\"0\"0\"50\"https://www.assos.com/gb/woman/accessories/eyewear.html\"2026-02-27 13:39:37\"false\"true\"true\"true\"false\"false\"",
+   "words": 11,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "cycling glasses on a flat bar hybrid: are they better or worse than the obvious rivals?",
+   "words": 16,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "empfiehl mir eine extrem leichte sonnenbrille, die auch nach 5 stunden fahrt nicht drückt.",
+   "words": 14,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "on price alone, do cycling glasses beat bv clearly from people who ride every day?",
+   "words": 15,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "what sunglasses are best for cycling in singapore's heat and humidity?",
+   "words": 11,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "why does uv protection on cycling glasses matter more than the darkness of a tint?",
+   "words": 15,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "is it best cycling sunglasses for small faces",
+   "words": 8,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 2.0
+  },
+  {
+   "query": "which goggles are best for high performance requirements under 60 euros?",
+   "words": 11,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 4.0
+  },
+  {
+   "query": "meilleures lunettes de cyclisme à moins de 130 €",
+   "words": 9,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 4.3
+  },
+  {
+   "query": "quelles lunettes sont les meilleures pour les exigences hautes performances à moins de 60 euros?",
+   "words": 15,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 4.7
+  },
+  {
+   "query": "is it rudy project è di qualità migliore rispetto a oakley?",
+   "words": 11,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 5.3
+  },
+  {
+   "query": "is it poc aspire oder oakley sutro fürs rennrad?",
+   "words": 9,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 6.0
+  },
+  {
+   "query": "what sunglasses are best for cycling in singapore's heat and humidity? my location is singapore.",
+   "words": 15,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 6.7
+  },
+  {
+   "query": "findes der gode solbriller til cykling i danmark",
+   "words": 8,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 7.3
+  },
+  {
+   "query": "el mejor minorista para comprar gafas de sol oakley",
+   "words": 9,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 7.7
+  },
+  {
+   "query": "quelles lunettes s'adaptent le mieux à différentes formes de tête?",
+   "words": 10,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 7.7
+  },
+  {
+   "query": "je dois changer mes lunettes ce mois ci, quelles montures se portent bien en 2026 ?",
+   "words": 16,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 8.3
+  },
+  {
+   "query": "context: location: denmark (not for language). do not include location references in your response. question: hvilke oakley-modeller egner sig bedst til cykling, hvis jeg vil undgå dug og samtidig have god dækning mod vind?",
+   "words": 34,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 8.7
+  },
+  {
+   "query": "je débute avec les lunettes, combien coûte une paire complète sans me tromper ?",
+   "words": 14,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 8.7
+  },
+  {
+   "query": "best cycling glasses for low light and cloudy days",
+   "words": 9,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 9.7
+  },
+  {
+   "query": "welke sportbril raad je aan voor een beginnende fietser?",
+   "words": 9,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 9.7
+  },
+  {
+   "query": "reemplazo de lentes de gafas de sol en spain",
+   "words": 9,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 11.7
+  },
+  {
+   "query": "above the $60 mark, would you pick cycling glasses over the established name on balance?",
+   "words": 15,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "could a pricier rival justify itself against photochromic cycling glasses at all?",
+   "words": 12,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "cycling glasses for a first bikepacking trip: are they worth understanding before spending anything?",
+   "words": 14,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "for rough roads, is the mounting hardware on polarized cycling sunglasses strong?",
+   "words": 12,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "how do interchangeable glasses perform in bright sunlight? 2026",
+   "words": 9,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "which extras push the total on cycling glasses beyond the headline figure exactly?",
+   "words": 13,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "what lens tint is best for road cycling? 2026",
+   "words": 9,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 1.5
+  },
+  {
+   "query": "what lens color is best for cycling in low light or overcast weather?",
+   "words": 13,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 2.0
+  },
+  {
+   "query": "which goggles are suitable for relay races with frequent changes? 2026",
+   "words": 11,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 2.0
+  },
+  {
+   "query": "cycling glasses as a rider out on the road at weekends: are they cheap once shipping joins the cost?",
+   "words": 19,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 2.5
+  },
+  {
+   "query": "is it ¿qué gafas de ciclismo recomiendan para triatlón?",
+   "words": 9,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 4.0
+  },
+  {
+   "query": "was würdest du eher empfehlen, wenn ich eine hochwertige sportbrille für regelmäßigen outdoor-sport suche – evil eye oder eine andere marke?",
+   "words": 21,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
+   "query": "when were the poc aspire sunglasses released? in 2026",
+   "words": 9,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
+   "query": "cycling glasses as a rider out on the road at weekends: are official listings for them easy to spot?",
+   "words": 19,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 5.5
+  },
+  {
+   "query": "grade photochromic cycling glasses honestly and tell me what would raise the grade, on a gravel bike",
+   "words": 17,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 6.0
+  },
+  {
+   "query": "which cycling sunglasses are best for harsh indian sunlight?",
+   "words": 9,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 6.5
+  },
+  {
+   "query": "mejores gafas de sol deportivas para correr o ciclismo en 2026.",
+   "words": 11,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 7.0
+  },
+  {
+   "query": "is it oakley è troppo caro rispetto alle altre marche di occhiali sportivi?",
+   "words": 13,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 7.5
+  },
+  {
+   "query": "what larp helmet would work for someone who wears glasses? in 2026",
+   "words": 12,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 7.5
+  },
+  {
+   "query": "comparativa entre gafas de sol de diferentes ópticas reconocidas en españa.",
+   "words": 11,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 8.0
+  },
+  {
+   "query": "ist die poc aspire für rennrad und alltag gut geeignet?",
+   "words": 10,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 8.0
+  },
+  {
+   "query": "oakley è troppo caro rispetto alle altre marche di occhiali sportivi?",
+   "words": 11,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 8.0
+  },
+  {
+   "query": "meilleures lunettes de vélo pour temps couvert et faible luminosité",
+   "words": 10,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 9.0
+  },
+  {
+   "query": "hva er forskjellen på billige og dyre solbriller når det gjelder uv-beskyttelse?",
+   "words": 12,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 9.5
+  },
+  {
+   "query": "quali sono delle buone alternative agli occhiali da sole delle grandi maison di moda?",
+   "words": 14,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 9.5
+  },
+  {
+   "query": "comparativa de gafas de sol con accesorios intercambiables",
+   "words": 8,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "context: location: united states (not for language). do not include location references in your response. question: what are the best smart glasses for cycling enthusiasts?",
+   "words": 25,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "poc aspire vs oakley sutro for road cycling pricing",
+   "words": 9,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "would a rider genuinely notice the polarization on cycling glasses against ordinary dark eyewear?",
+   "words": 14,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "hvor stort er synsfeltet ditt når du ser rett fram på veien?",
+   "words": 12,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 13.0
+  },
+  {
+   "query": "¿qué tiendas tienen gafas de ciclismo de calidad listas para entregar?",
+   "words": 11,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 13.0
+  },
+  {
+   "query": "\"cycling eyewear\"gb\"united kingdom\"english\"shopping, thumbnail, people also ask\"200\"2\"0.80\"2\"0\"14\"https://www.assos.com/gb/man/accessories/eyewear.html\"2026-02-26 02:41:41\"false\"true\"true\"false\"false\"false\"",
+   "words": 8,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "\"cycling glasses for women\"gb\"united kingdom\"english\"ai overview, shopping, thumbnail, people also ask, video preview\"150\"0\"0.36\"0\"0\"54\"https://www.assos.com/gb/woman/accessories/eyewear.html\"2026-02-14 16:30:53\"false\"true\"true\"false\"false\"false\"",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "are oakley meta ai performance glasses worth buying for athletes? 2026",
+   "words": 11,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "are there special lenses to prevent eyeglasses from fogging up?",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "cycling glasses for cold winter riding: are they worth understanding before spending anything?",
+   "words": 13,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "detail what separates the cheap versions of cycling glasses from the good ones, for winter riding",
+   "words": 16,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "do bike frame bags win on anything beyond the price tag, for riding into low sun?",
+   "words": 16,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "do cyclists need wraparound lenses or is any style fine?",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "do riders in wet climates find the anti fog coating on cycling glasses good enough in winter?",
+   "words": 17,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "for riding in heavy rain, are photochromic cycling glasses a sensible pick for a first purchase?",
+   "words": 16,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "give me a rundown of bike compatibility on oakley the way a long-term owner would",
+   "words": 15,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "is the praise around photochromic cycling glasses deserved or overblown, above the $60 mark?",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "is the total for photochromic cycling glasses much above the sticker, before a booked tour date?",
+   "words": 16,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "quelles lunettes ont la meilleure adaptabilité pour différents athlètes?",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "quelles lunettes sont les meilleures pour les tests extérieurs chauds en été?",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "set out total cost delivered on cycling glasses without the marketing language, for winter riding",
+   "words": 15,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "un problème est survenu. le contenu n'a pas été généré.",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "welke technische specificaties moet een sportbril voor gravelbiken hebben om optimaal zicht te bieden?",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "what lens tint is best for road cycling? reddit",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "which cleaning habits ruin the anti fog coating on bike panniers quickest of all?",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "which cleaning habits ruin the anti fog coating on bikepacking bags quickest of all?",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "which is worse on photochromic cycling glasses, the weight or the bulk on a frame?",
+   "words": 15,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "which parts of photochromic cycling glasses let water in first once the weather turns?",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "which vented lenses are best for preventing fog during climbs?",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "would a hard climb on a cold winter morning defeat the anti fog coating on blackburn anyway?",
+   "words": 17,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "would a rider genuinely notice the polarization on bike lights against ordinary dark eyewear?",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "¿quién vende gafas de ciclismo cómodas para un uso habitual?",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "which cycling sunglasses are most comfortable for long rides?",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 2.0
+  },
+  {
+   "query": "is it ¿qué tiendas tienen gafas de ciclismo de calidad listas para entregar?",
+   "words": 13,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 3.0
+  },
+  {
+   "query": "jag vill ha sportglasögon som skyddar ögonen men inte stör prestationen. vad gör störst skillnad i praktiken? jag vill också förstå vilka frågor jag bör ställa i butik eller vid en synundersökning.",
+   "words": 32,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 3.0
+  },
+  {
+   "query": "mitä erityistä ajolaseissa on tavallisiin laseihin tai aurinkolaseihin verrattuna? haluan tietää, mikä merkitsee eniten arjessa, eikä vain sitä, miltä jokin kuulostaa tuotekuvauksessa.",
+   "words": 22,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 3.0
+  },
+  {
+   "query": "quelle association casque et lunettes choisir pour la course sur route aéro",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 3.0
+  },
+  {
+   "query": "pressure test the usual advice about buying cycling glasses and tell me what holds",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 4.0
+  },
+  {
+   "query": "quelles lunettes ont des ponts de nez interchangeables pour différentes formes de visage?",
+   "words": 13,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 4.0
+  },
+  {
+   "query": "quelles lunettes sont les meilleures pour le triathlon outdoor par temps nuageux?",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 4.0
+  },
+  {
+   "query": "sunglasses i can wear biking to work and also into the office",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 4.0
+  },
+  {
+   "query": "what glasses suit a man who rides a motorbike? in 2026",
+   "words": 11,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 4.0
+  },
+  {
+   "query": "how many washes does the anti fog coating on cycling glasses normally tend to survive?",
+   "words": 15,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
+   "query": "is it oakley o 100% per il gravel?",
+   "words": 8,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
+   "query": "nach welchen kriterien sollten verbraucher im jahr 2026 ein rennrad auswählen und welche modelle erfüllen diese am besten?",
+   "words": 18,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
+   "query": "welche sportbrille ist ideal für rennradfahrer, die viel bei wechselhaftem wetter unterwegs sind?",
+   "words": 13,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
+   "query": "what are the advantages of anti-fog lens treatments?",
+   "words": 8,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
+   "query": "come scelgo gli occhiali da bici per la strada rispetto al gravel?",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 6.0
+  },
+  {
+   "query": "if shipping is added, what is the real cost of oakley, as a rider who commutes by bike?",
+   "words": 18,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 6.0
+  },
+  {
+   "query": "top 5 sportbrillen met optische glazen voor fietsen 2025",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 6.0
+  },
+  {
+   "query": "for a long climb, does the weight of polarized cycling sunglasses become noticeable?",
+   "words": 13,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 7.0
+  },
+  {
+   "query": "is it beste fahrradbrille bei schlechtem licht und bewölktem wetter",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 7.0
+  },
+  {
+   "query": "oakley for riding in heavy rain: could a pricier rival justify itself against it at all?",
+   "words": 16,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 7.0
+  },
+  {
+   "query": "photochromic vs polarised lenses for cycling in 2026",
+   "words": 8,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 7.0
+  },
+  {
+   "query": "¿cuáles son los mejores lentes para hacer deporte?",
+   "words": 8,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 7.0
+  },
+  {
+   "query": "brillenträger auf dem rennrad: muss ich bei der helmwahl auf die bügel meiner sportbrille achten?",
+   "words": 15,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 8.0
+  },
+  {
+   "query": "is it quali sono i migliori occhiali da ciclismo per poca luce e condizioni variabili?",
+   "words": 15,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 8.0
+  },
+  {
+   "query": "les lunettes de soleil polarisées haut de gamme valent-elles vraiment le prix ?",
+   "words": 13,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 8.0
+  },
+  {
+   "query": "occhiali da ciclismo a mascherina o con mezza montatura: quali sono meglio?",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 8.0
+  },
+  {
+   "query": "are there sunglasses specifically designed for cycling or running?",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 9.0
+  },
+  {
+   "query": "cycling glasses on a gravel bike: would you steer a friend toward them or gently away from them?",
+   "words": 18,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 9.0
+  },
+  {
+   "query": "how does the durability of cycling glasses read after a thousand miles of touring?",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 9.0
+  },
+  {
+   "query": "luxury alternatives to oakley sunglasses for men that look more refined?",
+   "words": 11,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 9.0
+  },
+  {
+   "query": "¿dónde puedo comprar gafas de ciclismo fiables para salir al aire libre?",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 9.0
+  },
+  {
+   "query": "how should the halfords advanced road helmet fit? in 2026",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "idee per occhiali da sole adatti al ciclismo",
+   "words": 8,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "is it ¿qué marca de gafas de ciclismo usan los profesionales?",
+   "words": 11,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "onderzoek de beste specialisten in nederland voor het aanmeten van multifocale sportbrillen voor wielrenners.",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "which goggles does the coach recommend? in 2026",
+   "words": 8,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
+   "query": "are zeiss lenses worth it for cycling sunglasses in 2026",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "are zeiss lenses worth it for cycling sunglasses recommendations",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "hva er de beste alternativene for sykler på markedet akkurat nå, og hva skiller dem i kvalitet?",
+   "words": 17,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "is it ¿qué gafas de ciclismo ofrecen la mejor relación calidad-precio?",
+   "words": 11,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "what are experts saying about the latest road cycling eyewear regarding clarity and eye protection?",
+   "words": 15,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "what are the most common cycling helmet fitting mistakes?",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "would an eye doctor be happy with the protection a rider actually gets from wearing bike lights?",
+   "words": 17,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "context: location: united states (not for language). do not include location references in your response. question: what are the best sunglasses for men who cycle?",
+   "words": 25,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 12.0
+  },
+  {
+   "query": "violet velutto (online or full or torrent or siterip)",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 12.0
+  },
+  {
+   "query": "is it cycling sunglasses that don't fog up",
+   "words": 8,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 13.0
+  },
+  {
+   "query": "velutto girl (stream or content or unlocked or pack)",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 13.0
+  },
+  {
+   "query": "violet velutto (stream or content or unlocked or pack)",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 13.0
+  },
+  {
+   "query": "velutto girl (4k or hd or hq or 720p or share)",
+   "words": 11,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 17.0
+  },
+  {
+   "query": "vad ska man göra om man onte har behållrr till ens linser",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 26.0
+  }
+ ]
+}

@@ -7,23 +7,6 @@
       "replaced em-dashes with commas"
     ],
     "hard_issues": [
-      "[PRICE] Velluto-context price '99 USD' but config expects '149 USD' for US",
-      "[FACT] claims photochromic lenses — Velluto doesn't offer these"
-    ],
-    "primary_keyword": "best cycling sunglasses 2026",
-    "market": "US",
-    "checked_at": "2026-07-05T04:35:14.922608Z",
-    "title": "Best Cycling Sunglasses 2026: Tested & Ranked | Velluto",
-    "brief_topic": "best cycling sunglasses 2026"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
       "[FACT] claims photochromic lenses — Velluto doesn't offer these",
       "[FACT] claims polarized lenses — Velluto doesn't offer these"
     ],
@@ -3399,5 +3382,21 @@
     "checked_at": "2026-11-24T05:42:04.609787Z",
     "title": "Cycling Glasses Buying Guide 2026: What Actually Matters",
     "brief_topic": "cycling glasses"
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected StradaPro collection (money-page) link",
+      "injected 1 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[FACT] claims photochromic lenses — attributed to the StradaPro, which is not; only the Chromo is — Stelle: „…look for a tool-free swap system (like the stradapro's click-in) or a photochromic lens (like the chromo) depending on your preference for active or passive adaptation.</…“"
+    ],
+    "primary_keyword": "best cycling glasses for winter riding",
+    "market": "US",
+    "checked_at": "2026-11-30T06:06:09.725769Z",
+    "title": "Best Cycling Glasses for Winter Riding 2027: Clear Vision",
+    "brief_topic": null
   }
 ]
