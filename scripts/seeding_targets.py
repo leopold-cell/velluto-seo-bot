@@ -237,8 +237,17 @@ def _why(t: dict) -> str:
     return " · ".join(bits)
 
 
+BRIEF = os.path.join(ROOT, "config", "outreach_brief.txt")
+
+
 def digest(data: dict) -> str:
     L = [f"📮 Velluto Seeding-Ziele — {data['date']}  ({data['n_domains']} Domains analysiert)", ""]
+    # The outreach agent (Instinct) now works this list; its standing brief leads the mail.
+    try:
+        with open(BRIEF, encoding="utf-8") as f:
+            L += [f.read().rstrip(), "", "=" * 62, ""]
+    except Exception:
+        pass
     icon = {"editorial": "✍️", "youtube": "▶️", "reddit": "👥", "hard": "🏛"}
     L.append("ERREICHBAR (Reddit, YouTube, kleinere Redaktionen; kostenlose StradaPro → Review/Backlink/Video):")
     for t in data["seeding"]:
