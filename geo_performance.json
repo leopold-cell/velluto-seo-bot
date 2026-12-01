@@ -8054,7 +8054,61 @@
         }
       ],
       "serps_scanned": 203
+    },
+    "2026-12-01": {
+      "aio_serps": 40,
+      "velluto_cited": 0,
+      "competitor_cited": 1,
+      "velluto_gap": 3,
+      "velluto_citation_rate": 0.0,
+      "competitor_citation_rate": 2.5,
+      "total_citations": 36,
+      "velluto_citations": 0,
+      "owned_citation_share": 0.0,
+      "top_cited_domains": [
+        {
+          "domain": "google.com",
+          "citations": 24
+        },
+        {
+          "domain": "cyclingweekly.com",
+          "citations": 3
+        },
+        {
+          "domain": "femmecyclist.com",
+          "citations": 2
+        },
+        {
+          "domain": "outdoorgearlab.com",
+          "citations": 1
+        },
+        {
+          "domain": "reddit.com",
+          "citations": 1
+        },
+        {
+          "domain": "youtube.com",
+          "citations": 1
+        },
+        {
+          "domain": "bolle.com",
+          "citations": 1
+        },
+        {
+          "domain": "rockbrosbike.us",
+          "citations": 1
+        },
+        {
+          "domain": "bikeradar.com",
+          "citations": 1
+        },
+        {
+          "domain": "evileye.com",
+          "citations": 1
+        }
+      ],
+      "serps_scanned": 79
     }
   },
-  "latest": "2026-11-30"
+  "latest": "2026-12-01"
 }
