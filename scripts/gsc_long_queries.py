@@ -33,8 +33,11 @@ _BRAND = re.compile(r"velluto", re.I)
 
 def main() -> None:
     try:
-        last = json.load(open(OUT, encoding="utf-8")).get("date")
-        if last and (dt.date.today() - dt.date.fromisoformat(last)).days < 7 and "--force" not in sys.argv:
+        prev = json.load(open(OUT, encoding="utf-8"))
+        last = prev.get("date")
+        has_pages = any("page" in q for q in prev.get("queries", [])[:5])
+        if last and has_pages and (dt.date.today() - dt.date.fromisoformat(last)).days < 7 \
+                and "--force" not in sys.argv:
             print("   GSC lange Suchanfragen: noch aktuell, nichts zu tun")
             return
     except Exception:
@@ -53,7 +56,7 @@ def main() -> None:
         rows = _gsc_query(token, {
             "startDate": (today - dt.timedelta(days=DAYS)).isoformat(),
             "endDate": today.isoformat(),
-            "dimensions": ["query"],
+            "dimensions": ["query", "page"],
             "dimensionFilterGroups": [{"filters": [
                 {"dimension": "query", "operator": "includingRegex", "expression": REGEX}]}],
             "rowLimit": 1000,
@@ -63,18 +66,25 @@ def main() -> None:
         return
     out = []
     for r in rows:
-        q = (r.get("keys") or [""])[0]
+        keys = r.get("keys") or [""]
+        q, page = keys[0], (keys[1] if len(keys) > 1 else "")
         if not q or _BRAND.search(q):
             continue
-        out.append({"query": q, "words": len(q.split()), "impressions": int(r.get("impressions", 0)),
+        out.append({"query": q, "page": page, "words": len(q.split()),
+                    "impressions": int(r.get("impressions", 0)),
                     "clicks": int(r.get("clicks", 0)), "position": round(float(r.get("position", 0)), 1)})
-    out.sort(key=lambda x: (-x["impressions"], x["position"]))
+    # One row per query and ranking page; keep the page that shows most for each query.
+    best: dict[str, dict] = {}
+    for x in out:
+        if x["query"] not in best or x["impressions"] > best[x["query"]]["impressions"]:
+            best[x["query"]] = x
+    out = sorted(best.values(), key=lambda x: (-x["impressions"], x["position"]))
     json.dump({"date": today.isoformat(), "window_days": DAYS, "min_words": MIN_WORDS,
                "count": len(out), "queries": out[:300]},
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"   GSC lange Suchanfragen: {len(out)} Anfragen mit ≥{MIN_WORDS} Wörtern ({DAYS} Tage). Top:")
     for x in out[:8]:
-        print(f"     {x['impressions']:>4} Impr · Pos {x['position']:>5} · {x['query'][:80]}")
+        print(f"     {x['impressions']:>4} Impr · Pos {x['position']:>5} · {x['query'][:60]} → {x.get('page','')[-60:]}")
 
 
 if __name__ == "__main__":
