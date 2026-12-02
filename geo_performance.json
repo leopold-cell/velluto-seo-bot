@@ -8108,7 +8108,61 @@
         }
       ],
       "serps_scanned": 79
+    },
+    "2026-12-02": {
+      "aio_serps": 78,
+      "velluto_cited": 0,
+      "competitor_cited": 1,
+      "velluto_gap": 6,
+      "velluto_citation_rate": 0.0,
+      "competitor_citation_rate": 1.3,
+      "total_citations": 65,
+      "velluto_citations": 0,
+      "owned_citation_share": 0.0,
+      "top_cited_domains": [
+        {
+          "domain": "google.com",
+          "citations": 38
+        },
+        {
+          "domain": "cyclingweekly.com",
+          "citations": 5
+        },
+        {
+          "domain": "youtube.com",
+          "citations": 4
+        },
+        {
+          "domain": "outdoorgearlab.com",
+          "citations": 3
+        },
+        {
+          "domain": "cyclingnews.com",
+          "citations": 2
+        },
+        {
+          "domain": "reddit.com",
+          "citations": 2
+        },
+        {
+          "domain": "bikeradar.com",
+          "citations": 2
+        },
+        {
+          "domain": "femmecyclist.com",
+          "citations": 2
+        },
+        {
+          "domain": "cyclist.co.uk",
+          "citations": 2
+        },
+        {
+          "domain": "bolle.com",
+          "citations": 1
+        }
+      ],
+      "serps_scanned": 162
     }
   },
-  "latest": "2026-12-01"
+  "latest": "2026-12-02"
 }

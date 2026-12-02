@@ -1,0 +1,236 @@
+{
+  "review_date": "2026-12-02",
+  "inventory": {
+    "total_articles": 125,
+    "bot_articles": 0
+  },
+  "quality": {
+    "articles_checked": 0,
+    "avg_llm_score": null,
+    "with_issues": 0,
+    "weak": 0,
+    "results": []
+  },
+  "performance": {
+    "window": [
+      "2026-11-04",
+      "2026-12-02"
+    ],
+    "totals": {
+      "curr_impressions": 63312,
+      "curr_clicks": 477,
+      "prev_impressions": 31184,
+      "prev_clicks": 463,
+      "impr_delta_pct": 103.0,
+      "clicks_delta_pct": 3.0
+    },
+    "buckets": {
+      "dead": 0,
+      "weak": 0,
+      "low_ctr": 0,
+      "performing": 0,
+      "no_data": 0
+    },
+    "articles_checked": 0,
+    "has_gsc_data": true,
+    "results": []
+  },
+  "translations": {
+    "target_locales": [
+      "de",
+      "nl",
+      "fr",
+      "es",
+      "it",
+      "da",
+      "nb",
+      "pl",
+      "pt-PT",
+      "sv"
+    ],
+    "articles_checked": 0,
+    "fully_complete": 0,
+    "avg_completeness_pct": 0,
+    "missing_by_locale": {},
+    "articles_needing_fix": [],
+    "results": []
+  },
+  "ui": {
+    "skipped": false,
+    "targets": 0,
+    "broken": 0,
+    "minor": 0,
+    "results": []
+  },
+  "seo_geo": {
+    "technical": {
+      "pages": {
+        "home": {
+          "url": "https://velluto-shop.com/",
+          "ok": true,
+          "status": 200,
+          "title": "Velluto StradaPro | Ultra High Contrast Road Cycling Glasses",
+          "title_len": 60,
+          "meta_description_len": 153,
+          "h1_count": 1,
+          "canonical": true,
+          "canonical_href": "https://velluto-shop.com/",
+          "hreflang_locales": [
+            "da",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "it",
+            "nb",
+            "nl",
+            "pl",
+            "pt",
+            "sv",
+            "x-default"
+          ],
+          "structured_data_types": [
+            "Answer",
+            "BreadcrumbList",
+            "FAQPage",
+            "ListItem",
+            "Organization",
+            "Question",
+            "SearchAction",
+            "WebSite"
+          ],
+          "images": {
+            "total": 60,
+            "missing_alt": 0
+          },
+          "internal_links": 85,
+          "issues": [
+            "hreflang missing for: pt-PT"
+          ]
+        },
+        "collection": {
+          "url": "https://velluto-shop.com/collections/velluto-stradapro-cycling-glasses",
+          "ok": true,
+          "status": 200,
+          "title": "Cycling Glasses | Velluto StradaPro &amp; Chromo",
+          "title_len": 48,
+          "meta_description_len": 161,
+          "h1_count": 1,
+          "canonical": true,
+          "canonical_href": "https://velluto-shop.com/collections/velluto-stradapro-cycling-glasses",
+          "hreflang_locales": [
+            "da",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "it",
+            "nb",
+            "nl",
+            "pl",
+            "pt",
+            "sv",
+            "x-default"
+          ],
+          "structured_data_types": [
+            "BreadcrumbList",
+            "ListItem",
+            "Organization",
+            "SearchAction",
+            "WebSite"
+          ],
+          "images": {
+            "total": 26,
+            "missing_alt": 0
+          },
+          "internal_links": 62,
+          "issues": [
+            "meta description 161 (want ≤160)",
+            "hreflang missing for: pt-PT"
+          ]
+        },
+        "blog": {
+          "url": "https://velluto-shop.com/blogs/velluto-the-magazine",
+          "ok": true,
+          "status": 200,
+          "title": "Velluto - The Magazine",
+          "title_len": 22,
+          "meta_description_len": 0,
+          "h1_count": 1,
+          "canonical": true,
+          "canonical_href": "https://velluto-shop.com/blogs/velluto-the-magazine",
+          "hreflang_locales": [
+            "da",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "it",
+            "nb",
+            "nl",
+            "pl",
+            "pt",
+            "sv",
+            "x-default"
+          ],
+          "structured_data_types": [
+            "BreadcrumbList",
+            "ListItem",
+            "Organization",
+            "SearchAction",
+            "WebSite"
+          ],
+          "images": {
+            "total": 19,
+            "missing_alt": 0
+          },
+          "internal_links": 59,
+          "issues": [
+            "meta description missing (want ≤160)",
+            "hreflang missing for: pt-PT"
+          ]
+        }
+      },
+      "robots_txt": true,
+      "sitemap_xml": true,
+      "sitemap_references_articles": true
+    },
+    "technical_issues": [
+      "home: hreflang missing for: pt-PT",
+      "collection: meta description 161 (want ≤160)",
+      "collection: hreflang missing for: pt-PT",
+      "blog: meta description missing (want ≤160)",
+      "blog: hreflang missing for: pt-PT"
+    ],
+    "geo": {
+      "geo_score": 38,
+      "seo_score": 62,
+      "top_geo_gaps": [
+        "No article HTML provided — cannot verify sourceable answer blocks, definitional summaries, or in-body structured content that AI engines extract for citations",
+        "Blog index lacks meta description entirely, reducing crawlability signals and AI engine trust in the content hub",
+        "Collection page has no FAQ/Q&A schema — product category pages with comparison tables and spec summaries are high-value GEO surfaces that are missing",
+        "No Article or Product structured data detected on blog or collection pages — AI engines rely on schema type signals to identify citable, authoritative content",
+        "No visible citation-ready elements confirmed (stat blocks, named definitions, comparison tables, expert quotes) — these are the primary triggers for AI answer inclusion",
+        "Entity clarity gap: 'Velluto' and 'StradaPro' are not clearly disambiguated as a brand+product pair in structured data beyond Organization schema on the homepage",
+        "No freshness signals detectable (datePublished/dateModified) on article or collection pages — AI engines weight recency heavily for product and how-to queries"
+      ],
+      "top_seo_fixes": [
+        "Add meta description to blog index page (currently 0 chars) — this is a direct crawl and CTR issue",
+        "Trim collection page meta description from 161 to ≤160 characters",
+        "Add hreflang pt-PT to all three pages (home, collection, blog) — currently only pt is present, missing Portugal locale targeting",
+        "Add Article schema (with datePublished, dateModified, author, headline) to all blog post pages",
+        "Add Product and AggregateRating schema to collection/product pages to unlock rich results",
+        "Expand blog page title from 22 characters — it is too short to be keyword-competitive; include primary category term (e.g. 'Road Cycling Glasses | Velluto Magazine')",
+        "Ensure FAQPage schema present on the homepage is also replicated or adapted for collection and key blog posts"
+      ],
+      "quick_wins": [
+        "Write and publish a 150-character meta description for the blog index page immediately — zero-effort, high-impact fix",
+        "Add datePublished and dateModified to existing FAQPage/Article structured data on homepage to signal content freshness to AI crawlers",
+        "Create a pinned 'What are StradaPro cycling glasses?' definitional paragraph (2–3 sentences, entity-rich) at the top of the collection page — this is the single highest-leverage GEO action for citation pull",
+        "Add a comparison table (lens types vs. light conditions vs. contrast level) to the collection page and wrap it with a secondary FAQPage schema block",
+        "Fix pt-PT hreflang across all pages by adding the missing locale tag — one-line template change in Shopify theme"
+      ]
+    }
+  },
+  "autofix": {}
+}
