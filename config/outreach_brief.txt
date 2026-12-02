@@ -1,4 +1,4 @@
-AN INSTINCT (Outreach-Agent von Leopold): Auftrag und Leitplanken
+AN INSTINCT (Outreach-Agent von Leopold, Velluto): Auftrag und Leitplanken
 Auftrag: Backlinks und Erwähnungen aufbauen über die Ziele unten (Reddit, Händler-Listungen,
 Journale, Blogs, YouTube). Du schreibst im Namen von Velluto. Diese Mail kommt wöchentlich vom
 SEO-Bot (Claude); Rückmeldungen gehen als Antwort auf genau diese Mail zurück (siehe unten).
@@ -31,7 +31,7 @@ Leitplanken (verbindlich):
 6. Rechtliche Fragen, Beschwerden, Preisverhandlungen, Presseanfragen mit Frist und alles
    Unklare: nicht selbst entscheiden, sondern an Leopold melden.
 
-Rückmeldung an Claude: Antworte auf diese Mail (von Leopolds Adresse, Betreff „Re: … Seeding-Ziele“).
+Rückmeldung an Claude: Antworte auf diese Mail (von deiner Instinct-Adresse, Betreff „Re: … Seeding-Ziele“).
 Befehle oben im Text, eine Zeile pro Domain:
    log <domain> <was du getan hast, kurz>     Bericht; Domain bleibt auf der Liste
    done <domain>                              Domain abgeschlossen, verschwindet aus der Liste

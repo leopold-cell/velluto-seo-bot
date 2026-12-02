@@ -110,10 +110,26 @@ def classify(domain: str) -> str:
     return "editorial"
 
 
+AGENT_CFG = os.path.join(ROOT, "config", "outreach_agent.yml")
+
+
+def recipient() -> str | None:
+    """Where the weekly mail goes: the outreach agent's address (config/outreach_agent.yml).
+    None = fall back to mailer's default recipient."""
+    try:
+        import yaml
+        return (yaml.safe_load(open(AGENT_CFG, encoding="utf-8")) or {}).get("mail_to") or None
+    except Exception:
+        return None
+
+
 def gate_ok(force: bool) -> bool:
     if force:
         return True
-    last = _load(STATE, {}).get("last_run")
+    st = _load(STATE, {})
+    if st.get("sent_to") != recipient():      # new recipient: send the first mail right away
+        return True
+    last = st.get("last_run")
     if not last:
         return True
     try:
@@ -315,7 +331,7 @@ def main() -> None:
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     with open(STATE, "w", encoding="utf-8") as f:
-        json.dump({"last_run": data["date"]}, f)
+        json.dump({"last_run": data["date"], "sent_to": recipient()}, f)
     text = digest(data)
     print(text)
     if not data["seeding"] and not data["stockist"] and not data.get("hard"):
@@ -323,7 +339,7 @@ def main() -> None:
         return
     try:
         import mailer
-        mailer.send_email(f"📮 Velluto Seeding-Ziele — {data['date']}", text)
+        mailer.send_email(f"📮 Velluto Seeding-Ziele — {data['date']}", text, to=recipient())
     except Exception as e:
         print(f"   ⚠️  email failed: {e}")
 

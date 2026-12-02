@@ -17,7 +17,7 @@ to the next list:
                      agent that replies to the mail: use `log`, not `done`, for a single thread.
 
 Anything else in the reply is kept as a free-text note (read by Claude from the repo).
-Only mail FROM the operator's own address, with "Seeding-Ziele" in the subject, counts;
+Only mail FROM the operator's own address or the outreach agent's address (config/outreach_agent.yml), with "Seeding-Ziele" in the subject, counts;
 quoted text and signatures are ignored; only the verbs above are interpreted.
 
 Usage:
@@ -124,6 +124,14 @@ def main() -> None:
     for k, v in (("skip", []), ("done", {}), ("later", {}), ("notes", []), ("processed", [])):
         state.setdefault(k, v)
     mine = {a.lower() for a in (user, os.getenv("EMAIL_TO", "leopold@velluto-brand.com")) if a}
+    try:                                   # the outreach agent replies from its own address
+        import yaml
+        agent = (yaml.safe_load(open(os.path.join(ROOT, "config", "outreach_agent.yml"),
+                                     encoding="utf-8")) or {}).get("mail_to")
+        if agent:
+            mine.add(agent.lower())
+    except Exception:
+        pass
     since = (dt.date.today() - dt.timedelta(days=DAYS_BACK)).strftime("%d-%b-%Y")
     new = 0
     try:

@@ -1,0 +1,4 @@
+# The outreach agent (Instinct) that works the weekly Seeding-Ziele list (operator, 2026-11-30).
+# scripts/seeding_targets.py sends the mail ONLY to this address (not to the operator any more);
+# scripts/seeding_feedback.py reads replies from it. Change the address here if it ever changes.
+mail_to: 4b5051@mail.instinct.com
