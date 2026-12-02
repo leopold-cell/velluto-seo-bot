@@ -63,13 +63,19 @@ def strip_expired(body: str, today: dt.date) -> tuple[str, int]:
     return _MARKED.sub(_sub, body), removed
 
 
+# The exact headline missed two articles that described the Chromo deal in their own words
+# ("the 2-for-1 offer", "a second pair is free") and stayed live after 30 Nov 2026. Any of
+# these phrases next to an expired offer is reported for a human; nothing is deleted.
+_OFFER_WORDS = re.compile(r"2[- ]for[- ]1|two[- ]for[- ]one|second pair|buy one pair|free pair", re.I)
+
+
 def unmarked_mentions(body: str, offers: list[dict], today: dt.date) -> list[str]:
     """Expired offers whose headline wording is still in the body outside a marker."""
     cleaned = _MARKED.sub("", body)
     low = re.sub(r"<[^>]+>", " ", cleaned).lower()
     hits = []
     for o in offers:
-        if today > o["ends"] and o.get("headline", "").lower() in low:
+        if today > o["ends"] and (o.get("headline", "").lower() in low or _OFFER_WORDS.search(low)):
             hits.append(o["id"])
     return hits
 
