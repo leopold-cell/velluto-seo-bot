@@ -1,7 +1,7 @@
 {
  "goal": "min. 30 SEO/GEO orders per month from season 2027",
  "started": "2026-11-04",
- "next_review": "2026-12-02",
+ "next_review": "2026-12-30",
  "rule": "Change nothing between reviews except the daily queue publishing; at the review compare the 28-day window against this baseline, then adjust once and wait another 28 days.",
  "baseline_2026-11-04": {
   "gsc_28d_clicks": 406,
@@ -21,5 +21,21 @@
   "Gemini/Perplexity pooled generic rate with Wilson interval; ChatGPT first baseline",
   "orders with source search or AI referrers (Shopify) vs 0 in October",
   "Chromo stock/feed status in Merchant Center; offer expiry 2026-11-30 applied to EN and translations"
- ]
+ ],
+ "review_1_2026-12-02": {
+  "gsc_26d_clicks": 471,
+  "gsc_26d_impressions": 55036,
+  "gsc_avg_position": 6.0,
+  "gsc_note": "window 2026-11-04..11-29 (26 daily rows); baseline had 28 rows, so impressions comparison is rough",
+  "seo_orders_2026-11": 0,
+  "ai_orders_2026-11": 0,
+  "blog_clicks_2026-11": 392,
+  "perplexity_4w": "25 of 288 = 8.7 % (6.0-12.5 %); previous 4w 12 of 252 = 4.8 % (2.7-8.1 %): intervals overlap",
+  "gemini_4w": "10 of 288 = 3.5 % (1.9-6.3 %); previous 8 of 288 = 2.8 %: no change",
+  "chatgpt": "still no measurement",
+  "queue_open_keywords": 12,
+  "articles_published_since_2026-11-05": 18,
+  "open_issue": "Chromo 2-for-1 text still live in unmarked articles after 2026-11-30 (chromo-2-for-1-cycling-glasses-deal-what-to-know, black-friday-cycling-glasses-what-a-real-deal-looks-like)",
+  "share_sessions_from_non_delivery_countries_30d": "68 % (Shopify session, 2026-11-29)"
+ }
 }
