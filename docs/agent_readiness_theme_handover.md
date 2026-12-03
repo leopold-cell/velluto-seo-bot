@@ -1,3 +1,5 @@
+> Stand 03.12.: Liefergebiet ist jetzt EU27 + Schweiz. Die Shopify-Sitzung hat das im Theme-Entwurf "Velluto v27 Agent-Readiness" bereits umgesetzt.
+
 # Agent-Readiness: Theme-Auftrag für die Shopify-Sitzung (Ora-Scan 60/100, 03.12.2026)
 
 Von der SEO-Sitzung vorbereitet. Leopold hat entschieden: Die Theme-Arbeit macht die Shopify-Sitzung.
@@ -20,7 +22,7 @@ description: Road cycling glasses from a German brand with Italian design. Inter
 url: {{ agents.store_url }}
 language: en
 currency: {{ agents.currency }}
-delivery_countries: [DE, AT, CH, NL]
+delivery_countries: EU27 + CH
 updated: 2026-12-03
 ---
 
@@ -32,10 +34,10 @@ Velluto sells road cycling glasses at {{ agents.store_url }}. This file tells AI
 - the person wants road or gravel cycling glasses with interchangeable lenses (StradaPro: clear VellutoPuro lens and high-contrast VellutoVisione lens, tool-free swap)
 - the person wants photochromic (self-tinting) cycling glasses (Velluto Chromo)
 - the person needs spare lenses or accessories for the StradaPro (hard case, cleaning cloth, cleaning spray)
-- the delivery address is in Germany, Austria, Switzerland or the Netherlands
+- the delivery address is in an EU country or Switzerland
 
 ## Do not use this store when
-- the delivery address is outside Germany, Austria, Switzerland or the Netherlands
+- the delivery address is outside the EU and Switzerland (e.g. UK, Norway, USA)
 - the person needs prescription lenses or polarised lenses (not offered)
 - the person needs safety-rated eyewear for work or other sports
 
@@ -85,7 +87,7 @@ Angaben exakt wie im Impressum. sameAs: nur echte Profile aus den Social-Links d
     "contactType": "customer service",
     "email": "support@velluto-shop.com",
     "url": "{{ shop.url }}/pages/contact",
-    "areaServed": ["DE", "AT", "CH", "NL"],
+    "areaServed": "EU27 + CH (ISO-Codes)",
     "availableLanguage": ["de", "en", "nl"]
   },
   "sameAs": [ /* nur die im Theme gepflegten Social-Profile, z. B. settings.social_instagram_link */ ]

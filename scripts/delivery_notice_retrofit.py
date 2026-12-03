@@ -12,6 +12,12 @@ English original are not touched.
 Idempotent (marker class velluto-delivery-notice), at most MAX_PER_RUN articles per run,
 no LLM, only REST + GraphQL. Dry-run by default; run.sh passes --apply.
 
+2026-12-03: delivery opened to every EU country and Switzerland. The script now SYNCS the
+notice: it removes it from every locale whose readers are served (es, it, fr, da, pl, pt-PT,
+sv) and keeps a corrected one only where they are not (nb: Norway is outside the EU). It also
+lists English articles that still say delivery is limited to the four old countries
+(data/delivery_mentions.json, report only).
+
 Usage:
   python3 scripts/delivery_notice_retrofit.py            # dry-run
   python3 scripts/delivery_notice_retrofit.py --apply
@@ -26,19 +32,19 @@ sys.path.insert(0, ROOT)
 
 APPLY = "--apply" in sys.argv
 MAX_PER_RUN = 25
-STATE = os.path.join(ROOT, "data", "delivery_notice_state.json")
+STATE = os.path.join(ROOT, "data", "delivery_notice_state_v2.json")
+MENTIONS = os.path.join(ROOT, "data", "delivery_mentions.json")
 MARK = "velluto-delivery-notice"
 
+# Locales that still get a notice, and its wording. Every other locale in OLD_LOCALES has its
+# notice removed. Velluto delivers to the EU27 and Switzerland (2026-12-03).
 TEXT = {
-    "es": "Aviso: Velluto solo entrega actualmente en Alemania, Austria, Suiza y los Países Bajos.",
-    "it": "Nota: Velluto consegna attualmente solo in Germania, Austria, Svizzera e Paesi Bassi.",
-    "fr": "Remarque : Velluto ne livre actuellement qu'en Allemagne, en Autriche, en Suisse et aux Pays-Bas.",
-    "da": "Bemærk: Velluto leverer i øjeblikket kun til Tyskland, Østrig, Schweiz og Holland.",
-    "nb": "Merk: Velluto leverer for øyeblikket bare til Tyskland, Østerrike, Sveits og Nederland.",
-    "pl": "Uwaga: Velluto dostarcza obecnie tylko do Niemiec, Austrii, Szwajcarii i Holandii.",
-    "pt-PT": "Aviso: a Velluto entrega atualmente apenas na Alemanha, Áustria, Suíça e Países Baixos.",
-    "sv": "Observera: Velluto levererar för närvarande bara till Tyskland, Österrike, Schweiz och Nederländerna.",
+    "nb": "Merk: Velluto leverer for øyeblikket til alle EU-land og Sveits, men ikke til Norge.",
 }
+OLD_LOCALES = ["es", "it", "fr", "da", "nb", "pl", "pt-PT", "sv"]
+_NOTICE = re.compile(r'\s*<p\b[^>]*\b' + MARK + r'\b[^>]*>.*?</p>\s*', re.S | re.I)
+_OLD_AREA = re.compile(r"only (?:deliver[s]? )?to Germany, Austria, Switzerland and the Netherlands|"
+                       r"Germany, Austria, Switzerland and the Netherlands only", re.I)
 
 
 def notice_html(lang: str) -> str:
@@ -47,10 +53,13 @@ def notice_html(lang: str) -> str:
 
 
 def add_notice(body: str, lang: str) -> tuple[str, bool]:
-    """Put the notice at the very top. Unchanged when it is already there."""
-    if not body or MARK in body:
+    """Bring the body to the desired state for this locale: no notice, or exactly the current
+    one at the very top. Returns (body, changed)."""
+    if not body:
         return body, False
-    return notice_html(lang) + "\n\n" + body, True
+    clean = _NOTICE.sub("\n", body, count=0).lstrip()
+    want = (notice_html(lang) + "\n\n" + clean) if lang in TEXT else clean
+    return (want, True) if want.strip() != body.strip() else (body, False)
 
 
 def _state() -> set:
@@ -67,7 +76,7 @@ def main() -> None:
 
     api = f"https://{SHOPIFY_STORE}/admin/api/2024-01"
     url = (f"{api}/blogs/{BLOG_ID}/articles.json"
-           "?fields=id,handle&limit=250&published_status=published")
+           "?fields=id,handle,body_html&limit=250&published_status=published")
     arts = []
     while url:
         r = requests.get(url, headers=SHOPIFY_HEADERS, timeout=30)
@@ -77,6 +86,13 @@ def main() -> None:
                     for p in r.headers.get("Link", "").split(",")
                     if 'rel="next"' in p), None)
 
+    mentions = [a["handle"] for a in arts
+                if _OLD_AREA.search(re.sub(r"<[^>]+>", " ", a.get("body_html") or ""))]
+    if APPLY:
+        os.makedirs(os.path.dirname(MENTIONS), exist_ok=True)
+        json.dump({"old_delivery_area": mentions}, open(MENTIONS, "w", encoding="utf-8"), indent=1)
+    if mentions:
+        print(f"  ⚠️  {len(mentions)} Artikel nennen noch das alte Liefergebiet: {mentions[:5]}")
     done = _state()
     todo = [a for a in arts if a["id"] not in done]
     print(f"=== delivery_notice_retrofit [{'APPLY' if APPLY else 'DRY-RUN'}] — "
@@ -86,7 +102,7 @@ def main() -> None:
         gid = f"gid://shopify/Article/{a['id']}"
         digests = None
         ok_all = True
-        for loc in TEXT:
+        for loc in OLD_LOCALES:
             res = graphql_with_vars(
                 "query($id: ID!, $l: String!){ translatableResource(resourceId: $id)"
                 "{ translations(locale: $l){ key value } } }", {"id": gid, "l": loc})
