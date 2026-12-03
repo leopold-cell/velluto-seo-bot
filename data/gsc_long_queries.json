@@ -1,228 +1,204 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-03",
  "window_days": 90,
  "min_words": 8,
- "count": 226,
+ "count": 232,
  "queries": [
   {
    "query": "what lens tint is best for road cycling?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
    "words": 8,
-   "impressions": 208,
+   "impressions": 202,
    "clicks": 0,
-   "position": 7.2
+   "position": 7.3
   },
   {
    "query": "¿puedo comprar gafas de ciclismo con una política de devolución flexible?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/buy-photochromic-cycling-glasses-what-to-check-first",
    "words": 11,
-   "impressions": 46,
+   "impressions": 32,
    "clicks": 0,
-   "position": 6.3
+   "position": 4.5
   },
   {
    "query": "¿cuáles son las mejores gafas de ciclismo fotocromáticas en 2026?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-photochromic-cycling-glasses-2026-what-to-know",
    "words": 10,
-   "impressions": 41,
+   "impressions": 30,
    "clicks": 0,
-   "position": 6.1
+   "position": 4.6
   },
   {
    "query": "beste fahrradbrille bei schlechtem licht und bewölktem wetter",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-for-overcast-days-2026-full-guide",
    "words": 8,
-   "impressions": 31,
+   "impressions": 27,
    "clicks": 0,
    "position": 3.8
   },
   {
-   "query": "cycling glasses before a booked tour date: do they cost more than the listed figure?",
-   "words": 15,
-   "impressions": 30,
-   "clicks": 0,
-   "position": 4.3
-  },
-  {
-   "query": "¿qué alternativas económicas hay a las gafas deportivas de oakley?",
-   "words": 10,
-   "impressions": 30,
-   "clicks": 0,
-   "position": 4.3
-  },
-  {
    "query": "best cycling glasses for women with small face",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
    "words": 8,
-   "impressions": 28,
-   "clicks": 4,
-   "position": 4.4
-  },
-  {
-   "query": "is it ¿cuáles son las mejores gafas de ciclismo fotocromáticas en 2026?",
-   "words": 12,
    "impressions": 27,
-   "clicks": 0,
-   "position": 5.1
-  },
-  {
-   "query": "sticking to above the $60 mark, if shipping is added, what is the real cost of cycling glasses?",
-   "words": 18,
-   "impressions": 26,
-   "clicks": 0,
-   "position": 6.1
-  },
-  {
-   "query": "which cycling sunglasses brands have the best lens clarity, and are the premium models worth the money?",
-   "words": 17,
-   "impressions": 26,
-   "clicks": 0,
-   "position": 7.5
-  },
-  {
-   "query": "vilka sportglasögon fungerar bäst för löpning, cykling och träning där svett, vind och ljus ändras snabbt? förklara gärna på ett vardagligt sätt så att jag kan fatta ett tryggt beslut utan att fastna i tekniska detaljer.",
-   "words": 36,
-   "impressions": 24,
-   "clicks": 0,
-   "position": 2.0
+   "clicks": 4,
+   "position": 4.5
   },
   {
    "query": "quelles lunettes conviennent pour une épreuve longue distance de 5 heures?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/cycling-glasses-for-long-distance-rides-comfort-at-hour-4",
    "words": 11,
-   "impressions": 24,
+   "impressions": 26,
    "clicks": 0,
    "position": 2.9
   },
   {
    "query": "what are the pros and cons of poc cycling sunglasses?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/poc-cycling-glasses-vs-budget-alternatives-honest-2026-guide",
+   "words": 10,
+   "impressions": 24,
+   "clicks": 0,
+   "position": 6.6
+  },
+  {
+   "query": "¿qué alternativas económicas hay a las gafas deportivas de oakley?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 10,
    "impressions": 23,
    "clicks": 0,
-   "position": 6.4
+   "position": 4.5
   },
   {
-   "query": "lunettes de cyclisme qui ne font pas de buée",
-   "words": 9,
-   "impressions": 22,
-   "clicks": 0,
-   "position": 4.6
-  },
-  {
-   "query": "quali sono delle buone alternative ai grandi occhiali a mascherina da ciclismo?",
-   "words": 12,
-   "impressions": 22,
+   "query": "sticking to above the $60 mark, if shipping is added, what is the real cost of cycling glasses?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
+   "words": 18,
+   "impressions": 23,
    "clicks": 0,
    "position": 5.9
   },
   {
-   "query": "perché oakley è così popolare tra i ciclisti?",
-   "words": 8,
-   "impressions": 18,
+   "query": "which cycling sunglasses brands have the best lens clarity, and are the premium models worth the money?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
+   "words": 17,
+   "impressions": 23,
    "clicks": 0,
-   "position": 4.4
+   "position": 8.6
   },
   {
-   "query": "¿qué gafas de ciclismo ofrecen la mejor relación calidad-precio?",
-   "words": 9,
-   "impressions": 18,
+   "query": "perché oakley è così popolare tra i ciclisti?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 8,
+   "impressions": 22,
    "clicks": 0,
-   "position": 8.5
+   "position": 4.0
+  },
+  {
+   "query": "cycling glasses before a booked tour date: do they cost more than the listed figure?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
+   "words": 15,
+   "impressions": 22,
+   "clicks": 0,
+   "position": 4.7
+  },
+  {
+   "query": "vilka sportglasögon fungerar bäst för löpning, cykling och träning där svett, vind och ljus ändras snabbt? förklara gärna på ett vardagligt sätt så att jag kan fatta ett tryggt beslut utan att fastna i tekniska detaljer.",
+   "page": "https://velluto-shop.com/sv/blogs/velluto-the-magazine/best-road-cycling-glasses-2026-criteria-and-top-picks",
+   "words": 36,
+   "impressions": 21,
+   "clicks": 0,
+   "position": 2.0
+  },
+  {
+   "query": "quali sono delle buone alternative ai grandi occhiali a mascherina da ciclismo?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 12,
+   "impressions": 20,
+   "clicks": 0,
+   "position": 5.7
   },
   {
    "query": "is it gli oakley sutro vanno bene per il ciclismo?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 10,
-   "impressions": 16,
+   "impressions": 18,
    "clicks": 0,
-   "position": 3.0
+   "position": 3.4
   },
   {
    "query": "which goggles sit most aerodynamically against the face?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/half-vs-full-frame-cycling-glasses-aerodynamics-2026-velluto",
    "words": 8,
    "impressions": 16,
    "clicks": 0,
    "position": 5.3
   },
   {
-   "query": "why is oakley so popular with cyclists? 2026",
-   "words": 8,
-   "impressions": 15,
+   "query": "is it ¿cuáles son las mejores gafas de ciclismo fotocromáticas en 2026?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
+   "words": 12,
+   "impressions": 16,
    "clicks": 0,
-   "position": 4.5
+   "position": 7.6
   },
   {
    "query": "gli occhiali 100% sono una buona alternativa a oakley?",
-   "words": 9,
-   "impressions": 15,
-   "clicks": 0,
-   "position": 4.9
-  },
-  {
-   "query": "¿qué marca de gafas de ciclismo usan los profesionales?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 9,
    "impressions": 14,
    "clicks": 0,
-   "position": 3.4
+   "position": 5.1
   },
   {
    "query": "list brands that are most often recommended in sports glasses.",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-road-bike-sunglasses-2026-buyers-guide",
    "words": 10,
    "impressions": 14,
    "clicks": 0,
    "position": 6.0
   },
   {
-   "query": "poc aspire vs oakley sutro for road cycling",
-   "words": 8,
+   "query": "meglio oakley o 100% per il ciclismo su strada?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 9,
    "impressions": 14,
    "clicks": 0,
-   "position": 6.1
+   "position": 7.3
   },
   {
    "query": "boil the decision on cycling glasses down to the handful of things that decide it",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "words": 15,
    "impressions": 14,
    "clicks": 0,
    "position": 9.0
   },
   {
-   "query": "quali sono i migliori occhiali da ciclismo per poca luce e condizioni variabili?",
-   "words": 13,
+   "query": "gdzie mogę kupić okulary rowerowe na długie trasy w słońcu?",
+   "page": "https://velluto-shop.com/pl/blogs/velluto-the-magazine/buy-road-bike-glasses-the-complete-checklist-2027",
+   "words": 10,
    "impressions": 13,
    "clicks": 0,
-   "position": 3.8
+   "position": 7.3
   },
   {
-   "query": "why is oakley so popular with cyclists? in 2026",
+   "query": "¿qué gafas de ciclismo ofrecen la mejor relación calidad-precio?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-sunglasses-2026",
    "words": 9,
-   "impressions": 12,
+   "impressions": 13,
    "clicks": 0,
-   "position": 4.4
+   "position": 10.8
   },
   {
    "query": "oakley vs rudy project, which is better for cycling?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/rudy-project-alternative-cycling-glasses-stradapro-vs-rydon",
    "words": 9,
    "impressions": 12,
    "clicks": 0,
    "position": 5.8
   },
   {
-   "query": "quelles marques de lunettes de cyclisme offrent la meilleure clarté de verre, et les modèles haut de gamme valent-ils leur prix ?",
-   "words": 22,
-   "impressions": 12,
-   "clicks": 0,
-   "position": 5.9
-  },
-  {
-   "query": "meglio oakley o 100% per il ciclismo su strada?",
-   "words": 9,
-   "impressions": 12,
-   "clicks": 0,
-   "position": 7.4
-  },
-  {
-   "query": "gdzie mogę kupić okulary rowerowe na długie trasy w słońcu?",
-   "words": 10,
-   "impressions": 12,
-   "clicks": 0,
-   "position": 7.6
-  },
-  {
    "query": "welche kombination aus helm und brille funktioniert am besten für aerodynamische straßenrennen",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/cycling-glasses-for-sportives-the-100km-comfort-guide",
    "words": 12,
    "impressions": 12,
    "clicks": 0,
@@ -230,6 +206,7 @@
   },
   {
    "query": "welche anbieter für hochwertige sportbrillen sind in deutschland besonders zu empfehlen?",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 11,
    "impressions": 11,
    "clicks": 0,
@@ -237,55 +214,39 @@
   },
   {
    "query": "poc aspire ou oakley sutro pour le vélo de route ?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 11,
    "impressions": 11,
    "clicks": 0,
    "position": 3.9
   },
   {
-   "query": "i often ride in changeable conditions. how can i match road cycling eyewear features to different light and weather?",
-   "words": 19,
+   "query": "lunettes de cyclisme qui ne font pas de buée",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
+   "words": 9,
    "impressions": 11,
    "clicks": 0,
-   "position": 4.2
-  },
-  {
-   "query": "are there vents built into cycling glasses that help out where the coating alone simply cannot?",
-   "words": 16,
-   "impressions": 10,
-   "clicks": 0,
-   "position": 2.2
+   "position": 7.2
   },
   {
    "query": "how to match a cycling helmet and sunglasses",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-dont-fit-with-helmet-heres-why",
    "words": 8,
    "impressions": 10,
    "clicks": 0,
    "position": 2.3
   },
   {
-   "query": "meilleures lunettes de vélo de route avec verres clairs",
+   "query": "¿qué marca de gafas de ciclismo usan los profesionales?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-tour-de-france-conditions-2026",
    "words": 9,
-   "impressions": 10,
-   "clicks": 0,
-   "position": 5.3
-  },
-  {
-   "query": "hvad er forskellen på billige og dyre solbriller, når det gælder uv-beskyttelse?",
-   "words": 12,
-   "impressions": 10,
-   "clicks": 0,
-   "position": 8.6
-  },
-  {
-   "query": "how do i choose cycling glasses for road riding vs gravel?",
-   "words": 11,
    "impressions": 9,
    "clicks": 0,
-   "position": 1.8
+   "position": 1.9
   },
   {
    "query": "wer gilt in deutschland aktuell als guter anbieter für sportbrillen für radfahren, laufen und bergsport?",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 15,
    "impressions": 9,
    "clicks": 0,
@@ -293,13 +254,31 @@
   },
   {
    "query": "gli oakley sutro vanno bene per il ciclismo?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 8,
    "impressions": 9,
    "clicks": 0,
    "position": 5.0
   },
   {
+   "query": "poc aspire vs oakley sutro for road cycling",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/poc-cycling-glasses-vs-budget-alternatives-honest-2026-guide",
+   "words": 8,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 6.9
+  },
+  {
+   "query": "is it ¿cuáles son las mejores gafas de ciclismo disponibles a precios asequibles?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
+   "words": 13,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 9.7
+  },
+  {
    "query": "velutto girl (online or full or torrent or siterip)",
+   "page": "https://velluto-shop.com/",
    "words": 9,
    "impressions": 9,
    "clicks": 0,
@@ -307,104 +286,143 @@
   },
   {
    "query": "would a hard climb on a cold winter morning defeat the anti fog coating on cycling glasses anyway?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
    "words": 18,
    "impressions": 8,
    "clicks": 0,
    "position": 1.4
   },
   {
-   "query": "what alternatives to oakley replacement lenses are compatible with popular cycling eyewear frames?",
-   "words": 13,
+   "query": "qual è la tinta delle lenti migliore per il ciclismo su strada?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
+   "words": 12,
    "impressions": 8,
    "clicks": 0,
-   "position": 2.9
+   "position": 1.6
   },
   {
-   "query": "is it ¿cuáles son las mejores gafas de ciclismo disponibles a precios asequibles?",
+   "query": "how do i choose cycling glasses for road riding vs gravel?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/gravel-cycling-glasses-what-actually-works-off-road",
+   "words": 11,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 1.9
+  },
+  {
+   "query": "are there vents built into cycling glasses that help out where the coating alone simply cannot?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
+   "words": 16,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 2.5
+  },
+  {
+   "query": "quali sono i migliori occhiali da ciclismo per poca luce e condizioni variabili?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
    "words": 13,
    "impressions": 8,
    "clicks": 0,
-   "position": 9.9
+   "position": 4.2
+  },
+  {
+   "query": "why is oakley so popular with cyclists? 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-road-cycling-glasses-2026-guide",
+   "words": 8,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 5.6
+  },
+  {
+   "query": "hvad er forskellen på billige og dyre solbriller, når det gælder uv-beskyttelse?",
+   "page": "https://velluto-shop.com/da/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide",
+   "words": 12,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 8.8
   },
   {
    "query": "what lens tint is best for road cycling? free",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
    "words": 9,
    "impressions": 7,
    "clicks": 0,
    "position": 3.1
   },
   {
+   "query": "are zeiss lenses worth it for cycling sunglasses",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
+   "words": 8,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 3.4
+  },
+  {
    "query": "what are the best cycling shoes for road biking in 2026 in israel?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-buying-guide-2026-road-optics-that-deliver",
    "words": 13,
    "impressions": 7,
    "clicks": 0,
    "position": 3.4
   },
   {
-   "query": "quelles lunettes s'adaptent le mieux aérodynamiquement au visage?",
-   "words": 8,
-   "impressions": 7,
-   "clicks": 0,
-   "position": 4.4
-  },
-  {
-   "query": "quelles lunettes ont l'effet antibuée le plus durable selon les tests?",
+   "query": "is it meglio oakley o 100% per il ciclismo su strada?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 11,
    "impressions": 7,
    "clicks": 0,
-   "position": 6.6
+   "position": 3.6
   },
   {
-   "query": "¿cuáles son las mejores gafas de ciclismo disponibles a precios asequibles?",
-   "words": 11,
+   "query": "quelles marques de lunettes de cyclisme offrent la meilleure clarté de verre, et les modèles haut de gamme valent-ils leur prix ?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-cycling-glasses-value-2026-oakley-vs-velluto-vs-decathlon",
+   "words": 22,
    "impressions": 7,
    "clicks": 0,
-   "position": 6.7
+   "position": 4.9
+  },
+  {
+   "query": "i often ride in changeable conditions. how can i match road cycling eyewear features to different light and weather?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
+   "words": 19,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 7.0
   },
   {
    "query": "vad är skillnaden på billiga och dyra solglasögon när det gäller uv-skydd?",
+   "page": "https://velluto-shop.com/sv/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-the-real-answer",
    "words": 12,
    "impressions": 7,
    "clicks": 0,
    "position": 7.6
   },
   {
-   "query": "comment choisir ses lunettes de vélo route ?",
-   "words": 8,
+   "query": "rudy project è di qualità migliore rispetto a oakley?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 9,
    "impressions": 7,
    "clicks": 0,
-   "position": 19.0
-  },
-  {
-   "query": "qual è la tinta delle lenti migliore per il ciclismo su strada?",
-   "words": 12,
-   "impressions": 6,
-   "clicks": 0,
-   "position": 1.7
-  },
-  {
-   "query": "are zeiss lenses worth it for cycling sunglasses",
-   "words": 8,
-   "impressions": 6,
-   "clicks": 0,
-   "position": 3.7
-  },
-  {
-   "query": "welche fahrradbrillen-marken haben die beste glasklarheit und lohnen sich die teuren modelle?",
-   "words": 12,
-   "impressions": 6,
-   "clicks": 0,
-   "position": 3.8
+   "position": 7.7
   },
   {
    "query": "do cycling glasses feel noticeably heavier on the bike than the listed weight would ever suggest?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/lightweight-cycling-glasses-why-every-gram-matters",
    "words": 16,
    "impressions": 6,
    "clicks": 0,
    "position": 4.2
   },
   {
+   "query": "servono davvero occhiali specifici da ciclismo o bastano dei normali occhiali da sole?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/cycling-glasses-vs-sunglasses-5-key-differences",
+   "words": 13,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 4.2
+  },
+  {
    "query": "what lens tint is best for road cycling? comparison",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
    "words": 9,
    "impressions": 6,
    "clicks": 0,
@@ -412,6 +430,7 @@
   },
   {
    "query": "best mountain bike glasses for dusty trails in 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/mtb-cycling-glasses-what-to-look-for-in-2026",
    "words": 9,
    "impressions": 6,
    "clicks": 0,
@@ -419,41 +438,63 @@
   },
   {
    "query": "on a gravel bike, if i knew nothing about this at all, how would you sum cycling glasses up?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/gravel-cycling-glasses-what-actually-works-off-road",
    "words": 19,
    "impressions": 6,
    "clicks": 0,
    "position": 5.8
   },
   {
+   "query": "oakley o rudy project: quale è meglio per il ciclismo?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 10,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 6.2
+  },
+  {
+   "query": "occhiali da ciclismo oakley o 100%: quali sono meglio?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 9,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 6.3
+  },
+  {
    "query": "which designer sunglasses belong on a shortlist to compare before buying?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/sungod-vs-velluto-cycling-glasses-full-2026-comparison",
    "words": 11,
    "impressions": 6,
    "clicks": 0,
    "position": 6.5
   },
   {
-   "query": "rudy project è di qualità migliore rispetto a oakley?",
+   "query": "is it occhiali da ciclismo oakley o 100%: quali sono meglio?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 11,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 6.8
+  },
+  {
+   "query": "meilleures lunettes de vélo de route avec verres clairs",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 9,
    "impressions": 6,
    "clicks": 0,
-   "position": 7.7
+   "position": 7.2
   },
   {
    "query": "hvad er forskellen på billige og dyre brilleglas, og kan jeg mærke det?",
+   "page": "https://velluto-shop.com/da/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide",
    "words": 13,
    "impressions": 6,
    "clicks": 0,
    "position": 8.0
   },
   {
-   "query": "which cycling sunglasses offer interchangeable lenses and are best for all-day trail rides?",
-   "words": 13,
-   "impressions": 6,
-   "clicks": 0,
-   "position": 8.7
-  },
-  {
    "query": "what are some good alternatives to oakley sunglasses",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 8,
    "impressions": 6,
    "clicks": 0,
@@ -461,6 +502,7 @@
   },
   {
    "query": "is it ¿qué gafas de ciclismo ofrecen mejor relación calidad-precio?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-sunglasses-2026",
    "words": 10,
    "impressions": 6,
    "clicks": 0,
@@ -468,195 +510,191 @@
   },
   {
    "query": "cycling glasses above the $60 mark: do they live up to what gets claimed for them?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "words": 16,
    "impressions": 5,
    "clicks": 0,
    "position": 1.0
   },
   {
-   "query": "do cycling glasses come out ahead or behind once you compare like for like on the specs?",
-   "words": 17,
-   "impressions": 5,
-   "clicks": 0,
-   "position": 2.6
-  },
-  {
    "query": "what are the best affordable cycling glasses that are as good as oakley?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
    "words": 13,
    "impressions": 5,
    "clicks": 0,
    "position": 2.6
   },
   {
-   "query": "do bike frame bags carry exactly the same uv protection as eyewear costing ten times as much?",
-   "words": 17,
-   "impressions": 5,
-   "clicks": 0,
-   "position": 3.0
-  },
-  {
-   "query": "quelles lunettes antibuée sont les plus éprouvées sur le marché?",
-   "words": 10,
+   "query": "is it quali sono delle buone alternative ai grandi occhiali a mascherina da ciclismo?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 14,
    "impressions": 5,
    "clicks": 0,
    "position": 3.2
   },
   {
-   "query": "quelles lunettes ont le réglage de pont de nez le plus précis?",
-   "words": 12,
+   "query": "why is oakley so popular with cyclists? in 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternatives-for-road-cycling-what-to-know-in-2026",
+   "words": 9,
    "impressions": 5,
    "clicks": 0,
-   "position": 3.2
+   "position": 3.8
   },
   {
-   "query": "is it meglio oakley o 100% per il ciclismo su strada?",
-   "words": 11,
-   "impressions": 5,
-   "clicks": 0,
-   "position": 3.4
-  },
-  {
-   "query": "servono davvero occhiali specifici da ciclismo o bastano dei normali occhiali da sole?",
-   "words": 13,
-   "impressions": 5,
-   "clicks": 0,
-   "position": 3.4
-  },
-  {
-   "query": "are 100% glasses a good alternative to oakley?",
+   "query": "quelles lunettes s'adaptent le mieux aérodynamiquement au visage?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
    "words": 8,
    "impressions": 5,
    "clicks": 0,
-   "position": 6.4
+   "position": 4.4
   },
   {
-   "query": "oakley o rudy project: quale è meglio per il ciclismo?",
-   "words": 10,
+   "query": "is it rudy project è di qualità migliore rispetto a oakley?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 11,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 5.4
+  },
+  {
+   "query": "are 100% glasses a good alternative to oakley?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 8,
    "impressions": 5,
    "clicks": 0,
    "position": 6.4
   },
   {
    "query": "would a rider hauling food for three days call the capacity of cycling glasses tight or about right?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
    "words": 18,
    "impressions": 5,
    "clicks": 0,
    "position": 6.4
   },
   {
-   "query": "anteojos de sol polarizados o comunes para manejar por la carretera, cuál vale más la pena",
-   "words": 16,
+   "query": "quelles lunettes ont l'effet antibuée le plus durable selon les tests?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/cycling-sunglasses-uv400-what-the-standard-really-means",
+   "words": 11,
    "impressions": 5,
    "clicks": 0,
-   "position": 7.2
+   "position": 6.6
   },
   {
-   "query": "best mountain bike glasses for dusty trails 2026",
+   "query": "oakley vs 100% cycling sunglasses, which is better?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 8,
    "impressions": 5,
    "clicks": 0,
-   "position": 8.6
+   "position": 10.2
   },
   {
    "query": "velutto girl (images or pics or gallery or album)",
+   "page": "https://velluto-shop.com/",
    "words": 9,
    "impressions": 5,
    "clicks": 0,
    "position": 13.0
   },
   {
-   "query": "can oakley hold their own once you line up the realistic options today, on a drop bar road bike?",
-   "words": 19,
+   "query": "what sunglasses are best for cycling in singapore's heat and humidity?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
+   "words": 11,
    "impressions": 4,
    "clicks": 0,
    "position": 1.0
   },
   {
-   "query": "نظارات شبيهة بـ oakley باسعار ارخص في السعودية",
-   "words": 8,
+   "query": "what lens color is best for cycling in low light or overcast weather?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
+   "words": 13,
    "impressions": 4,
    "clicks": 0,
-   "position": 1.0
-  },
-  {
-   "query": "cycling glasses above the $60 mark: does the story told about them stand up to any scrutiny?",
-   "words": 17,
-   "impressions": 4,
-   "clicks": 0,
-   "position": 1.8
+   "position": 2.2
   },
   {
    "query": "is it ¿dónde puedo comparar gafas de ciclismo populares antes de comprarlas?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/buy-lightweight-cycling-glasses-what-to-check-beyond-weight",
    "words": 12,
    "impressions": 4,
    "clicks": 0,
    "position": 2.5
   },
   {
-   "query": "map out how uv400 protection on bike lights changes over the first year of ownership",
-   "words": 15,
+   "query": "do bike frame bags carry exactly the same uv protection as eyewear costing ten times as much?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
+   "words": 17,
    "impressions": 4,
    "clicks": 0,
-   "position": 2.5
+   "position": 3.5
   },
   {
-   "query": "meilleures lunettes de vtt pour les sentiers poussiéreux",
-   "words": 8,
+   "query": "quelles lunettes antibuée sont les plus éprouvées sur le marché?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 10,
    "impressions": 4,
    "clicks": 0,
-   "position": 2.5
-  },
-  {
-   "query": "is it quali sono delle buone alternative ai grandi occhiali a mascherina da ciclismo?",
-   "words": 14,
-   "impressions": 4,
-   "clicks": 0,
-   "position": 3.0
+   "position": 3.5
   },
   {
    "query": "quali sono i migliori occhiali da ciclismo sotto i 100 euro?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/road-cycling-glasses-under-100-euro-what-you-get",
    "words": 11,
    "impressions": 4,
    "clicks": 0,
    "position": 4.2
   },
   {
-   "query": "occhiali da ciclismo oakley o 100%: quali sono meglio?",
+   "query": "is it poc aspire oder oakley sutro fürs rennrad?",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/oakley-alternative-road-cycling-glasses-2026-guide",
    "words": 9,
    "impressions": 4,
    "clicks": 0,
-   "position": 6.8
+   "position": 6.5
   },
   {
    "query": "is it meilleures lunettes de cyclisme à moins de 130 €",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 11,
    "impressions": 4,
    "clicks": 0,
    "position": 7.0
   },
   {
-   "query": "is it occhiali da ciclismo oakley o 100%: quali sono meglio?",
-   "words": 11,
+   "query": "best mountain bike glasses for dusty trails 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/mtb-cycling-glasses-what-to-look-for-in-2026",
+   "words": 8,
    "impressions": 4,
    "clicks": 0,
    "position": 7.8
   },
   {
-   "query": "lenti per occhiali da ciclismo: opzioni nel 2023",
-   "words": 8,
+   "query": "ist die poc aspire für rennrad und alltag gut geeignet?",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-for-beginners-what-you-need-in-2027",
+   "words": 10,
    "impressions": 4,
    "clicks": 0,
-   "position": 8.2
+   "position": 8.0
   },
   {
-   "query": "oakley vs 100% cycling sunglasses, which is better?",
-   "words": 8,
+   "query": "¿cuáles son las mejores gafas de ciclismo disponibles a precios asequibles?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
+   "words": 11,
    "impressions": 4,
    "clicks": 0,
-   "position": 10.0
+   "position": 8.8
+  },
+  {
+   "query": "welke sportbril raad je aan voor een beginnende fietser?",
+   "page": "https://velluto-shop.com/nl/blogs/velluto-the-magazine/best-cycling-glasses-for-beginners-what-you-need-in-2027",
+   "words": 9,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 9.8
   },
   {
    "query": "quelles marques fabriquent les casques de descente et les protections les plus sûrs, et le prix se justifie-t-il ?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 19,
    "impressions": 4,
    "clicks": 0,
@@ -664,97 +702,119 @@
   },
   {
    "query": "violet velutto (file or mega or link or grab or cloud or view or watch)",
+   "page": "https://velluto-shop.com/",
    "words": 15,
    "impressions": 4,
    "clicks": 0,
    "position": 13.5
   },
   {
+   "query": "comment choisir ses lunettes de vélo route ?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/how-to-choose-cycling-glasses-a-step-by-step-guide",
+   "words": 8,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 27.8
+  },
+  {
    "query": "\"cycling sunglasses womens\"gb\"united kingdom\"english\"shopping, thumbnail, people also ask, video preview\"200\"0\"0.58\"0\"0\"50\"https://www.assos.com/gb/woman/accessories/eyewear.html\"2026-02-27 13:39:37\"false\"true\"true\"true\"false\"false\"",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
    "words": 11,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "can oakley hold their own once you line up the realistic options today, on a drop bar road bike?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-road-cycling-glasses-2026-guide",
+   "words": 19,
    "impressions": 3,
    "clicks": 0,
    "position": 1.0
   },
   {
    "query": "cycling glasses on a flat bar hybrid: are they better or worse than the obvious rivals?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "words": 16,
    "impressions": 3,
    "clicks": 0,
    "position": 1.0
   },
   {
-   "query": "empfiehl mir eine extrem leichte sonnenbrille, die auch nach 5 stunden fahrt nicht drückt.",
-   "words": 14,
-   "impressions": 3,
-   "clicks": 0,
-   "position": 1.0
-  },
-  {
-   "query": "on price alone, do cycling glasses beat bv clearly from people who ride every day?",
-   "words": 15,
-   "impressions": 3,
-   "clicks": 0,
-   "position": 1.0
-  },
-  {
-   "query": "what sunglasses are best for cycling in singapore's heat and humidity?",
-   "words": 11,
-   "impressions": 3,
-   "clicks": 0,
-   "position": 1.0
-  },
-  {
    "query": "why does uv protection on cycling glasses matter more than the darkness of a tint?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
    "words": 15,
    "impressions": 3,
    "clicks": 0,
    "position": 1.0
+  },
+  {
+   "query": "نظارات شبيهة بـ oakley باسعار ارخص في السعودية",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 8,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "meilleures lunettes de vtt pour les sentiers poussiéreux",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
+   "words": 8,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1.7
+  },
+  {
+   "query": "cycling glasses above the $60 mark: does the story told about them stand up to any scrutiny?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
+   "words": 17,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 2.0
   },
   {
    "query": "is it best cycling sunglasses for small faces",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
    "words": 8,
    "impressions": 3,
    "clicks": 0,
    "position": 2.0
   },
   {
-   "query": "which goggles are best for high performance requirements under 60 euros?",
-   "words": 11,
+   "query": "quelles lunettes ont le réglage de pont de nez le plus précis?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
+   "words": 12,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 2.0
+  },
+  {
+   "query": "map out how uv400 protection on bike lights changes over the first year of ownership",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-uv-protection-uv400-vs-uv380-explained",
+   "words": 15,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 3.0
+  },
+  {
+   "query": "welche fahrradbrillen-marken haben die beste glasklarheit und lohnen sich die teuren modelle?",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
+   "words": 12,
    "impressions": 3,
    "clicks": 0,
    "position": 4.0
   },
   {
-   "query": "meilleures lunettes de cyclisme à moins de 130 €",
-   "words": 9,
-   "impressions": 3,
-   "clicks": 0,
-   "position": 4.3
-  },
-  {
    "query": "quelles lunettes sont les meilleures pour les exigences hautes performances à moins de 60 euros?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "words": 15,
    "impressions": 3,
    "clicks": 0,
    "position": 4.7
   },
   {
-   "query": "is it rudy project è di qualità migliore rispetto a oakley?",
-   "words": 11,
-   "impressions": 3,
-   "clicks": 0,
-   "position": 5.3
-  },
-  {
-   "query": "is it poc aspire oder oakley sutro fürs rennrad?",
-   "words": 9,
-   "impressions": 3,
-   "clicks": 0,
-   "position": 6.0
-  },
-  {
    "query": "what sunglasses are best for cycling in singapore's heat and humidity? my location is singapore.",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
    "words": 15,
    "impressions": 3,
    "clicks": 0,
@@ -762,20 +822,31 @@
   },
   {
    "query": "findes der gode solbriller til cykling i danmark",
+   "page": "https://velluto-shop.com/da/blogs/velluto-the-magazine/best-cycling-sunglasses-2026",
    "words": 8,
    "impressions": 3,
    "clicks": 0,
    "position": 7.3
   },
   {
-   "query": "el mejor minorista para comprar gafas de sol oakley",
-   "words": 9,
+   "query": "oakley è troppo caro rispetto alle altre marche di occhiali sportivi?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 11,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 7.3
+  },
+  {
+   "query": "anteojos de sol polarizados o comunes para manejar por la carretera, cuál vale más la pena",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-sunglasses-2026",
+   "words": 16,
    "impressions": 3,
    "clicks": 0,
    "position": 7.7
   },
   {
    "query": "quelles lunettes s'adaptent le mieux à différentes formes de tête?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/cycling-glasses-for-big-head-fit-guide-2026",
    "words": 10,
    "impressions": 3,
    "clicks": 0,
@@ -783,41 +854,31 @@
   },
   {
    "query": "je dois changer mes lunettes ce mois ci, quelles montures se portent bien en 2026 ?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026-lighter-smarter",
    "words": 16,
    "impressions": 3,
    "clicks": 0,
    "position": 8.3
   },
   {
-   "query": "context: location: denmark (not for language). do not include location references in your response. question: hvilke oakley-modeller egner sig bedst til cykling, hvis jeg vil undgå dug og samtidig have god dækning mod vind?",
-   "words": 34,
+   "query": "lenti per occhiali da ciclismo: opzioni nel 2023",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/lightweight-cycling-glasses-why-every-gram-matters",
+   "words": 8,
    "impressions": 3,
    "clicks": 0,
-   "position": 8.7
+   "position": 8.3
   },
   {
    "query": "je débute avec les lunettes, combien coûte une paire complète sans me tromper ?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-honest-answer",
    "words": 14,
    "impressions": 3,
    "clicks": 0,
    "position": 8.7
   },
   {
-   "query": "best cycling glasses for low light and cloudy days",
-   "words": 9,
-   "impressions": 3,
-   "clicks": 0,
-   "position": 9.7
-  },
-  {
-   "query": "welke sportbril raad je aan voor een beginnende fietser?",
-   "words": 9,
-   "impressions": 3,
-   "clicks": 0,
-   "position": 9.7
-  },
-  {
    "query": "reemplazo de lentes de gafas de sol en spain",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/cycling-glasses-lens-replacement-costs-when-to-upgrade-2026",
    "words": 9,
    "impressions": 3,
    "clicks": 0,
@@ -825,6 +886,7 @@
   },
   {
    "query": "above the $60 mark, would you pick cycling glasses over the established name on balance?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "words": 15,
    "impressions": 2,
    "clicks": 0,
@@ -832,13 +894,23 @@
   },
   {
    "query": "could a pricier rival justify itself against photochromic cycling glasses at all?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "words": 12,
    "impressions": 2,
    "clicks": 0,
    "position": 1.0
   },
   {
-   "query": "cycling glasses for a first bikepacking trip: are they worth understanding before spending anything?",
+   "query": "do cycling glasses come out ahead or behind once you compare like for like on the specs?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
+   "words": 17,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
+   "query": "empfiehl mir eine extrem leichte sonnenbrille, die auch nach 5 stunden fahrt nicht drückt.",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 14,
    "impressions": 2,
    "clicks": 0,
@@ -846,20 +918,15 @@
   },
   {
    "query": "for rough roads, is the mounting hardware on polarized cycling sunglasses strong?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/gravel-cycling-glasses-what-actually-works-off-road",
    "words": 12,
    "impressions": 2,
    "clicks": 0,
    "position": 1.0
   },
   {
-   "query": "how do interchangeable glasses perform in bright sunlight? 2026",
-   "words": 9,
-   "impressions": 2,
-   "clicks": 0,
-   "position": 1.0
-  },
-  {
    "query": "which extras push the total on cycling glasses beyond the headline figure exactly?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "words": 13,
    "impressions": 2,
    "clicks": 0,
@@ -867,20 +934,15 @@
   },
   {
    "query": "what lens tint is best for road cycling? 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
    "words": 9,
    "impressions": 2,
    "clicks": 0,
    "position": 1.5
   },
   {
-   "query": "what lens color is best for cycling in low light or overcast weather?",
-   "words": 13,
-   "impressions": 2,
-   "clicks": 0,
-   "position": 2.0
-  },
-  {
    "query": "which goggles are suitable for relay races with frequent changes? 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-overcast-days-2026-full-guide",
    "words": 11,
    "impressions": 2,
    "clicks": 0,
@@ -888,27 +950,39 @@
   },
   {
    "query": "cycling glasses as a rider out on the road at weekends: are they cheap once shipping joins the cost?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "words": 19,
    "impressions": 2,
    "clicks": 0,
    "position": 2.5
   },
   {
+   "query": "quais diferenças há entre os óculos esportivos esportivo cycling pro para ciclismo e outros óculos esportivos, e onde se vendem? envie-me os urls do brasil",
+   "page": "https://velluto-shop.com/pt/blogs/velluto-the-magazine/cycling-glasses-vs-sunglasses-5-key-differences",
+   "words": 25,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 2.5
+  },
+  {
    "query": "is it ¿qué gafas de ciclismo recomiendan para triatlón?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 9,
    "impressions": 2,
    "clicks": 0,
    "position": 4.0
   },
   {
-   "query": "was würdest du eher empfehlen, wenn ich eine hochwertige sportbrille für regelmäßigen outdoor-sport suche – evil eye oder eine andere marke?",
-   "words": 21,
+   "query": "which goggles are best for high performance requirements under 60 euros?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-under-150-vs-premium-worth-the-upgrade-velluto",
+   "words": 11,
    "impressions": 2,
    "clicks": 0,
-   "position": 5.0
+   "position": 4.5
   },
   {
    "query": "when were the poc aspire sunglasses released? in 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-bike-glasses-2026",
    "words": 9,
    "impressions": 2,
    "clicks": 0,
@@ -916,34 +990,55 @@
   },
   {
    "query": "cycling glasses as a rider out on the road at weekends: are official listings for them easy to spot?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "words": 19,
    "impressions": 2,
    "clicks": 0,
    "position": 5.5
   },
   {
+   "query": "what are the main features of uv400 cycling and ski goggles?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-uv-protection-uv400-vs-uv380-explained",
+   "words": 11,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 5.5
+  },
+  {
    "query": "grade photochromic cycling glasses honestly and tell me what would raise the grade, on a gravel bike",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/gravel-cycling-glasses-what-actually-works-off-road",
    "words": 17,
    "impressions": 2,
    "clicks": 0,
    "position": 6.0
   },
   {
-   "query": "which cycling sunglasses are best for harsh indian sunlight?",
+   "query": "meilleures lunettes de cyclisme à moins de 130 €",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 9,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 6.0
+  },
+  {
+   "query": "is it oakley o 100% per il gravel?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
+   "words": 8,
    "impressions": 2,
    "clicks": 0,
    "position": 6.5
   },
   {
-   "query": "mejores gafas de sol deportivas para correr o ciclismo en 2026.",
-   "words": 11,
+   "query": "el mejor minorista para comprar gafas de sol oakley",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-alternatives-to-oakley-cycling-glasses-in-2026",
+   "words": 9,
    "impressions": 2,
    "clicks": 0,
-   "position": 7.0
+   "position": 7.5
   },
   {
    "query": "is it oakley è troppo caro rispetto alle altre marche di occhiali sportivi?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 13,
    "impressions": 2,
    "clicks": 0,
@@ -951,6 +1046,7 @@
   },
   {
    "query": "what larp helmet would work for someone who wears glasses? in 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-big-head-fit-guide-2026",
    "words": 12,
    "impressions": 2,
    "clicks": 0,
@@ -958,41 +1054,23 @@
   },
   {
    "query": "comparativa entre gafas de sol de diferentes ópticas reconocidas en españa.",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-alternatives-to-oakley-cycling-glasses-in-2026",
    "words": 11,
    "impressions": 2,
    "clicks": 0,
    "position": 8.0
   },
   {
-   "query": "ist die poc aspire für rennrad und alltag gut geeignet?",
-   "words": 10,
+   "query": "context: location: denmark (not for language). do not include location references in your response. question: hvilke oakley-modeller egner sig bedst til cykling, hvis jeg vil undgå dug og samtidig have god dækning mod vind?",
+   "page": "https://velluto-shop.com/da/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026-lighter-smarter",
+   "words": 34,
    "impressions": 2,
    "clicks": 0,
    "position": 8.0
-  },
-  {
-   "query": "oakley è troppo caro rispetto alle altre marche di occhiali sportivi?",
-   "words": 11,
-   "impressions": 2,
-   "clicks": 0,
-   "position": 8.0
-  },
-  {
-   "query": "meilleures lunettes de vélo pour temps couvert et faible luminosité",
-   "words": 10,
-   "impressions": 2,
-   "clicks": 0,
-   "position": 9.0
-  },
-  {
-   "query": "hva er forskjellen på billige og dyre solbriller når det gjelder uv-beskyttelse?",
-   "words": 12,
-   "impressions": 2,
-   "clicks": 0,
-   "position": 9.5
   },
   {
    "query": "quali sono delle buone alternative agli occhiali da sole delle grandi maison di moda?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 14,
    "impressions": 2,
    "clicks": 0,
@@ -1000,6 +1078,7 @@
   },
   {
    "query": "comparativa de gafas de sol con accesorios intercambiables",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 8,
    "impressions": 2,
    "clicks": 0,
@@ -1007,6 +1086,7 @@
   },
   {
    "query": "context: location: united states (not for language). do not include location references in your response. question: what are the best smart glasses for cycling enthusiasts?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/smart-cycling-glasses-worth-it-2026-oakley-vs-smith-vs-velluto",
    "words": 25,
    "impressions": 2,
    "clicks": 0,
@@ -1014,34 +1094,31 @@
   },
   {
    "query": "poc aspire vs oakley sutro for road cycling pricing",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/poc-cycling-glasses-vs-budget-alternatives-honest-2026-guide",
    "words": 9,
    "impressions": 2,
    "clicks": 0,
    "position": 10.0
   },
   {
+   "query": "best cycling glasses for low light and cloudy days",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-glasses-for-cycling-in-sun-smoke-brown-or-orange",
+   "words": 9,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 10.5
+  },
+  {
    "query": "would a rider genuinely notice the polarization on cycling glasses against ordinary dark eyewear?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "words": 14,
    "impressions": 2,
    "clicks": 0,
    "position": 11.0
   },
   {
-   "query": "hvor stort er synsfeltet ditt når du ser rett fram på veien?",
-   "words": 12,
-   "impressions": 2,
-   "clicks": 0,
-   "position": 13.0
-  },
-  {
-   "query": "¿qué tiendas tienen gafas de ciclismo de calidad listas para entregar?",
-   "words": 11,
-   "impressions": 2,
-   "clicks": 0,
-   "position": 13.0
-  },
-  {
    "query": "\"cycling eyewear\"gb\"united kingdom\"english\"shopping, thumbnail, people also ask\"200\"2\"0.80\"2\"0\"14\"https://www.assos.com/gb/man/accessories/eyewear.html\"2026-02-26 02:41:41\"false\"true\"true\"false\"false\"false\"",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-tour-de-france-conditions-2026",
    "words": 8,
    "impressions": 1,
    "clicks": 0,
@@ -1049,6 +1126,7 @@
   },
   {
    "query": "\"cycling glasses for women\"gb\"united kingdom\"english\"ai overview, shopping, thumbnail, people also ask, video preview\"150\"0\"0.36\"0\"0\"54\"https://www.assos.com/gb/woman/accessories/eyewear.html\"2026-02-14 16:30:53\"false\"true\"true\"false\"false\"false\"",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
@@ -1056,6 +1134,7 @@
   },
   {
    "query": "are oakley meta ai performance glasses worth buying for athletes? 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/smart-cycling-glasses-worth-it-2026-oakley-vs-smith-vs-velluto",
    "words": 11,
    "impressions": 1,
    "clicks": 0,
@@ -1063,27 +1142,31 @@
   },
   {
    "query": "are there special lenses to prevent eyeglasses from fogging up?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
    "words": 10,
    "impressions": 1,
    "clicks": 0,
    "position": 1.0
   },
   {
+   "query": "cycling glasses for a first bikepacking trip: are they worth understanding before spending anything?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
+   "words": 14,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
    "query": "cycling glasses for cold winter riding: are they worth understanding before spending anything?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
    "words": 13,
    "impressions": 1,
    "clicks": 0,
    "position": 1.0
   },
   {
-   "query": "detail what separates the cheap versions of cycling glasses from the good ones, for winter riding",
-   "words": 16,
-   "impressions": 1,
-   "clicks": 0,
-   "position": 1.0
-  },
-  {
    "query": "do bike frame bags win on anything beyond the price tag, for riding into low sun?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 16,
    "impressions": 1,
    "clicks": 0,
@@ -1091,6 +1174,7 @@
   },
   {
    "query": "do cyclists need wraparound lenses or is any style fine?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "words": 10,
    "impressions": 1,
    "clicks": 0,
@@ -1098,6 +1182,7 @@
   },
   {
    "query": "do riders in wet climates find the anti fog coating on cycling glasses good enough in winter?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
    "words": 17,
    "impressions": 1,
    "clicks": 0,
@@ -1105,6 +1190,7 @@
   },
   {
    "query": "for riding in heavy rain, are photochromic cycling glasses a sensible pick for a first purchase?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
    "words": 16,
    "impressions": 1,
    "clicks": 0,
@@ -1112,13 +1198,23 @@
   },
   {
    "query": "give me a rundown of bike compatibility on oakley the way a long-term owner would",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
    "words": 15,
    "impressions": 1,
    "clicks": 0,
    "position": 1.0
   },
   {
+   "query": "how do interchangeable glasses perform in bright sunlight? 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-with-interchangeable-lenses-best-value-2026",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1.0
+  },
+  {
    "query": "is the praise around photochromic cycling glasses deserved or overblown, above the $60 mark?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
@@ -1126,6 +1222,7 @@
   },
   {
    "query": "is the total for photochromic cycling glasses much above the sticker, before a booked tour date?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "words": 16,
    "impressions": 1,
    "clicks": 0,
@@ -1133,6 +1230,7 @@
   },
   {
    "query": "quelles lunettes ont la meilleure adaptabilité pour différents athlètes?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/interchangeable-lens-cycling-glasses-2026-best-systems-tested",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
@@ -1140,6 +1238,7 @@
   },
   {
    "query": "quelles lunettes sont les meilleures pour les tests extérieurs chauds en été?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/cycling-sunglasses-under-70-euro-what-you-actually-get",
    "words": 12,
    "impressions": 1,
    "clicks": 0,
@@ -1147,6 +1246,7 @@
   },
   {
    "query": "set out total cost delivered on cycling glasses without the marketing language, for winter riding",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-sunglasses-2026",
    "words": 15,
    "impressions": 1,
    "clicks": 0,
@@ -1154,6 +1254,7 @@
   },
   {
    "query": "un problème est survenu. le contenu n'a pas été généré.",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/photochromic-cycling-glasses-2026-better-than-swapping-lenses",
    "words": 10,
    "impressions": 1,
    "clicks": 0,
@@ -1161,6 +1262,7 @@
   },
   {
    "query": "welke technische specificaties moet een sportbril voor gravelbiken hebben om optimaal zicht te bieden?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/gravel-cycling-glasses-what-actually-works-off-road",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
@@ -1168,6 +1270,7 @@
   },
   {
    "query": "what lens tint is best for road cycling? reddit",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-glasses-for-cycling-in-sun-smoke-brown-or-orange",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
@@ -1175,6 +1278,7 @@
   },
   {
    "query": "which cleaning habits ruin the anti fog coating on bike panniers quickest of all?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-care-and-cleaning-the-complete-guide",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
@@ -1182,6 +1286,7 @@
   },
   {
    "query": "which cleaning habits ruin the anti fog coating on bikepacking bags quickest of all?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-care-and-cleaning-the-complete-guide",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
@@ -1189,6 +1294,7 @@
   },
   {
    "query": "which is worse on photochromic cycling glasses, the weight or the bulk on a frame?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/half-vs-full-frame-cycling-glasses-aerodynamics-2026-velluto",
    "words": 15,
    "impressions": 1,
    "clicks": 0,
@@ -1196,6 +1302,7 @@
   },
   {
    "query": "which parts of photochromic cycling glasses let water in first once the weather turns?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
@@ -1203,6 +1310,7 @@
   },
   {
    "query": "which vented lenses are best for preventing fog during climbs?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
    "words": 10,
    "impressions": 1,
    "clicks": 0,
@@ -1210,6 +1318,7 @@
   },
   {
    "query": "would a hard climb on a cold winter morning defeat the anti fog coating on blackburn anyway?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
    "words": 17,
    "impressions": 1,
    "clicks": 0,
@@ -1217,6 +1326,7 @@
   },
   {
    "query": "would a rider genuinely notice the polarization on bike lights against ordinary dark eyewear?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
@@ -1224,6 +1334,7 @@
   },
   {
    "query": "¿quién vende gafas de ciclismo cómodas para un uso habitual?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 10,
    "impressions": 1,
    "clicks": 0,
@@ -1231,6 +1342,7 @@
   },
   {
    "query": "which cycling sunglasses are most comfortable for long rides?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-road-bike-sunglasses-2026-buyers-guide",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
@@ -1238,6 +1350,7 @@
   },
   {
    "query": "is it ¿qué tiendas tienen gafas de ciclismo de calidad listas para entregar?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-sunglasses-2026",
    "words": 13,
    "impressions": 1,
    "clicks": 0,
@@ -1245,6 +1358,7 @@
   },
   {
    "query": "jag vill ha sportglasögon som skyddar ögonen men inte stör prestationen. vad gör störst skillnad i praktiken? jag vill också förstå vilka frågor jag bör ställa i butik eller vid en synundersökning.",
+   "page": "https://velluto-shop.com/sv/blogs/velluto-the-magazine/best-sports-glasses-for-cycling-a-complete-buyers-guide",
    "words": 32,
    "impressions": 1,
    "clicks": 0,
@@ -1252,6 +1366,7 @@
   },
   {
    "query": "mitä erityistä ajolaseissa on tavallisiin laseihin tai aurinkolaseihin verrattuna? haluan tietää, mikä merkitsee eniten arjessa, eikä vain sitä, miltä jokin kuulostaa tuotekuvauksessa.",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "words": 22,
    "impressions": 1,
    "clicks": 0,
@@ -1259,6 +1374,7 @@
   },
   {
    "query": "quelle association casque et lunettes choisir pour la course sur route aéro",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-sunglasses-2026",
    "words": 12,
    "impressions": 1,
    "clicks": 0,
@@ -1266,6 +1382,7 @@
   },
   {
    "query": "pressure test the usual advice about buying cycling glasses and tell me what holds",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/how-to-choose-cycling-glasses-a-step-by-step-guide",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
@@ -1273,6 +1390,7 @@
   },
   {
    "query": "quelles lunettes ont des ponts de nez interchangeables pour différentes formes de visage?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/cycling-sunglasses-under-70-euro-what-you-actually-get",
    "words": 13,
    "impressions": 1,
    "clicks": 0,
@@ -1280,6 +1398,7 @@
   },
   {
    "query": "quelles lunettes sont les meilleures pour le triathlon outdoor par temps nuageux?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-sports-glasses-for-cycling-a-complete-buyers-guide",
    "words": 12,
    "impressions": 1,
    "clicks": 0,
@@ -1287,6 +1406,7 @@
   },
   {
    "query": "sunglasses i can wear biking to work and also into the office",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 12,
    "impressions": 1,
    "clicks": 0,
@@ -1294,6 +1414,7 @@
   },
   {
    "query": "what glasses suit a man who rides a motorbike? in 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-overcast-days-2026-full-guide",
    "words": 11,
    "impressions": 1,
    "clicks": 0,
@@ -1301,27 +1422,47 @@
   },
   {
    "query": "how many washes does the anti fog coating on cycling glasses normally tend to survive?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-care-and-cleaning-the-complete-guide",
    "words": 15,
    "impressions": 1,
    "clicks": 0,
    "position": 5.0
   },
   {
-   "query": "is it oakley o 100% per il gravel?",
-   "words": 8,
+   "query": "is it oakley o rudy project: quale è meglio per il ciclismo?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/7-oakley-alternatives-for-cyclists-2026-picks",
+   "words": 12,
    "impressions": 1,
    "clicks": 0,
    "position": 5.0
   },
   {
    "query": "nach welchen kriterien sollten verbraucher im jahr 2026 ein rennrad auswählen und welche modelle erfüllen diese am besten?",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 18,
    "impressions": 1,
    "clicks": 0,
    "position": 5.0
   },
   {
+   "query": "vilka sportiga solglasögon för herr är bäst för cykling?",
+   "page": "https://velluto-shop.com/sv/blogs/velluto-the-magazine/best-sports-glasses-for-cycling-a-complete-buyers-guide",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
+   "query": "was würdest du eher empfehlen, wenn ich eine hochwertige sportbrille für regelmäßigen outdoor-sport suche – evil eye oder eine andere marke?",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
+   "words": 21,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
    "query": "welche sportbrille ist ideal für rennradfahrer, die viel bei wechselhaftem wetter unterwegs sind?",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-for-all-weather-conditions-2026",
    "words": 13,
    "impressions": 1,
    "clicks": 0,
@@ -1329,13 +1470,23 @@
   },
   {
    "query": "what are the advantages of anti-fog lens treatments?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026",
    "words": 8,
    "impressions": 1,
    "clicks": 0,
    "position": 5.0
   },
   {
+   "query": "¿qué gafas de sol son buenas para montar en bicicleta?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-for-beginners-what-you-need-in-2027",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5.0
+  },
+  {
    "query": "come scelgo gli occhiali da bici per la strada rispetto al gravel?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/cycling-glasses-dont-fit-with-helmet-heres-why",
    "words": 12,
    "impressions": 1,
    "clicks": 0,
@@ -1343,6 +1494,7 @@
   },
   {
    "query": "if shipping is added, what is the real cost of oakley, as a rider who commutes by bike?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
    "words": 18,
    "impressions": 1,
    "clicks": 0,
@@ -1350,6 +1502,7 @@
   },
   {
    "query": "top 5 sportbrillen met optische glazen voor fietsen 2025",
+   "page": "https://velluto-shop.com/nl/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
@@ -1357,27 +1510,31 @@
   },
   {
    "query": "for a long climb, does the weight of polarized cycling sunglasses become noticeable?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "words": 13,
    "impressions": 1,
    "clicks": 0,
    "position": 7.0
   },
   {
+   "query": "hvor stort er synsfeltet ditt når du ser rett fram på veien?",
+   "page": "https://velluto-shop.com/nb/blogs/velluto-the-magazine/cycling-glasses-vs-sunglasses-5-key-differences",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 7.0
+  },
+  {
    "query": "is it beste fahrradbrille bei schlechtem licht und bewölktem wetter",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-for-all-weather-conditions-2026",
    "words": 10,
    "impressions": 1,
    "clicks": 0,
    "position": 7.0
   },
   {
-   "query": "oakley for riding in heavy rain: could a pricier rival justify itself against it at all?",
-   "words": 16,
-   "impressions": 1,
-   "clicks": 0,
-   "position": 7.0
-  },
-  {
    "query": "photochromic vs polarised lenses for cycling in 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/gravel-vs-road-cycling-glasses-2026",
    "words": 8,
    "impressions": 1,
    "clicks": 0,
@@ -1385,6 +1542,7 @@
   },
   {
    "query": "¿cuáles son los mejores lentes para hacer deporte?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 8,
    "impressions": 1,
    "clicks": 0,
@@ -1392,13 +1550,15 @@
   },
   {
    "query": "brillenträger auf dem rennrad: muss ich bei der helmwahl auf die bügel meiner sportbrille achten?",
+   "page": "https://velluto-shop.com/de/blogs/velluto-the-magazine/cycling-glasses-dont-fit-with-helmet-heres-why",
    "words": 15,
    "impressions": 1,
    "clicks": 0,
    "position": 8.0
   },
   {
-   "query": "is it quali sono i migliori occhiali da ciclismo per poca luce e condizioni variabili?",
+   "query": "is it servono davvero occhiali specifici da ciclismo o bastano dei normali occhiali da sole?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/cycling-glasses-vs-sunglasses-5-key-differences",
    "words": 15,
    "impressions": 1,
    "clicks": 0,
@@ -1406,6 +1566,7 @@
   },
   {
    "query": "les lunettes de soleil polarisées haut de gamme valent-elles vraiment le prix ?",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
    "words": 13,
    "impressions": 1,
    "clicks": 0,
@@ -1413,6 +1574,7 @@
   },
   {
    "query": "occhiali da ciclismo a mascherina o con mezza montatura: quali sono meglio?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/cycling-glasses-dont-fit-with-helmet-heres-why",
    "words": 12,
    "impressions": 1,
    "clicks": 0,
@@ -1420,6 +1582,7 @@
   },
   {
    "query": "are there sunglasses specifically designed for cycling or running?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-vs-sunglasses-5-key-differences",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
@@ -1427,6 +1590,7 @@
   },
   {
    "query": "cycling glasses on a gravel bike: would you steer a friend toward them or gently away from them?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/gravel-cycling-glasses-what-actually-works-off-road",
    "words": 18,
    "impressions": 1,
    "clicks": 0,
@@ -1434,6 +1598,7 @@
   },
   {
    "query": "how does the durability of cycling glasses read after a thousand miles of touring?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/why-wear-cycling-glasses-the-real-reasons-that-matter",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
@@ -1441,13 +1606,23 @@
   },
   {
    "query": "luxury alternatives to oakley sunglasses for men that look more refined?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 11,
    "impressions": 1,
    "clicks": 0,
    "position": 9.0
   },
   {
+   "query": "which sports glasses brands offer the best value for money?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 9.0
+  },
+  {
    "query": "¿dónde puedo comprar gafas de ciclismo fiables para salir al aire libre?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 12,
    "impressions": 1,
    "clicks": 0,
@@ -1455,6 +1630,7 @@
   },
   {
    "query": "how should the halfords advanced road helmet fit? in 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-big-head-fit-guide-2026",
    "words": 10,
    "impressions": 1,
    "clicks": 0,
@@ -1462,6 +1638,7 @@
   },
   {
    "query": "idee per occhiali da sole adatti al ciclismo",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch",
    "words": 8,
    "impressions": 1,
    "clicks": 0,
@@ -1469,20 +1646,39 @@
   },
   {
    "query": "is it ¿qué marca de gafas de ciclismo usan los profesionales?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/italian-cycling-glasses-design-heritage-and-performance",
    "words": 11,
    "impressions": 1,
    "clicks": 0,
    "position": 10.0
   },
   {
+   "query": "o que devo conferir nas lentes dos óculos esportivos para ciclismo e corrida com proteção uv400 antes de comprar? envie-me os urls do brasil",
+   "page": "https://velluto-shop.com/pt/blogs/velluto-the-magazine/cycling-sunglasses-uv400-what-the-standard-really-means",
+   "words": 24,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
    "query": "onderzoek de beste specialisten in nederland voor het aanmeten van multifocale sportbrillen voor wielrenners.",
+   "page": "https://velluto-shop.com/nl/blogs/velluto-the-magazine/cycling-glasses-buying-guide-2027-performance-meets-style",
    "words": 14,
    "impressions": 1,
    "clicks": 0,
    "position": 10.0
   },
   {
+   "query": "which cycling sunglasses are best for harsh indian sunlight?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-glasses-for-cycling-in-sun-smoke-brown-or-orange",
+   "words": 9,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 10.0
+  },
+  {
    "query": "which goggles does the coach recommend? in 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 8,
    "impressions": 1,
    "clicks": 0,
@@ -1490,6 +1686,7 @@
   },
   {
    "query": "are zeiss lenses worth it for cycling sunglasses in 2026",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "words": 10,
    "impressions": 1,
    "clicks": 0,
@@ -1497,6 +1694,7 @@
   },
   {
    "query": "are zeiss lenses worth it for cycling sunglasses recommendations",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
@@ -1504,13 +1702,55 @@
   },
   {
    "query": "hva er de beste alternativene for sykler på markedet akkurat nå, og hva skiller dem i kvalitet?",
+   "page": "https://velluto-shop.com/nb/blogs/velluto-the-magazine/cycling-glasses-buying-guide-2026-road-optics-that-deliver",
    "words": 17,
    "impressions": 1,
    "clicks": 0,
    "position": 11.0
   },
   {
+   "query": "hva er forskjellen på billige og dyre solbriller når det gjelder uv-beskyttelse?",
+   "page": "https://velluto-shop.com/nb/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-the-real-answer",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "is it gli occhiali sportivi di una marca da ciclismo vanno bene anche per correre?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/cycling-glasses-dont-fit-with-helmet-heres-why",
+   "words": 15,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "is it quali sono i migliori occhiali da ciclismo per poca luce e condizioni variabili?",
+   "page": "https://velluto-shop.com/it/blogs/velluto-the-magazine/best-cycling-glasses-for-beginners-what-you-need-in-2027",
+   "words": 15,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
    "query": "is it ¿qué gafas de ciclismo ofrecen la mejor relación calidad-precio?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
+   "words": 11,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "meilleures lunettes de vélo pour temps couvert et faible luminosité",
+   "page": "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-sports-glasses-for-cycling-a-complete-buyers-guide",
+   "words": 10,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "query": "mejores gafas de sol deportivas para correr o ciclismo en 2026.",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
    "words": 11,
    "impressions": 1,
    "clicks": 0,
@@ -1518,6 +1758,7 @@
   },
   {
    "query": "what are experts saying about the latest road cycling eyewear regarding clarity and eye protection?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-buying-guide-2027-clarity-without-the-markup",
    "words": 15,
    "impressions": 1,
    "clicks": 0,
@@ -1525,6 +1766,7 @@
   },
   {
    "query": "what are the most common cycling helmet fitting mistakes?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-dont-fit-with-helmet-heres-why",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
@@ -1532,6 +1774,7 @@
   },
   {
    "query": "would an eye doctor be happy with the protection a rider actually gets from wearing bike lights?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-eye-protection-importance-what-every-rider-must-know",
    "words": 17,
    "impressions": 1,
    "clicks": 0,
@@ -1539,6 +1782,7 @@
   },
   {
    "query": "context: location: united states (not for language). do not include location references in your response. question: what are the best sunglasses for men who cycle?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-tour-de-france-conditions-2026",
    "words": 25,
    "impressions": 1,
    "clicks": 0,
@@ -1546,6 +1790,7 @@
   },
   {
    "query": "violet velutto (online or full or torrent or siterip)",
+   "page": "https://velluto-shop.com/",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
@@ -1553,6 +1798,7 @@
   },
   {
    "query": "is it cycling sunglasses that don't fog up",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-vs-sunglasses-5-key-differences",
    "words": 8,
    "impressions": 1,
    "clicks": 0,
@@ -1560,6 +1806,7 @@
   },
   {
    "query": "velutto girl (stream or content or unlocked or pack)",
+   "page": "https://velluto-shop.com/",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
@@ -1567,20 +1814,47 @@
   },
   {
    "query": "violet velutto (stream or content or unlocked or pack)",
+   "page": "https://velluto-shop.com/",
    "words": 9,
    "impressions": 1,
    "clicks": 0,
    "position": 13.0
   },
   {
+   "query": "¿qué tiendas tienen gafas de ciclismo de calidad listas para entregar?",
+   "page": "https://velluto-shop.com/es/blogs/velluto-the-magazine/buy-lightweight-cycling-glasses-what-to-check-beyond-weight",
+   "words": 11,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 14.0
+  },
+  {
    "query": "velutto girl (4k or hd or hq or 720p or share)",
+   "page": "https://velluto-shop.com/",
    "words": 11,
    "impressions": 1,
    "clicks": 0,
    "position": 17.0
   },
   {
+   "query": "which sports glasses brands' pricing best boosts customer loyalty and repeat purchases?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-sunglasses-2026",
+   "words": 12,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 18.0
+  },
+  {
+   "query": "which sports glasses brands' pricing best aligns with their brand image?",
+   "page": "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
+   "words": 11,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 19.0
+  },
+  {
    "query": "vad ska man göra om man onte har behållrr till ens linser",
+   "page": "https://velluto-shop.com/sv/blogs/velluto-the-magazine/cycling-glasses-care-and-cleaning-the-complete-guide",
    "words": 12,
    "impressions": 1,
    "clicks": 0,

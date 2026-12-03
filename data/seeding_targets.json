@@ -1,30 +1,29 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "seeding": [
-  {
-   "domain": "reddit.com",
-   "type": "reddit",
-   "name": "",
-   "keywords": [
-    "best cycling sunglasses",
-    "best value cycling glasses"
-   ],
-   "best_rank": 99,
-   "ai_cited": 25,
-   "ai_cited_velluto_absent": 22,
-   "score": 115
-  },
   {
    "domain": "youtube.com",
    "type": "youtube",
    "name": "",
    "keywords": [
-    "cycling sunglasses"
+    "best cycling sunglasses"
    ],
    "best_rank": 99,
-   "ai_cited": 21,
-   "ai_cited_velluto_absent": 16,
+   "ai_cited": 18,
+   "ai_cited_velluto_absent": 13,
    "score": 110
+  },
+  {
+   "domain": "reddit.com",
+   "type": "reddit",
+   "name": "",
+   "keywords": [
+    "best value cycling glasses"
+   ],
+   "best_rank": 99,
+   "ai_cited": 24,
+   "ai_cited_velluto_absent": 21,
+   "score": 105
   },
   {
    "domain": "agu.com",
@@ -55,19 +54,6 @@
    "ai_cited": 22,
    "ai_cited_velluto_absent": 21,
    "score": 90
-  },
-  {
-   "domain": "femmecyclist.com",
-   "type": "editorial",
-   "name": "Femmecyclist",
-   "keywords": [
-    "best cycling sunglasses",
-    "cycling sunglasses"
-   ],
-   "best_rank": 99,
-   "ai_cited": 3,
-   "ai_cited_velluto_absent": 3,
-   "score": 86
   },
   {
    "domain": "polarizedclub.com",
@@ -170,6 +156,18 @@
    "score": 76
   },
   {
+   "domain": "femmecyclist.com",
+   "type": "editorial",
+   "name": "Femmecyclist",
+   "keywords": [
+    "best cycling sunglasses"
+   ],
+   "best_rank": 99,
+   "ai_cited": 2,
+   "ai_cited_velluto_absent": 2,
+   "score": 74
+  },
+  {
    "domain": "kita.de",
    "type": "editorial",
    "name": "Kita",
@@ -219,26 +217,13 @@
    "name": "",
    "keywords": [
     "best cycling sunglasses",
-    "best value cycling glasses",
-    "cycling sunglasses"
-   ],
-   "best_rank": 99,
-   "ai_cited": 59,
-   "ai_cited_velluto_absent": 50,
-   "score": 120
-  },
-  {
-   "domain": "cyclingnews.com",
-   "type": "hard",
-   "name": "",
-   "keywords": [
-    "best cycling sunglasses",
+    "best road cycling sunglasses",
     "best value cycling glasses"
    ],
    "best_rank": 99,
-   "ai_cited": 49,
-   "ai_cited_velluto_absent": 45,
-   "score": 110
+   "ai_cited": 57,
+   "ai_cited_velluto_absent": 48,
+   "score": 120
   },
   {
    "domain": "outdoorgearlab.com",
@@ -246,37 +231,48 @@
    "name": "Outdoorgearlab",
    "keywords": [
     "best cycling sunglasses",
+    "best road cycling sunglasses",
     "best value cycling glasses"
    ],
    "best_rank": 99,
    "ai_cited": 43,
    "ai_cited_velluto_absent": 37,
-   "score": 110
-  },
-  {
-   "domain": "cyclist.co.uk",
-   "type": "hard",
-   "name": "Cyclist",
-   "keywords": [
-    "best cycling sunglasses",
-    "cycling sunglasses"
-   ],
-   "best_rank": 99,
-   "ai_cited": 20,
-   "ai_cited_velluto_absent": 19,
-   "score": 110
+   "score": 120
   },
   {
    "domain": "bikeradar.com",
    "type": "hard",
    "name": "",
    "keywords": [
-    "best cycling sunglasses"
+    "best cycling sunglasses",
+    "best road cycling sunglasses"
    ],
    "best_rank": 99,
    "ai_cited": 64,
    "ai_cited_velluto_absent": 59,
+   "score": 110
+  },
+  {
+   "domain": "cyclingnews.com",
+   "type": "hard",
+   "name": "",
+   "keywords": [
+    "best value cycling glasses"
+   ],
+   "best_rank": 99,
+   "ai_cited": 48,
+   "ai_cited_velluto_absent": 44,
    "score": 100
+  },
+  {
+   "domain": "cyclist.co.uk",
+   "type": "hard",
+   "name": "Cyclist",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 18,
+   "ai_cited_velluto_absent": 17,
+   "score": 90
   },
   {
    "domain": "bikerumor.com",
@@ -373,5 +369,5 @@
  ],
  "contacted": [],
  "activity": [],
- "n_domains": 357
+ "n_domains": 356
 }
