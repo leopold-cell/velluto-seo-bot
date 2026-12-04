@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "title": "Best Cycling Glasses for Hot Weather 2026: Full Guide",
+    "url": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-hot-weather-2026-full-guide",
+    "topic": "best cycling glasses for hot weather",
+    "keyword": "best cycling glasses for hot weather",
+    "lang": "en",
+    "phase": 1,
+    "tags": "cycling glasses,road cycling,velluto,StradaPro",
+    "translations": {
+      "de": {
+        "keyword": "beste fahrradbrille bei hitze kaufen",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
+      },
+      "nl": {
+        "keyword": "beste wielrenbril warm weer kopen",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
+      },
+      "fr": {
+        "keyword": "meilleures lunettes velo chaleur acheter",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
+      },
+      "es": {
+        "keyword": "mejores gafas ciclismo calor comprar",
+        "intent": "Cyclist searching to buy cycling glasses optimized for hot weather riding.",
+        "volume": 0
+      },
+      "it": {
+        "keyword": "miglior occhiale ciclismo caldo acquistare",
+        "intent": "Cyclist ready to purchase cycling glasses designed for hot weather performance.",
+        "volume": 0
+      }
+    }
+  }
+]

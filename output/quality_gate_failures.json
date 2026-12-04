@@ -3,23 +3,6 @@
     "passed": false,
     "auto_fixes": [
       "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
-      "[FACT] claims photochromic lenses — Velluto doesn't offer these",
-      "[FACT] claims polarized lenses — Velluto doesn't offer these"
-    ],
-    "primary_keyword": "Rudy Project alternative cycling glasses",
-    "market": "US",
-    "checked_at": "2026-07-05T04:58:12.980457Z",
-    "title": "Rudy Project Alternative Cycling Glasses: StradaPro Tested",
-    "brief_topic": "Rudy Project alternative cycling glasses"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
       "injected 1 related-article internal link(s)",
       "replaced em-dashes with commas"
     ],
@@ -3397,6 +3380,21 @@
     "market": "US",
     "checked_at": "2026-11-30T06:06:09.725769Z",
     "title": "Best Cycling Glasses for Winter Riding 2027: Clear Vision",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected StradaPro collection (money-page) link",
+      "injected 2 related-article internal link(s)"
+    ],
+    "hard_issues": [
+      "[FACT] claims polarized lenses — no Velluto product has these — Stelle: „…the polarised question. polarised lenses are common in general sports eyewear and genuinely…“"
+    ],
+    "primary_keyword": "best cycling glasses for hot weather",
+    "market": "US",
+    "checked_at": "2026-12-04T05:39:45.041445Z",
+    "title": "Best Cycling Glasses for Hot Weather 2026: Fit Guide",
     "brief_topic": null
   }
 ]
