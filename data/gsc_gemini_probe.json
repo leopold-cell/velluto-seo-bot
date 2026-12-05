@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-05",
+ "types": {
+  "web": {
+   "ok": true,
+   "clicks": 303,
+   "impressions": 19740,
+   "top_pages": [
+    [
+     "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
+     48,
+     1456
+    ],
+    [
+     "https://velluto-shop.com/de",
+     29,
+     509
+    ],
+    [
+     "https://velluto-shop.com/",
+     25,
+     1596
+    ],
+    [
+     "https://velluto-shop.com/de/products/velluto-night-glow-led-valve-caps",
+     20,
+     338
+    ],
+    [
+     "https://velluto-shop.com/de/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes",
+     16,
+     889
+    ],
+    [
+     "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
+     14,
+     6658
+    ],
+    [
+     "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
+     13,
+     601
+    ],
+    [
+     "https://velluto-shop.com/products/velluto-night-glow-led-valve-caps",
+     13,
+     139
+    ],
+    [
+     "https://velluto-shop.com/collections/all",
+     12,
+     922
+    ],
+    [
+     "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
+     12,
+     424
+    ]
+   ]
+  },
+  "gemini": {
+   "ok": false,
+   "status": 400,
+   "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'type' (type.googleapis.com/google.searchconsole.v1.searchanalytics.SearchType), \\\"gemini\\\"\",\n    \"errors\": [\n      {\n        \"message\""
+  },
+  "geminiApp": {
+   "ok": false,
+   "status": 400,
+   "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'type' (type.googleapis.com/google.searchconsole.v1.searchanalytics.SearchType), \\\"geminiApp\\\"\",\n    \"errors\": [\n      {\n        \"messa"
+  },
+  "aiMode": {
+   "ok": false,
+   "status": 400,
+   "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'type' (type.googleapis.com/google.searchconsole.v1.searchanalytics.SearchType), \\\"aiMode\\\"\",\n    \"errors\": [\n      {\n        \"message\""
+  },
+  "ai_mode": {
+   "ok": false,
+   "status": 400,
+   "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'type' (type.googleapis.com/google.searchconsole.v1.searchanalytics.SearchType), \\\"ai_mode\\\"\",\n    \"errors\": [\n      {\n        \"message"
+  },
+  "googleAiMode": {
+   "ok": false,
+   "status": 400,
+   "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'type' (type.googleapis.com/google.searchconsole.v1.searchanalytics.SearchType), \\\"googleAiMode\\\"\",\n    \"errors\": [\n      {\n        \"me"
+  },
+  "aiOverview": {
+   "ok": false,
+   "status": 400,
+   "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'type' (type.googleapis.com/google.searchconsole.v1.searchanalytics.SearchType), \\\"aiOverview\\\"\",\n    \"errors\": [\n      {\n        \"mess"
+  },
+  "discover": {
+   "ok": true,
+   "clicks": 0,
+   "impressions": 0,
+   "top_pages": []
+  },
+  "news": {
+   "ok": true,
+   "clicks": 0,
+   "impressions": 0,
+   "top_pages": []
+  }
+ },
+ "search_appearance": [
+  [
+   "REVIEW_SNIPPET",
+   0,
+   2
+  ],
+  [
+   "TRANSLATED_RESULT",
+   0,
+   15
+  ],
+  [
+   "PRODUCT_SNIPPETS",
+   37,
+   1474
+  ],
+  [
+   "MERCHANT_LISTINGS",
+   0,
+   1
+  ]
+ ],
+ "found": []
+}
