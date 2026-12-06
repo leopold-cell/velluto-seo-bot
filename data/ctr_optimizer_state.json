@@ -220,22 +220,17 @@
   }
  },
  "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-dont-fit-with-helmet-heres-why": {
-  "last_optimized": "2026-09-18",
+  "last_optimized": "2026-12-06",
   "article_id": 618392453461,
   "before": {
-   "ctr": 1.52,
-   "position": 6.0,
-   "impressions": 264,
+   "ctr": 0.76,
+   "position": 7.3,
+   "impressions": 395,
    "title": "Cycling Glasses Don't Fit With Helmet? Here's Why"
   },
-  "seo_title": "Cycling Glasses & Helmet Fit: 5 Quick Solutions",
-  "meta_description": "Why cycling glasses press into your helmet and exact fixes, plus how UV400 lenses stay secure. Find your comfortable setup now.",
-  "measured": {
-   "date": "2026-10-02",
-   "ctr_before": 1.52,
-   "ctr_after": 1.06,
-   "outcome": "no_lift"
-  }
+  "seo_title": "Cycling Glasses & Helmet Fit: 5 Solutions",
+  "meta_description": "Glasses pressing into your helmet? Learn why it happens and 5 practical fixes to wear both comfortably. Expert tips inside.",
+  "measured": null
  },
  "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026": {
   "last_optimized": "2026-09-04",
@@ -326,16 +321,16 @@
   "measured": null
  },
  "https://velluto-shop.com/blogs/velluto-the-magazine/rudy-project-alternative-cycling-glasses-stradapro-vs-rydon": {
-  "last_optimized": "2026-11-22",
+  "last_optimized": "2026-12-06",
   "article_id": 618568417621,
   "before": {
-   "ctr": 0.27,
-   "position": 4.8,
-   "impressions": 366,
+   "ctr": 0.78,
+   "position": 6.0,
+   "impressions": 257,
    "title": "Rudy Project Alternative Cycling Glasses: StradaPro vs Rydon"
   },
-  "seo_title": "Rudy Project Alternatives: 7 Cycling Glasses Compared",
-  "meta_description": "Looking for Rudy Project alternatives? Compare top cycling glasses by weight, lens swap options, and UV400 protection. Find your perfect fit.",
+  "seo_title": "Rudy Project Alternatives: 5 Cycling Glasses Compared",
+  "meta_description": "Find the best Rudy Project alternative. Compare specs, lens swaps, UV400 protection, weight. German-made options with lifetime guarantees.",
   "measured": null
  },
  "https://velluto-shop.com/blogs/velluto-the-magazine/blurry-vision-at-high-speed-cycling-causes-and-fixes": {
@@ -401,6 +396,19 @@
   },
   "seo_title": "Oakley Alternatives for Cyclists: 7 Lightweight Picks",
   "meta_description": "Compare 7 Oakley alternatives under 25g. UV400 protection, lens swaps, German quality. Find your perfect cycling sunglasses.",
+  "measured": null
+ },
+ "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-tour-de-france-conditions-2026": {
+  "last_optimized": "2026-12-06",
+  "article_id": 616959770965,
+  "before": {
+   "ctr": 1.44,
+   "position": 5.9,
+   "impressions": 209,
+   "title": "Best Cycling Glasses for Tour de France Conditions 2026"
+  },
+  "seo_title": "Best Cycling Glasses 2026: UV400, Lightweight, Swappable",
+  "meta_description": "Find your perfect cycling eyewear. UV400 protection, lightweight frames, lens options for all conditions. Shop Velluto & top brands.",
   "measured": null
  }
 }
