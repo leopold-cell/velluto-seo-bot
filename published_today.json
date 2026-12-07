@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "title": "Best Cycling Glasses for Racing and Criteriums 2027",
+    "url": "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-racing-and-criteriums-2027",
+    "topic": "best cycling glasses for racing and criteriums",
+    "keyword": "best cycling glasses for racing and criteriums",
+    "lang": "en",
+    "phase": 1,
+    "tags": "cycling glasses,road cycling,velluto,StradaPro",
+    "translations": {
+      "de": {
+        "keyword": "rennradbrille fuer rennen kaufen",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
+      },
+      "nl": {
+        "keyword": "beste wielrenbril voor koersen kopen",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
+      },
+      "fr": {
+        "keyword": "lunettes velo course acheter",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
+      },
+      "es": {
+        "keyword": "mejores gafas ciclismo carretera comprar",
+        "intent": "Spanish cyclist searching to purchase the best road cycling glasses for racing performance.",
+        "volume": 0
+      },
+      "it": {
+        "keyword": "migliori occhiali ciclismo corsa acquistare",
+        "intent": "Italian cyclist ready to buy high-performance glasses specifically for road racing and criterium events.",
+        "volume": 0
+      }
+    }
+  }
+]
