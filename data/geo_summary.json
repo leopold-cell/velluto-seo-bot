@@ -45,18 +45,18 @@
   },
   "before": {
    "generic_answers": 288,
-   "generic_cited": 8,
+   "generic_cited": 7,
    "generic_mentioned": 0,
-   "generic_visible": 8,
-   "generic_rate": 2.78,
+   "generic_visible": 7,
+   "generic_rate": 2.43,
    "generic_ci": [
-    1.41,
-    5.38
+    1.18,
+    4.93
    ],
    "brand_answers": 0,
    "brand_cited": 0
   },
   "verdict": "keine nachweisbare Veränderung",
-  "last": "2026-12-01"
+  "last": "2026-12-08"
  }
 }
