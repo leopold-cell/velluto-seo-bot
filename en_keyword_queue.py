@@ -64,7 +64,10 @@ _BUY_SIGNAL = re.compile(
     # NL
     r"kopen|goedkoop\w*|prijs\w*|aanbieding\w*|vergelijk\w*|alternatief|cadeau\w*|"
     # FR
-    r"acheter|meilleur\w*|pas cher|prix|comparatif|cadeau\w*)\b", re.I)
+    r"acheter|meilleur\w*|pas cher|prix|comparatif|cadeau\w*|"
+    # ES / IT (translations into es and it since 2026-12-03)
+    r"comprar|mejor(?:es)?|barat\w*|precio\w*|oferta\w*|regalo\w*|"
+    r"acquistare|comprare|miglior[ei]?|economic\w*|prezz\w*|offert\w*)\b", re.I)
 _INFO_SIGNAL = re.compile(
     r"^(how|what|why|when|where|does|do|is|are|can|should|wie|was|warum|ist|hoe|wat|waarom|"
     r"comment|pourquoi|quel|quelle)\b|"
@@ -267,6 +270,28 @@ EN_KEYWORDS = [
                  + "Equal detail for every option, the reader decides: no superiority claim, no 'tested' or 'review' framing, no invented numbers or test results. Velluto facts only from BRAND_FACTS. Never add prices together and never state a total, a saving or a bundle price. Each Velluto price appears only beside the one product that costs it. "
                  "No light-transmission figures."
                  + _offer_note("chromo-2x1"),
+    },
+    # ── Phase 1: FLEECE BALACLAVA (added 2026-12-08, product pipeline; winter season first) ──
+    {
+        "keyword": "buy cycling balaclava",
+        "market_keywords": {"de": "sturmhaube fahrrad kaufen", "nl": "bivakmuts fietsen kopen", "fr": "cagoule vélo acheter", "es": "comprar pasamontañas ciclismo", "it": "passamontagna bici acquistare"},
+        "volume": 300, "phase": 1,
+        "angle": "Buyer's guide for a cycling balaclava: what matters (thin enough for the helmet, room for glasses, neck coverage, open/closed wear, fit range, washing). Present the Velluto Fleece Balaclava with its exact facts. Product facts only from BRAND_FACTS (VELLUTO FLEECE BALACLAVA): fleece-lined, fits under a helmet, eye opening with room for glasses, long neck guard, wearable open as head cover plus neck warmer, one size 55-65 cm, approx. 88 g, 1 piece 19.90 EUR, pack of 2 34.90 EUR, link https://velluto-shop.com/products/velluto-fleece-balaclava . No temperature ratings, not windproof or waterproof, reflective strips only as a design detail, no anti-fog or safety claims, no reviews. "
+                 + _LEGAL,
+    },
+    {
+        "keyword": "best balaclava under a cycling helmet",
+        "market_keywords": {"de": "beste sturmhaube unter dem radhelm", "nl": "beste bivakmuts onder fietshelm", "fr": "meilleure cagoule sous casque vélo", "es": "mejor pasamontañas bajo casco bici", "it": "miglior passamontagna sotto casco bici"},
+        "volume": 200, "phase": 1,
+        "angle": 'How a balaclava works under a road helmet: thickness, fit of straps, glasses, adjusting the helmet fit. Velluto Fleece Balaclava as one option. Product facts only from BRAND_FACTS (VELLUTO FLEECE BALACLAVA): fleece-lined, fits under a helmet, eye opening with room for glasses, long neck guard, wearable open as head cover plus neck warmer, one size 55-65 cm, approx. 88 g, 1 piece 19.90 EUR, pack of 2 34.90 EUR, link https://velluto-shop.com/products/velluto-fleece-balaclava . No temperature ratings, not windproof or waterproof, reflective strips only as a design detail, no anti-fog or safety claims, no reviews. '
+                 + _LEGAL,
+    },
+    {
+        "keyword": "best winter cycling accessories for road cyclists",
+        "market_keywords": {"de": "rennrad zubehör winter kaufen", "nl": "beste winteraccessoires wielrennen", "fr": "meilleurs accessoires vélo route hiver", "es": "mejores accesorios ciclismo carretera invierno", "it": "migliori accessori bici da corsa inverno"},
+        "volume": 250, "phase": 1,
+        "angle": "Short buyer's list for riding on in autumn and winter: glasses for low and changing light (StradaPro with the clear VellutoPuro lens, the photochromic Chromo at https://velluto-shop.com/pages/chromo), the Velluto Fleece Balaclava, care items. Each price only beside its product. Product facts only from BRAND_FACTS (VELLUTO FLEECE BALACLAVA): fleece-lined, fits under a helmet, eye opening with room for glasses, long neck guard, wearable open as head cover plus neck warmer, one size 55-65 cm, approx. 88 g, 1 piece 19.90 EUR, pack of 2 34.90 EUR, link https://velluto-shop.com/products/velluto-fleece-balaclava . No temperature ratings, not windproof or waterproof, reflective strips only as a design detail, no anti-fog or safety claims, no reviews. "
+                 + _LEGAL,
     },
     # ── Phase 1: REFILL (added 2026-11-04, queue was empty since 24 Oct) ───────
     # High-intent only, Velluto facts only from BRAND_FACTS (no fit/face-size,

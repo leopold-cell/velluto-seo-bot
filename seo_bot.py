@@ -276,6 +276,22 @@ ACCESSORIES:
 - Cleaning Spray: 50ml, apple fragrance, refillable, made in Germany
 - TACX Bidon (Limited Edition): 500ml, dishwasher safe up to 40°C, made in Netherlands
 
+VELLUTO FLEECE BALACLAVA (launched 2026-12-08; https://velluto-shop.com/products/velluto-fleece-balaclava):
+- Fleece-lined balaclava for cold rides: covers head, ears, face and neck; thin enough to
+  wear under a cycling helmet; eye opening that leaves room for cycling glasses; long neck
+  guard that tucks into the jacket collar. Pull the face part down and it becomes a head
+  cover with a neck warmer.
+- Soft fleece lining inside, smooth stretch velvet outside. One size (head circumference
+  55-65 cm), approx. 88 g, 90 % polyester / 10 % elastane. Colours: black, navy, pink,
+  light grey, dark grey. 1 piece 19.90 EUR, pack of 2 34.90 EUR (each price only beside its
+  pack, never added up). Delivery within 4 to 7 days.
+- NEVER: temperature ratings ("down to -20 °C"), "windproof", "wind-blocking", "waterproof",
+  anti-fog claims, certificates or test seals, reviews or testimonials, "according to the
+  manufacturer" (Velluto is the manufacturer). The three small reflective strips are a
+  design detail only: no visibility or safety claim.
+- It pairs naturally with Velluto glasses (the eye opening leaves room for glasses); do not
+  claim it prevents fogging of the glasses.
+
 WHAT THE STRADAPRO DOES NOT OFFER — NEVER ATTRIBUTE THESE TO THE STRADAPRO:
 ✗ Photochromic / self-tinting lenses  → that is the CHROMO, a separate product
 ✗ Mirrored lenses                     → that is the CHROMO, a separate product

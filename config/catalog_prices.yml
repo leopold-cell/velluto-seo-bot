@@ -19,3 +19,6 @@ products:
   - {name: "Microfiber Cloth",             eur: 8,   tokens: [microfiber, cleaning cloth]}
   - {name: "Cleaning Spray",               eur: 8,   tokens: [cleaning spray]}
   - {name: "TACX Bidon",                   eur: 14,  tokens: [bidon, drinking bottle]}
+  # Fleece balaclava (2026-12-08). Whole euros as the gate reads them: 19.90 -> 19, 34.90 -> 34.
+  - {name: "Velluto Fleece Balaclava",        eur: 19,  tokens: [balaclava, sturmhaube, bivakmuts, cagoule, passamontagna, pasamontañas]}
+  - {name: "Velluto Fleece Balaclava 2-pack", eur: 34,  tokens: [balaclava, sturmhaube, bivakmuts, cagoule, passamontagna, pasamontañas]}
