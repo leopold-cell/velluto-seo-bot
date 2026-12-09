@@ -292,6 +292,26 @@ VELLUTO FLEECE BALACLAVA (launched 2026-12-08; https://velluto-shop.com/products
 - It pairs naturally with Velluto glasses (the eye opening leaves room for glasses); do not
   claim it prevents fogging of the glasses.
 
+VELLUTO WINTER COLLECTION (collection https://velluto-shop.com/collections/velluto-cycling-apparel;
+operator focus until end of March 2026/27: push it, call to action "Discover the winter collection"):
+- Velluto Thermal Socks (https://velluto-shop.com/products/velluto-thermal-socks): crew-length
+  cycling socks, reinforced heel and toe, ribbed cuff, black with grey logo, sizes M (EU 42-44)
+  and L (EU 44.5-46.5), 76 % acrylic / 12 % wool / 11 % polyamide / 1 % elastane.
+  1 pair 24.90 EUR, pack of 3 pairs 49.90 EUR.
+- Velluto Winter Thermal Jersey, long sleeve (https://velluto-shop.com/products/velluto-winter-thermal-jersey):
+  thermal fleece, 240 g/m2, four-way stretch, described as breathable and quick-drying,
+  anti-pilling, 85 % nylon / 15 % elastane, purple/grey/brown/yellow, XS-XXL. 149.90 EUR.
+- Velluto Winter Thermal Bib Tights (https://velluto-shop.com/products/velluto-winter-thermal-bib-tights):
+  thermal fleece, long legs, seat pad, 85 % nylon / 15 % elastane, black/grey/brown, XS-3XL. 169.90 EUR.
+- Velluto Winter Kit: Thermal Jersey + Bib Tights (https://velluto-shop.com/products/velluto-winter-kit-jersey-bib-tights):
+  both pieces, colour and size chosen separately. 299.90 EUR. Never compute or state a saving
+  against buying them separately.
+- Delivery within 4 to 7 days. The Fleece Balaclava (above) is the hero product of the collection.
+- NEVER: temperature ranges or ratings (not even ranges shown on a product page), "windproof",
+  "waterproof", "thermal protection down to", certificates or seals, reviews or testimonials,
+  safety or visibility claims, "according to the manufacturer". Anti-fog tips for glasses are
+  general advice, never a product claim.
+
 WHAT THE STRADAPRO DOES NOT OFFER — NEVER ATTRIBUTE THESE TO THE STRADAPRO:
 ✗ Photochromic / self-tinting lenses  → that is the CHROMO, a separate product
 ✗ Mirrored lenses                     → that is the CHROMO, a separate product

@@ -66,7 +66,7 @@ _BUY_SIGNAL = re.compile(
     # FR
     r"acheter|meilleur\w*|pas cher|prix|comparatif|cadeau\w*|"
     # ES / IT (translations into es and it since 2026-12-03)
-    r"comprar|mejor(?:es)?|barat\w*|precio\w*|oferta\w*|regalo\w*|"
+    r"comprar|mejor(?:es)?|barat\w*|precio\w*|oferta\w*|regal[oi]\w*|"
     r"acquistare|comprare|miglior[ei]?|economic\w*|prezz\w*|offert\w*)\b", re.I)
 _INFO_SIGNAL = re.compile(
     r"^(how|what|why|when|where|does|do|is|are|can|should|wie|was|warum|ist|hoe|wat|waarom|"
@@ -271,6 +271,14 @@ EN_KEYWORDS = [
                  "No light-transmission figures."
                  + _offer_note("chromo-2x1"),
     },
+    # ── Phase 1: WINTER COLLECTION (added 2026-12-09, operator focus until end of March) ──
+    {
+        "keyword": "winter cycling gifts under 50 euro",
+        "market_keywords": {"de": "geschenke für radfahrer unter 50 euro", "nl": "cadeaus voor wielrenners onder 50 euro", "fr": "cadeaux cycliste moins de 50 euros", "es": "regalos para ciclistas menos de 50 euros", "it": "regali per ciclisti sotto 50 euro"},
+        "volume": 300, "phase": 1,
+        "angle": "Christmas gift guide (order in time for 24 December; delivery 4 to 7 days, say order early): Fleece Balaclava 19.90 EUR, Thermal Socks 24.90 EUR or 49.90 EUR for three pairs, VellutoPuro lens 19 EUR, Hard Case 19 EUR. Facts only from BRAND_FACTS (VELLUTO WINTER COLLECTION and VELLUTO FLEECE BALACLAVA). Link the products named and the collection https://velluto-shop.com/collections/velluto-cycling-apparel with the call to action 'Discover the winter collection'. Where glasses fit the topic, link the StradaPro with the clear VellutoPuro lens for low light. No temperature ranges, not windproof or waterproof, no safety or visibility claims, no seals, no reviews, no savings or totals. "
+                 + _LEGAL,
+    },
     # ── Phase 1: FLEECE BALACLAVA (added 2026-12-08, product pipeline; winter season first) ──
     {
         "keyword": "buy cycling balaclava",
@@ -291,6 +299,41 @@ EN_KEYWORDS = [
         "market_keywords": {"de": "rennrad zubehör winter kaufen", "nl": "beste winteraccessoires wielrennen", "fr": "meilleurs accessoires vélo route hiver", "es": "mejores accesorios ciclismo carretera invierno", "it": "migliori accessori bici da corsa inverno"},
         "volume": 250, "phase": 1,
         "angle": "Short buyer's list for riding on in autumn and winter: glasses for low and changing light (StradaPro with the clear VellutoPuro lens, the photochromic Chromo at https://velluto-shop.com/pages/chromo), the Velluto Fleece Balaclava, care items. Each price only beside its product. Product facts only from BRAND_FACTS (VELLUTO FLEECE BALACLAVA): fleece-lined, fits under a helmet, eye opening with room for glasses, long neck guard, wearable open as head cover plus neck warmer, one size 55-65 cm, approx. 88 g, 1 piece 19.90 EUR, pack of 2 34.90 EUR, link https://velluto-shop.com/products/velluto-fleece-balaclava . No temperature ratings, not windproof or waterproof, reflective strips only as a design detail, no anti-fog or safety claims, no reviews. "
+                 + _LEGAL,
+    },
+    {
+        "keyword": "best winter road cycling clothing",
+        "market_keywords": {"de": "winter radbekleidung rennrad kaufen", "nl": "beste winter wielerkleding kopen", "fr": "meilleure tenue vélo route hiver", "es": "mejor ropa ciclismo carretera invierno", "it": "miglior abbigliamento bici da corsa inverno"},
+        "volume": 400, "phase": 1,
+        "angle": "Layering for winter road rides (base, thermal jersey, bib tights, head and face, feet), as a buyer's guide. Products: Winter Thermal Jersey, Winter Thermal Bib Tights, Winter Kit, Fleece Balaclava, Thermal Socks. Facts only from BRAND_FACTS (VELLUTO WINTER COLLECTION and VELLUTO FLEECE BALACLAVA). Link the products named and the collection https://velluto-shop.com/collections/velluto-cycling-apparel with the call to action 'Discover the winter collection'. Where glasses fit the topic, link the StradaPro with the clear VellutoPuro lens for low light. No temperature ranges, not windproof or waterproof, no safety or visibility claims, no seals, no reviews, no savings or totals. "
+                 + _LEGAL,
+    },
+    {
+        "keyword": "best thermal cycling socks",
+        "market_keywords": {"de": "thermo radsocken kaufen", "nl": "beste thermosokken fietsen", "fr": "meilleures chaussettes thermiques vélo", "es": "mejores calcetines térmicos ciclismo", "it": "migliori calze termiche bici"},
+        "volume": 200, "phase": 1,
+        "angle": "What to look for in winter cycling socks (length under tights, material mix, heel and toe, size). Velluto Thermal Socks with their exact facts. Facts only from BRAND_FACTS (VELLUTO WINTER COLLECTION and VELLUTO FLEECE BALACLAVA). Link the products named and the collection https://velluto-shop.com/collections/velluto-cycling-apparel with the call to action 'Discover the winter collection'. Where glasses fit the topic, link the StradaPro with the clear VellutoPuro lens for low light. No temperature ranges, not windproof or waterproof, no safety or visibility claims, no seals, no reviews, no savings or totals. "
+                 + _LEGAL,
+    },
+    {
+        "keyword": "best winter cycling bib tights",
+        "market_keywords": {"de": "winter trägerhose rennrad kaufen", "nl": "beste winter fietsbroek met bretels", "fr": "meilleur cuissard long hiver vélo", "es": "mejor culotte largo invierno ciclismo", "it": "miglior salopette invernale bici"},
+        "volume": 250, "phase": 1,
+        "angle": "Buyer's guide to long winter bib tights: fleece, seat pad, fit by height and weight, care. Velluto Winter Thermal Bib Tights and the Winter Kit. Facts only from BRAND_FACTS (VELLUTO WINTER COLLECTION and VELLUTO FLEECE BALACLAVA). Link the products named and the collection https://velluto-shop.com/collections/velluto-cycling-apparel with the call to action 'Discover the winter collection'. Where glasses fit the topic, link the StradaPro with the clear VellutoPuro lens for low light. No temperature ranges, not windproof or waterproof, no safety or visibility claims, no seals, no reviews, no savings or totals. "
+                 + _LEGAL,
+    },
+    {
+        "keyword": "best long sleeve thermal cycling jersey",
+        "market_keywords": {"de": "thermotrikot langarm rennrad kaufen", "nl": "beste thermisch fietsshirt lange mouw", "fr": "meilleur maillot thermique manches longues vélo", "es": "mejor maillot térmico manga larga ciclismo", "it": "miglior maglia termica maniche lunghe bici"},
+        "volume": 250, "phase": 1,
+        "angle": "What makes a long-sleeve thermal jersey work on the road bike: fabric, stretch, fit, layering under a jacket. Velluto Winter Thermal Jersey and the Winter Kit. Facts only from BRAND_FACTS (VELLUTO WINTER COLLECTION and VELLUTO FLEECE BALACLAVA). Link the products named and the collection https://velluto-shop.com/collections/velluto-cycling-apparel with the call to action 'Discover the winter collection'. Where glasses fit the topic, link the StradaPro with the clear VellutoPuro lens for low light. No temperature ranges, not windproof or waterproof, no safety or visibility claims, no seals, no reviews, no savings or totals. "
+                 + _LEGAL,
+    },
+    {
+        "keyword": "best gravel cycling clothing for winter",
+        "market_keywords": {"de": "gravel bekleidung winter kaufen", "nl": "beste gravel kleding winter", "fr": "meilleure tenue gravel hiver", "es": "mejor ropa gravel invierno", "it": "miglior abbigliamento gravel inverno"},
+        "volume": 150, "phase": 1,
+        "angle": "Winter gravel rides: slower speeds, mud, low light; layering, head and feet, clear lens for dull days. Velluto winter collection plus StradaPro with VellutoPuro. Facts only from BRAND_FACTS (VELLUTO WINTER COLLECTION and VELLUTO FLEECE BALACLAVA). Link the products named and the collection https://velluto-shop.com/collections/velluto-cycling-apparel with the call to action 'Discover the winter collection'. Where glasses fit the topic, link the StradaPro with the clear VellutoPuro lens for low light. No temperature ranges, not windproof or waterproof, no safety or visibility claims, no seals, no reviews, no savings or totals. "
                  + _LEGAL,
     },
     # ── Phase 1: REFILL (added 2026-11-04, queue was empty since 24 Oct) ───────

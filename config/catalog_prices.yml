@@ -22,3 +22,9 @@ products:
   # Fleece balaclava (2026-12-08). Whole euros as the gate reads them: 19.90 -> 19, 34.90 -> 34.
   - {name: "Velluto Fleece Balaclava",        eur: 19,  tokens: [balaclava, sturmhaube, bivakmuts, cagoule, passamontagna, pasamontañas]}
   - {name: "Velluto Fleece Balaclava 2-pack", eur: 34,  tokens: [balaclava, sturmhaube, bivakmuts, cagoule, passamontagna, pasamontañas]}
+  # Winter collection (2026-12-09). Whole euros as the gate reads them.
+  - {name: "Velluto Thermal Socks",            eur: 24,  tokens: [thermal socks, thermo socken, thermosokken, chaussettes thermiques, calcetines térmicos, calze termiche]}
+  - {name: "Velluto Thermal Socks 3-pack",     eur: 49,  tokens: [thermal socks, thermo socken, thermosokken, chaussettes thermiques, calcetines térmicos, calze termiche]}
+  - {name: "Velluto Winter Thermal Jersey",    eur: 149, tokens: [thermal jersey, thermotrikot, thermoshirt, maillot thermique, maillot térmico, maglia termica]}
+  - {name: "Velluto Winter Thermal Bib Tights", eur: 169, tokens: [bib tights, trägerhose, tights, cuissard, culotte, salopette]}
+  - {name: "Velluto Winter Kit",               eur: 299, tokens: [winter kit, winter-set, winterset, kit hiver, kit invierno, kit invernale]}
