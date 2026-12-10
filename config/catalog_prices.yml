@@ -28,3 +28,5 @@ products:
   - {name: "Velluto Winter Thermal Jersey",    eur: 149, tokens: [thermal jersey, thermotrikot, thermoshirt, maillot thermique, maillot térmico, maglia termica]}
   - {name: "Velluto Winter Thermal Bib Tights", eur: 169, tokens: [bib tights, trägerhose, tights, cuissard, culotte, salopette]}
   - {name: "Velluto Winter Kit",               eur: 299, tokens: [winter kit, winter-set, winterset, kit hiver, kit invierno, kit invernale]}
+  - {name: "Velluto Thermal Cycling Gloves",         eur: 39, tokens: [gloves, handschuhe, handschoenen, gants, guantes, guanti]}
+  - {name: "Velluto Thermal Cycling Gloves 2 pairs", eur: 49, tokens: [gloves, handschuhe, handschoenen, gants, guantes, guanti]}

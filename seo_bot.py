@@ -306,10 +306,15 @@ operator focus until end of March 2026/27: push it, call to action "Discover the
 - Velluto Winter Kit: Thermal Jersey + Bib Tights (https://velluto-shop.com/products/velluto-winter-kit-jersey-bib-tights):
   both pieces, colour and size chosen separately. 299.90 EUR. Never compute or state a saving
   against buying them separately.
+- Velluto Thermal Cycling Gloves (https://velluto-shop.com/products/velluto-thermal-cycling-gloves):
+  full-finger, soft fleece lining, three-layer fabric, smooth stretch outer, touchscreen fingertips
+  on thumb and index finger, silicone grip on palm and fingers, elastic cuff, black, XS-XL.
+  1 pair 39.90 EUR, 2 pairs 49.90 EUR. Never call them "Italian design". The only allowed
+  comparison is with simple knitted gloves without a fleece lining.
 - Delivery within 4 to 7 days. The Fleece Balaclava (above) is the hero product of the collection.
 - NEVER: temperature ranges or ratings (not even ranges shown on a product page), "windproof",
   "waterproof", "thermal protection down to", certificates or seals, reviews or testimonials,
-  safety or visibility claims, "according to the manufacturer". Anti-fog tips for glasses are
+  "water-repellent", safety or visibility claims, "according to the manufacturer". Anti-fog tips for glasses are
   general advice, never a product claim.
 
 WHAT THE STRADAPRO DOES NOT OFFER — NEVER ATTRIBUTE THESE TO THE STRADAPRO:

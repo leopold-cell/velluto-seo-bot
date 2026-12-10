@@ -276,7 +276,22 @@ EN_KEYWORDS = [
         "keyword": "winter cycling gifts under 50 euro",
         "market_keywords": {"de": "geschenke für radfahrer unter 50 euro", "nl": "cadeaus voor wielrenners onder 50 euro", "fr": "cadeaux cycliste moins de 50 euros", "es": "regalos para ciclistas menos de 50 euros", "it": "regali per ciclisti sotto 50 euro"},
         "volume": 300, "phase": 1,
-        "angle": "Christmas gift guide (order in time for 24 December; delivery 4 to 7 days, say order early): Fleece Balaclava 19.90 EUR, Thermal Socks 24.90 EUR or 49.90 EUR for three pairs, VellutoPuro lens 19 EUR, Hard Case 19 EUR. Facts only from BRAND_FACTS (VELLUTO WINTER COLLECTION and VELLUTO FLEECE BALACLAVA). Link the products named and the collection https://velluto-shop.com/collections/velluto-cycling-apparel with the call to action 'Discover the winter collection'. Where glasses fit the topic, link the StradaPro with the clear VellutoPuro lens for low light. No temperature ranges, not windproof or waterproof, no safety or visibility claims, no seals, no reviews, no savings or totals. "
+        "angle": "Christmas gift guide (order in time for 24 December; delivery 4 to 7 days, say order early): Fleece Balaclava 19.90 EUR, Thermal Socks 24.90 EUR or 49.90 EUR for three pairs, Thermal Cycling Gloves 39.90 EUR, VellutoPuro lens 19 EUR, Hard Case 19 EUR. Facts only from BRAND_FACTS (VELLUTO WINTER COLLECTION and VELLUTO FLEECE BALACLAVA). Link the products named and the collection https://velluto-shop.com/collections/velluto-cycling-apparel with the call to action 'Discover the winter collection'. Where glasses fit the topic, link the StradaPro with the clear VellutoPuro lens for low light. No temperature ranges, not windproof or waterproof, no safety or visibility claims, no seals, no reviews, no savings or totals. "
+                 + _LEGAL,
+    },
+    # ── Phase 1: GLOVES (added 2026-12-10, after the Christmas gift guide) ──
+    {
+        "keyword": "buy thermal cycling gloves",
+        "market_keywords": {"de": "thermo radhandschuhe kaufen", "nl": "thermo fietshandschoenen kopen", "fr": "gants vélo thermiques acheter", "es": "comprar guantes térmicos ciclismo", "it": "guanti termici bici acquistare"},
+        "volume": 300, "phase": 1,
+        "angle": "Buyer's guide for winter cycling gloves: lining, fit and sizing, grip, touchscreen tips, cuff, for road, gravel and commuting. Facts only from BRAND_FACTS (Velluto Thermal Cycling Gloves in VELLUTO WINTER COLLECTION). Link the gloves and the collection https://velluto-shop.com/collections/velluto-cycling-apparel ('Discover the winter collection'); mention the Fleece Balaclava and the StradaPro as a winter combination. No temperature ratings, not windproof, waterproof or water-repellent, no safety claims, no 'Italian design', compare only with simple knitted gloves without fleece lining. "
+                 + _LEGAL,
+    },
+    {
+        "keyword": "best winter cycling gloves with touchscreen",
+        "market_keywords": {"de": "beste winter radhandschuhe touchscreen", "nl": "beste winter fietshandschoenen touchscreen", "fr": "meilleurs gants vélo hiver tactiles", "es": "mejores guantes ciclismo invierno táctiles", "it": "migliori guanti bici inverno touchscreen"},
+        "volume": 200, "phase": 1,
+        "angle": "Why touchscreen fingertips matter on winter rides (GPS, phone) and what else to check. Facts only from BRAND_FACTS (Velluto Thermal Cycling Gloves in VELLUTO WINTER COLLECTION). Link the gloves and the collection https://velluto-shop.com/collections/velluto-cycling-apparel ('Discover the winter collection'); mention the Fleece Balaclava and the StradaPro as a winter combination. No temperature ratings, not windproof, waterproof or water-repellent, no safety claims, no 'Italian design', compare only with simple knitted gloves without fleece lining. "
                  + _LEGAL,
     },
     # ── Phase 1: FLEECE BALACLAVA (added 2026-12-08, product pipeline; winter season first) ──
