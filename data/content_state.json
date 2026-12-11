@@ -1,714 +1,791 @@
 {
- "date": "2026-11-13",
+ "date": "2026-12-11",
  "articles": {
+  "https://velluto-shop.com/blogs/velluto-the-magazine/winter-cycling-gifts-under-50-euro-velluto-gift-guide": {
+   "handle": "winter-cycling-gifts-under-50-euro-velluto-gift-guide",
+   "title": "Winter Cycling Gifts Under 50 Euro: Velluto Gift Guide",
+   "words": 5657,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/buy-cycling-balaclava-what-to-look-for-in-2026": {
+   "handle": "buy-cycling-balaclava-what-to-look-for-in-2026",
+   "title": "Buy Cycling Balaclava: What to Look For in 2026",
+   "words": 6806,
+   "has_table": false,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-racing-and-criteriums-2027": {
+   "handle": "best-cycling-glasses-for-racing-and-criteriums-2027",
+   "title": "Best Cycling Glasses for Racing and Criteriums 2027",
+   "words": 5686,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-hot-weather-2026-full-guide": {
+   "handle": "best-cycling-glasses-for-hot-weather-2026-full-guide",
+   "title": "Best Cycling Glasses for Hot Weather 2026: Full Guide",
+   "words": 5488,
+   "has_table": false,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-commuting-2026-clear-vision-every-ride": {
+   "handle": "best-cycling-glasses-for-commuting-2026-clear-vision-every-ride",
+   "title": "Best Cycling Glasses for Commuting 2026: Clear Vision Every Ride",
+   "words": 5660,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-winter-riding-2027-complete-guide": {
+   "handle": "best-cycling-glasses-for-winter-riding-2027-complete-guide",
+   "title": "Best Cycling Glasses for Winter Riding 2027: Complete Guide",
+   "words": 6609,
+   "has_table": false,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-buying-guide-2026-optics-fit-and-value": {
+   "handle": "cycling-glasses-buying-guide-2026-optics-fit-and-value",
+   "title": "Cycling Glasses Buying Guide 2026: Optics, Fit and Value",
+   "words": 5996,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/7-oakley-alternatives-for-cyclists-2026-from-69-eur": {
+   "handle": "7-oakley-alternatives-for-cyclists-2026-from-69-eur",
+   "title": "7 Oakley Alternatives for Cyclists 2026, From 69 EUR",
+   "words": 5889,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/7-oakley-alternatives-for-cyclists-25g-2026": {
+   "handle": "7-oakley-alternatives-for-cyclists-25g-2026",
+   "title": "7 Oakley Alternatives for Cyclists (25g, 2026)",
+   "words": 5260,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-buying-guide-2027-clarity-without-the-markup": {
+   "handle": "cycling-glasses-buying-guide-2027-clarity-without-the-markup",
+   "title": "Cycling Glasses Buying Guide 2027: Clarity Without the Markup",
+   "words": 5416,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternatives-25g-cycling-glasses-2027": {
+   "handle": "oakley-alternatives-25g-cycling-glasses-2027",
+   "title": "Oakley Alternatives: 25g Cycling Glasses 2027",
+   "words": 4738,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-buying-guide-2027-performance-meets-style": {
+   "handle": "cycling-glasses-buying-guide-2027-performance-meets-style",
+   "title": "Cycling Glasses Buying Guide 2027: Performance Meets Style",
+   "words": 5744,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternatives-for-cyclists-lighter-sharper-2027": {
+   "handle": "oakley-alternatives-for-cyclists-lighter-sharper-2027",
+   "title": "Oakley Alternatives for Cyclists: Lighter, Sharper, 2027",
+   "words": 5172,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-rain-and-wet-roads-2027": {
+   "handle": "best-cycling-glasses-for-rain-and-wet-roads-2027",
+   "title": "Best Cycling Glasses for Rain and Wet Roads 2027",
+   "words": 6157,
+   "has_table": true,
+   "has_faq_schema": true
+  },
+  "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-beginners-what-you-need-in-2027": {
+   "handle": "best-cycling-glasses-for-beginners-what-you-need-in-2027",
+   "title": "Best Cycling Glasses for Beginners: What You Need in 2027",
+   "words": 5729,
+   "has_table": true,
+   "has_faq_schema": true
+  },
   "https://velluto-shop.com/blogs/velluto-the-magazine/buy-lightweight-cycling-glasses-what-to-check-beyond-weight": {
    "handle": "buy-lightweight-cycling-glasses-what-to-check-beyond-weight",
    "title": "Buy Lightweight Cycling Glasses: What to Check Beyond Weight",
-   "words": 6415,
+   "words": 6441,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/buy-road-bike-glasses-the-complete-checklist-2027": {
    "handle": "buy-road-bike-glasses-the-complete-checklist-2027",
    "title": "Buy Road Bike Glasses: The Complete Checklist 2027",
-   "words": 5821,
+   "words": 5808,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/buy-anti-fog-cycling-glasses-what-to-look-for-in-2026": {
    "handle": "buy-anti-fog-cycling-glasses-what-to-look-for-in-2026",
    "title": "Buy Anti-Fog Cycling Glasses: What to Look For in 2026",
-   "words": 5363,
+   "words": 5398,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternatives-for-road-cycling-what-to-know-in-2026": {
    "handle": "oakley-alternatives-for-road-cycling-what-to-know-in-2026",
    "title": "Oakley Alternatives for Road Cycling: What to Know in 2026",
-   "words": 5481,
+   "words": 5513,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-under-100-euro-what-you-get": {
    "handle": "road-cycling-glasses-under-100-euro-what-you-get",
    "title": "Road Cycling Glasses Under 100 Euro: What You Get",
-   "words": 5597,
+   "words": 5631,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/buy-cycling-glasses-with-interchangeable-lenses-2026-guide": {
    "handle": "buy-cycling-glasses-with-interchangeable-lenses-2026-guide",
    "title": "Buy Cycling Glasses with Interchangeable Lenses: 2026 Guide",
-   "words": 5742,
+   "words": 5731,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-overcast-days-2026-full-guide": {
    "handle": "best-cycling-glasses-for-overcast-days-2026-full-guide",
    "title": "Best Cycling Glasses for Overcast Days 2026: Full Guide",
-   "words": 5431,
+   "words": 5419,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-sports-glasses-price-what-you-actually-get": {
    "handle": "cycling-sports-glasses-price-what-you-actually-get",
    "title": "Cycling Sports Glasses Price: What You Actually Get",
-   "words": 6012,
+   "words": 6038,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-gravel-bike-sunglasses-2026-fit-lenses-anti-fog-guide": {
    "handle": "best-gravel-bike-sunglasses-2026-fit-lenses-anti-fog-guide",
    "title": "Best Gravel Bike Sunglasses 2026: Fit, Lenses & Anti-Fog Guide",
-   "words": 5910,
+   "words": 5893,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-sports-glasses-for-cycling-a-complete-buyers-guide": {
    "handle": "best-sports-glasses-for-cycling-a-complete-buyers-guide",
    "title": "Best Sports Glasses for Cycling: A Complete Buyer's Guide",
-   "words": 6545,
+   "words": 6571,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/buy-photochromic-cycling-glasses-what-to-check-first": {
    "handle": "buy-photochromic-cycling-glasses-what-to-check-first",
    "title": "Buy Photochromic Cycling Glasses: What to Check First",
-   "words": 4751,
+   "words": 4739,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-mirrored-cycling-sunglasses-2026-buyers-guide": {
    "handle": "best-mirrored-cycling-sunglasses-2026-buyers-guide",
    "title": "Best Mirrored Cycling Sunglasses 2026: Buyer's Guide",
-   "words": 4928,
+   "words": 4915,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/gifts-for-road-cyclists-2026-the-complete-guide": {
    "handle": "gifts-for-road-cyclists-2026-the-complete-guide",
    "title": "Gifts for Road Cyclists 2026: The Complete Guide",
-   "words": 5835,
-   "has_table": true,
-   "has_faq_schema": true
-  },
-  "https://velluto-shop.com/blogs/velluto-the-magazine/black-friday-cycling-glasses-what-a-real-deal-looks-like": {
-   "handle": "black-friday-cycling-glasses-what-a-real-deal-looks-like",
-   "title": "Black Friday Cycling Glasses: What a Real Deal Looks Like",
-   "words": 5447,
+   "words": 5785,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-sunglasses-under-70-euro-what-you-actually-get": {
    "handle": "cycling-sunglasses-under-70-euro-what-you-actually-get",
    "title": "Cycling Sunglasses Under 70 Euro: What You Actually Get",
-   "words": 5637,
+   "words": 5671,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/bliz-cycling-glasses-alternative-stradapro-vs-bliz": {
    "handle": "bliz-cycling-glasses-alternative-stradapro-vs-bliz",
    "title": "Bliz Cycling Glasses Alternative: StradaPro vs Bliz",
-   "words": 5151,
+   "words": 5177,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/tifosi-alternative-cycling-glasses-stradapro-vs-tifosi-2026": {
    "handle": "tifosi-alternative-cycling-glasses-stradapro-vs-tifosi-2026",
    "title": "Tifosi Alternative Cycling Glasses: StradaPro vs Tifosi 2026",
-   "words": 4742,
+   "words": 4768,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-buying-guide-2026-road-optics-that-deliver": {
    "handle": "cycling-glasses-buying-guide-2026-road-optics-that-deliver",
    "title": "Cycling Glasses Buying Guide 2026: Road Optics That Deliver",
-   "words": 6114,
-   "has_table": false,
-   "has_faq_schema": true
-  },
-  "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026-lighter-smarter": {
-   "handle": "best-oakley-alternatives-for-cyclists-2026-lighter-smarter",
-   "title": "Best Oakley Alternatives for Cyclists 2026 (Lighter & Smarter)",
-   "words": 4925,
-   "has_table": true,
-   "has_faq_schema": true
-  },
-  "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-2026-complete-buying-guide": {
-   "handle": "cycling-glasses-2026-complete-buying-guide",
-   "title": "Cycling Glasses 2026: Complete Buying Guide",
-   "words": 6010,
+   "words": 6140,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-eye-protection-importance-what-every-rider-must-know": {
    "handle": "cycling-eye-protection-importance-what-every-rider-must-know",
    "title": "Cycling Eye Protection Importance: What Every Rider Must Know",
-   "words": 4786,
+   "words": 4812,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-care-and-cleaning-the-complete-guide": {
    "handle": "cycling-glasses-care-and-cleaning-the-complete-guide",
    "title": "Cycling Glasses Care and Cleaning: The Complete Guide",
-   "words": 4802,
+   "words": 4828,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-long-distance-rides-comfort-at-hour-4": {
    "handle": "cycling-glasses-for-long-distance-rides-comfort-at-hour-4",
    "title": "Cycling Glasses for Long Distance Rides: Comfort at Hour 4+",
-   "words": 4808,
+   "words": 4834,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/why-wear-cycling-glasses-the-real-reasons-that-matter": {
    "handle": "why-wear-cycling-glasses-the-real-reasons-that-matter",
    "title": "Why Wear Cycling Glasses: The Real Reasons That Matter",
-   "words": 4829,
+   "words": 4855,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-fit-guide-3-points-that-matter": {
    "handle": "cycling-glasses-fit-guide-3-points-that-matter",
    "title": "Cycling Glasses Fit Guide: 3 Points That Matter",
-   "words": 4861,
+   "words": 4896,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/uv-protection-for-cyclists-eyes-the-complete-2026-guide": {
    "handle": "uv-protection-for-cyclists-eyes-the-complete-2026-guide",
    "title": "UV Protection for Cyclists Eyes: The Complete 2026 Guide",
-   "words": 4701,
+   "words": 4736,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/how-to-choose-cycling-glasses-a-step-by-step-guide": {
    "handle": "how-to-choose-cycling-glasses-a-step-by-step-guide",
    "title": "How to Choose Cycling Glasses: A Step-by-Step Guide",
-   "words": 4045,
+   "words": 4071,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-under-200-euros-where-value-breaks": {
    "handle": "cycling-glasses-under-200-euros-where-value-breaks",
    "title": "Cycling Glasses Under 200 Euros: Where Value Breaks",
-   "words": 5021,
+   "words": 5047,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins": {
    "handle": "cycling-glasses-lens-colors-guide-which-tint-wins",
    "title": "Cycling Glasses Lens Colors Guide: Which Tint Wins?",
-   "words": 4376,
+   "words": 4402,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-vs-sunglasses-5-key-differences": {
    "handle": "cycling-glasses-vs-sunglasses-5-key-differences",
    "title": "Cycling Glasses vs Sunglasses: 5 Key Differences",
-   "words": 5649,
+   "words": 5675,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-glasses-for-cycling-in-sun-smoke-brown-or-orange": {
    "handle": "best-glasses-for-cycling-in-sun-smoke-brown-or-orange",
    "title": "Best Glasses for Cycling in Sun: Smoke, Brown or Orange?",
-   "words": 5781,
+   "words": 5807,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-sunglasses-for-bugs-and-insects-what-works": {
    "handle": "cycling-sunglasses-for-bugs-and-insects-what-works",
    "title": "Cycling Sunglasses for Bugs and Insects: What Works",
-   "words": 4825,
+   "words": 4851,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/blurry-vision-at-high-speed-cycling-causes-and-fixes": {
    "handle": "blurry-vision-at-high-speed-cycling-causes-and-fixes",
    "title": "Blurry Vision at High Speed Cycling: Causes and Fixes",
-   "words": 4576,
+   "words": 4623,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/rudy-project-alternative-cycling-glasses-stradapro-vs-rydon": {
    "handle": "rudy-project-alternative-cycling-glasses-stradapro-vs-rydon",
    "title": "Rudy Project Alternative Cycling Glasses: StradaPro vs Rydon",
-   "words": 5225,
+   "words": 5251,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes": {
    "handle": "burning-eyes-when-cycling-causes-and-fixes",
    "title": "Burning Eyes When Cycling: Causes and Fixes",
-   "words": 5714,
+   "words": 5740,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-dont-fit-with-helmet-heres-why": {
    "handle": "cycling-glasses-dont-fit-with-helmet-heres-why",
    "title": "Cycling Glasses Don't Fit With Helmet? Here's Why",
-   "words": 6538,
+   "words": 6573,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/road-bike-glasses-2026": {
    "handle": "road-bike-glasses-2026",
    "title": "Road Bike Glasses 2026",
-   "words": 6038,
+   "words": 6064,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-sportives-the-100km-comfort-guide": {
    "handle": "cycling-glasses-for-sportives-the-100km-comfort-guide",
    "title": "Cycling Glasses for Sportives: The 100km+ Comfort Guide",
-   "words": 7262,
+   "words": 7288,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/mtb-cycling-glasses-what-to-look-for-in-2026": {
    "handle": "mtb-cycling-glasses-what-to-look-for-in-2026",
    "title": "MTB Cycling Glasses: What to Look for in 2026",
-   "words": 5769,
+   "words": 5795,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/italian-cycling-glasses-design-heritage-and-performance": {
    "handle": "italian-cycling-glasses-design-heritage-and-performance",
    "title": "Italian Cycling Glasses: Design, Heritage and Performance",
-   "words": 5987,
+   "words": 6013,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-small-face-fit-guide-for-2026": {
    "handle": "cycling-glasses-small-face-fit-guide-for-2026",
    "title": "Cycling Glasses Small Face: Fit Guide for 2026",
-   "words": 6053,
+   "words": 6100,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-road-bike-sunglasses-2026-buyers-guide": {
    "handle": "best-road-bike-sunglasses-2026-buyers-guide",
    "title": "Best Road Bike Sunglasses 2026: Buyer's Guide",
-   "words": 7885,
+   "words": 7911,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-sunglasses-uv400-what-the-standard-really-means": {
    "handle": "cycling-sunglasses-uv400-what-the-standard-really-means",
    "title": "Cycling Sunglasses UV400: What the Standard Really Means",
-   "words": 5605,
+   "words": 5631,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-big-head-fit-guide-2026": {
    "handle": "cycling-glasses-for-big-head-fit-guide-2026",
    "title": "Cycling Glasses for Big Head: Fit Guide 2026",
-   "words": 6317,
+   "words": 6343,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026": {
    "handle": "anti-fog-cycling-glasses-what-actually-works-in-2026",
    "title": "Anti Fog Cycling Glasses: What Actually Works in 2026",
-   "words": 6066,
+   "words": 6092,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-interchangeable-lenses-one-frame-all-conditions": {
    "handle": "cycling-glasses-interchangeable-lenses-one-frame-all-conditions",
    "title": "Cycling Glasses Interchangeable Lenses: One Frame, All Conditions",
-   "words": 6289,
+   "words": 6315,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/gravel-cycling-glasses-what-actually-works-off-road": {
    "handle": "gravel-cycling-glasses-what-actually-works-off-road",
    "title": "Gravel Cycling Glasses: What Actually Works Off-Road",
-   "words": 6418,
+   "words": 6462,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/womens-cycling-glasses-why-fit-beats-gender-labels": {
    "handle": "womens-cycling-glasses-why-fit-beats-gender-labels",
    "title": "Women's Cycling Glasses: Why Fit Beats Gender Labels",
-   "words": 5738,
+   "words": 5764,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/lightweight-cycling-glasses-why-every-gram-matters": {
    "handle": "lightweight-cycling-glasses-why-every-gram-matters",
    "title": "Lightweight Cycling Glasses: Why Every Gram Matters",
-   "words": 5321,
+   "words": 5356,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-uv-protection-uv400-vs-uv380-explained": {
    "handle": "cycling-glasses-uv-protection-uv400-vs-uv380-explained",
    "title": "Cycling Glasses UV Protection: UV400 vs UV380 Explained",
-   "words": 5986,
+   "words": 6012,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/sungod-vs-velluto-cycling-glasses-full-2026-comparison": {
    "handle": "sungod-vs-velluto-cycling-glasses-full-2026-comparison",
    "title": "SunGod vs Velluto Cycling Glasses: Full 2026",
-   "words": 7254,
+   "words": 7280,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-value-2026-oakley-vs-velluto-vs-decathlon": {
    "handle": "best-cycling-glasses-value-2026-oakley-vs-velluto-vs-decathlon",
    "title": "Cycling Glasses 2026: Oakley vs Decathlon vs Velluto",
-   "words": 7223,
+   "words": 7249,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/sungod-alternative-cycling-glasses-velluto-stradapro-tested": {
    "handle": "sungod-alternative-cycling-glasses-velluto-stradapro-tested",
    "title": "SunGod Alternative Cycling Glasses: Velluto StradaPro",
-   "words": 5203,
+   "words": 5229,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/gravel-vs-road-cycling-glasses-2026": {
    "handle": "gravel-vs-road-cycling-glasses-2026",
    "title": "Gravel vs Road Cycling Glasses 2026",
-   "words": 1094,
+   "words": 1129,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026": {
    "handle": "best-oakley-alternatives-for-cyclists-2026",
    "title": "Best Oakley Alternatives for Cyclists 2026",
-   "words": 6345,
+   "words": 6371,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide": {
    "handle": "best-cycling-glasses-2026-the-complete-buying-guide",
    "title": "Best Cycling Glasses 2026: The Complete Buying Guide",
-   "words": 6332,
+   "words": 6358,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-road-cycling-glasses-2026-criteria-and-top-picks": {
    "handle": "best-road-cycling-glasses-2026-criteria-and-top-picks",
    "title": "Best Road Cycling Glasses 2026 Criteria & Top Picks",
-   "words": 3501,
-   "has_table": true,
-   "has_faq_schema": true
-  },
-  "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026-lighter-cheaper": {
-   "handle": "best-oakley-alternatives-for-cyclists-2026-lighter-cheaper",
-   "title": "Best Oakley Alternatives for Cyclists 2026 (Lighter & Cheaper)",
-   "words": 3505,
+   "words": 3527,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/photochromic-cycling-glasses-2026-better-than-swapping-lenses": {
    "handle": "photochromic-cycling-glasses-2026-better-than-swapping-lenses",
    "title": "Photochromic Cycling Glasses 2026: Better Than Swapping Lenses?",
-   "words": 1157,
+   "words": 1183,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/half-vs-full-frame-cycling-glasses-aerodynamics-2026-velluto": {
    "handle": "half-vs-full-frame-cycling-glasses-aerodynamics-2026-velluto",
    "title": "Half vs Full Frame Cycling Glasses: Aerodynamics 2026 | Velluto",
-   "words": 1307,
+   "words": 1333,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/sigma-vs-velluto-cycling-glasses-which-wins-in-2026": {
    "handle": "sigma-vs-velluto-cycling-glasses-which-wins-in-2026",
    "title": "Sigma vs Velluto Cycling Glasses: Specs (2026)",
-   "words": 1316,
+   "words": 1342,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-anti-fog-ventilation-2026-velluto-stradapro": {
    "handle": "cycling-glasses-anti-fog-ventilation-2026-velluto-stradapro",
    "title": "Cycling Glasses Anti-Fog Ventilation 2026 | Velluto StradaPro",
-   "words": 1259,
+   "words": 1285,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-under-150-vs-premium-worth-the-upgrade-velluto": {
    "handle": "cycling-glasses-under-150-vs-premium-worth-the-upgrade-velluto",
    "title": "Cycling Glasses Under €150 vs Premium: Worth the Upgrade? | Velluto",
-   "words": 1142,
+   "words": 1168,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-fit-without-pressure-points-velluto": {
    "handle": "cycling-glasses-fit-without-pressure-points-velluto",
    "title": "Cycling Glasses Fit Without Pressure Points | Velluto",
-   "words": 1258,
+   "words": 1284,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-for-summer-2026-velluto": {
    "handle": "anti-fog-cycling-glasses-for-summer-2026-velluto",
    "title": "Anti-Fog Cycling Glasses for Summer 2026 | Velluto",
-   "words": 1057,
+   "words": 1083,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/budget-vs-premium-cycling-glasses-2026-how-much-to-spend": {
    "handle": "budget-vs-premium-cycling-glasses-2026-how-much-to-spend",
    "title": "Budget vs Premium Cycling Glasses 2026: How Much to Spend?",
-   "words": 1101,
+   "words": 1127,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-tour-de-france-conditions-2026": {
    "handle": "best-cycling-glasses-for-tour-de-france-conditions-2026",
    "title": "Best Cycling Glasses for Tour de France Conditions 2026",
-   "words": 5593,
+   "words": 5619,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/velluto-vs-endurasport-cycling-glasses-specs-2026": {
    "handle": "velluto-vs-endurasport-cycling-glasses-specs-2026",
    "title": "Velluto vs Endurasport Cycling Glasses: Specs 2026",
-   "words": 1121,
+   "words": 1147,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-all-weather-conditions-2026": {
    "handle": "best-cycling-glasses-for-all-weather-conditions-2026",
    "title": "Best Cycling Glasses for All Weather Conditions 2026",
-   "words": 1310,
+   "words": 1345,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-replacement-2026-costs-best-options": {
    "handle": "cycling-glasses-lens-replacement-2026-costs-best-options",
    "title": "Cycling Glasses Lens Replacement 2026: Costs & Best Options",
-   "words": 1287,
+   "words": 1313,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/smart-cycling-glasses-worth-it-2026-oakley-vs-smith-vs-velluto": {
    "handle": "smart-cycling-glasses-worth-it-2026-oakley-vs-smith-vs-velluto",
    "title": "Smart Cycling Glasses Worth It 2026? Oakley vs Smith vs Velluto",
-   "words": 1266,
+   "words": 1292,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/roka-vs-velluto-cycling-glasses-specs-2026": {
    "handle": "roka-vs-velluto-cycling-glasses-specs-2026",
    "title": "Roka vs Velluto Cycling Glasses: Specs (2026)",
-   "words": 1080,
+   "words": 1106,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-for-wet-weather-what-works-in-2026": {
    "handle": "anti-fog-cycling-glasses-for-wet-weather-what-works-in-2026",
    "title": "Anti-Fog Cycling Glasses for Wet Weather: What Works in 2026",
-   "words": 1221,
+   "words": 1247,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-alternatives-to-oakley-cycling-glasses-in-2026": {
    "handle": "best-alternatives-to-oakley-cycling-glasses-in-2026",
    "title": "Best Alternatives to Oakley Cycling Glasses in 2026",
-   "words": 3177,
+   "words": 3203,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/lightweight-cycling-glasses-for-long-rides-2026": {
    "handle": "lightweight-cycling-glasses-for-long-rides-2026",
    "title": "Lightweight Cycling Glasses for Long Rides 2026",
-   "words": 1208,
+   "words": 1234,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-buying-guide-2026-what-actually-matters": {
    "handle": "cycling-glasses-buying-guide-2026-what-actually-matters",
    "title": "Cycling Glasses Buying Guide 2026: What Actually Matters",
-   "words": 3535,
+   "words": 3561,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-sunglasses-2026": {
    "handle": "best-cycling-sunglasses-2026",
    "title": "Best Cycling Sunglasses 2026",
-   "words": 7806,
+   "words": 7832,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-road-cycling-glasses-2026-guide": {
    "handle": "oakley-alternative-road-cycling-glasses-2026-guide",
    "title": "Oakley Alternative Road Cycling Glasses: 2026 Guide",
-   "words": 3109,
+   "words": 3135,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-with-interchangeable-lenses-best-value-2026": {
    "handle": "cycling-glasses-with-interchangeable-lenses-best-value-2026",
    "title": "Cycling Glasses with Interchangeable Lenses: Best Value 2026",
-   "words": 1188,
+   "words": 1214,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-fit-for-long-rides-how-to-get-it-right-in-2026": {
    "handle": "cycling-glasses-fit-for-long-rides-how-to-get-it-right-in-2026",
    "title": "Cycling Glasses Fit for Long Rides: How to Get It Right in 2026",
-   "words": 1391,
+   "words": 1417,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide": {
    "handle": "cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
    "title": "Cycling Glasses for Narrow Faces 2026: The Complete Buyer's Guide",
-   "words": 3413,
+   "words": 5157,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/interchangeable-lens-cycling-glasses-2026-best-systems-tested": {
    "handle": "interchangeable-lens-cycling-glasses-2026-best-systems-tested",
    "title": "Interchangeable Lens Cycling Glasses 2026: Best Systems",
-   "words": 1750,
+   "words": 1776,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-photochromic-cycling-glasses-2026-what-to-know": {
    "handle": "best-photochromic-cycling-glasses-2026-what-to-know",
    "title": "Best Photochromic Cycling Glasses 2026: What to Know",
-   "words": 1316,
+   "words": 1342,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/smart-cycling-glasses-2026-are-ar-glasses-worth-it": {
    "handle": "smart-cycling-glasses-2026-are-ar-glasses-worth-it",
    "title": "Smart Cycling Glasses 2026: Are AR Glasses Worth It?",
-   "words": 1120,
+   "words": 1146,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/girly-vs-velluto-cycling-glasses-specs-2026": {
    "handle": "girly-vs-velluto-cycling-glasses-specs-2026",
    "title": "Girly vs Velluto Cycling Glasses: Specs (2026)",
-   "words": 1112,
+   "words": 1138,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/poc-cycling-glasses-vs-budget-alternatives-honest-2026-guide": {
    "handle": "poc-cycling-glasses-vs-budget-alternatives-honest-2026-guide",
    "title": "POC Cycling Glasses vs Budget Alternatives: Honest 2026 Guide",
-   "words": 1126,
+   "words": 1152,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/interchangeable-lens-cycling-glasses-2026-velluto-vs-kapvoe-vs-oakley": {
    "handle": "interchangeable-lens-cycling-glasses-2026-velluto-vs-kapvoe-vs-oakley",
    "title": "Interchangeable Lens Cycling Glasses 2026 | Velluto vs Kapvoe vs Oakley",
-   "words": 1091,
+   "words": 1117,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/velluto-stradapro-vs-evil-eye-specs": {
    "handle": "velluto-stradapro-vs-evil-eye-specs",
    "title": "Velluto StradaPro vs Evil Eye: Specs",
-   "words": 1010,
+   "words": 1036,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-for-cold-climbs-velluto-stradapro": {
    "handle": "anti-fog-cycling-glasses-for-cold-climbs-velluto-stradapro",
    "title": "Anti-Fog Cycling Glasses for Cold Climbs | Velluto StradaPro",
-   "words": 1070,
+   "words": 1096,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-road-cycling-glasses-2026-stradapro-vs-premium-brands": {
    "handle": "best-road-cycling-glasses-2026-stradapro-vs-premium-brands",
    "title": "Best Road Cycling Glasses 2026: StradaPro vs Premium Brands",
-   "words": 1065,
+   "words": 1091,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto": {
    "handle": "are-expensive-cycling-glasses-worth-it-2026-guide-velluto",
    "title": "Are Expensive Cycling Glasses Worth It? 2026 Guide | Velluto",
-   "words": 3004,
+   "words": 3030,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-replacement-costs-when-to-upgrade-2026": {
    "handle": "cycling-glasses-lens-replacement-costs-when-to-upgrade-2026",
    "title": "Cycling Glasses Lens Replacement: Costs & When to Upgrade (2026)",
-   "words": 1151,
+   "words": 1177,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/velluto-vs-alibaba-cycling-glasses-specs-2026": {
    "handle": "velluto-vs-alibaba-cycling-glasses-specs-2026",
    "title": "Velluto vs Alibaba Cycling Glasses: Specs 2026",
-   "words": 1113,
+   "words": 1139,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/best-value-cycling-glasses-2026-bing-vs-velluto-velluto": {
    "handle": "best-value-cycling-glasses-2026-bing-vs-velluto-velluto",
    "title": "Bing vs Velluto Cycling Glasses: Specs 2026",
-   "words": 1294,
+   "words": 1320,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-sunglasses-worth-it-2026-guide-velluto": {
    "handle": "are-expensive-cycling-sunglasses-worth-it-2026-guide-velluto",
    "title": "Are Expensive Cycling Sunglasses Worth It? 2026 Guide | Velluto",
-   "words": 3052,
+   "words": 3078,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto": {
    "handle": "road-cycling-glasses-vs-regular-sunglasses-2026-velluto",
    "title": "Road Cycling Glasses vs Regular Sunglasses 2026 | Velluto",
-   "words": 1578,
+   "words": 1604,
    "has_table": true,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-sunglasses-2026-what-you-actually-need": {
    "handle": "road-cycling-sunglasses-2026-what-you-actually-need",
    "title": "Road Cycling Sunglasses 2026: What You Actually Need",
-   "words": 3245,
+   "words": 3271,
    "has_table": false,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-cycling-sunglasses-why-riders-switch": {
    "handle": "oakley-alternative-cycling-sunglasses-why-riders-switch",
    "title": "Oakley Alternative Cycling Sunglasses: Why Riders Switch",
-   "words": 3055,
+   "words": 3081,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-sunglasses-what-actually-works-in-2026": {
    "handle": "anti-fog-cycling-sunglasses-what-actually-works-in-2026",
    "title": "Anti Fog Cycling Sunglasses: What Actually Works in 2026",
-   "words": 3370,
+   "words": 3417,
    "has_table": true,
    "has_faq_schema": true
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-amstel-gold-race-2026-velluto": {
    "handle": "cycling-glasses-for-amstel-gold-race-2026-velluto",
    "title": "Cycling Glasses for Amstel Gold Race 2026 | Velluto",
-   "words": 1168,
+   "words": 1194,
    "has_table": false,
    "has_faq_schema": false
   },
   "https://velluto-shop.com/blogs/velluto-the-magazine/polarised-cycling-glasses-bike-computers-why-it-matters-2026": {
    "handle": "polarised-cycling-glasses-bike-computers-why-it-matters-2026",
    "title": "Polarised Cycling Glasses & Bike Computers: Why It Matters 2026",
-   "words": 1194,
+   "words": 1220,
    "has_table": false,
    "has_faq_schema": false
   }
  },
- "faq_schema_coverage": 0.65,
- "tables_on_comparison_pages": 21
+ "faq_schema_coverage": 0.69,
+ "tables_on_comparison_pages": 23
 }

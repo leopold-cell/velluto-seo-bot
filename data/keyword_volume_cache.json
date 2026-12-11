@@ -1,7 +1,7 @@
 {
  "_meta": {
   "tasks": {
-   "2026-12-09": 6
+   "2026-12-11": 6
   }
  },
  "de|teure radsportbrille lohnt sich": {
@@ -4183,5 +4183,29 @@
  "it|passamontagna bici acquistare": {
   "volume": 0,
   "date": "2026-12-09"
+ },
+ "de|geschenke für radfahrer unter 50 euro": {
+  "volume": 0,
+  "date": "2026-12-11"
+ },
+ "en|best winter cycling glasses under 50 euros": {
+  "volume": 0,
+  "date": "2026-12-11"
+ },
+ "nl|cadeaus voor wielrenners onder 50 euro": {
+  "volume": 0,
+  "date": "2026-12-11"
+ },
+ "fr|cadeaux cycliste moins de 50 euros": {
+  "volume": 0,
+  "date": "2026-12-11"
+ },
+ "es|regalos para ciclistas menos de 50 euros": {
+  "volume": 0,
+  "date": "2026-12-11"
+ },
+ "it|regali per ciclisti sotto 50 euro": {
+  "volume": 0,
+  "date": "2026-12-11"
  }
 }

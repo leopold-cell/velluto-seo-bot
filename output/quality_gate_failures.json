@@ -3,22 +3,6 @@
     "passed": false,
     "auto_fixes": [
       "injected StradaPro collection (money-page) link",
-      "injected 1 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
-      "[PRICE] Velluto-context price '100 EUR' but config expects '149 USD' for US"
-    ],
-    "primary_keyword": "best cycling glasses tour de france conditions",
-    "market": "US",
-    "checked_at": "2026-07-06T04:50:14.895027Z",
-    "title": "Best Cycling Glasses for Tour de France Conditions 2026",
-    "brief_topic": "best cycling glasses tour de france conditions"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
       "injected 2 related-article internal link(s)",
       "replaced em-dashes with commas"
     ],
@@ -3395,6 +3379,24 @@
     "market": "US",
     "checked_at": "2026-12-04T05:39:45.041445Z",
     "title": "Best Cycling Glasses for Hot Weather 2026: Fit Guide",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected StradaPro collection (money-page) link",
+      "injected 2 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[PRICE] Velluto-context price '38 EUR' but config expects '69 EUR' for US — Stelle: „…with the VellutoPuro lens as a combined stocking filler for a StradaPro owner: 38 EUR total for a lens and the case to store whichever lens is currently not in use.…“",
+      "[PRICE] Velluto-context price '35 EUR' but config expects '69 EUR' for US — Stelle: „…r with direct, specific utility. If your budget is around 25 to 35 EUR: One pair of Velluto Thermal Socks at 24.90 EUR is a clean, practical…“",
+      "[PRICE] Velluto-context price '50 EUR' but config expects '69 EUR' for US — Stelle: „…ly damp from the morning before. If your budget is around 40 to 50 EUR: The Velluto Thermal Cycling Gloves at 39.90 EUR are the strongest sin…“"
+    ],
+    "primary_keyword": "winter cycling gifts under 50 euro",
+    "market": "US",
+    "checked_at": "2026-12-11T05:55:56.894116Z",
+    "title": "Winter Cycling Gifts Under 50 Euro: 5 Ideas for Cyclists",
     "brief_topic": null
   }
 ]
