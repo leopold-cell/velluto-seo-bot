@@ -57,3 +57,9 @@ Bewusst NICHT drin: keine Sterne/Siegel, kein „unabhängiger Test“, kein „
 - Volharding Cycling Team: Männer- und Frauenteam, Seite listet Velluto noch nicht (Sponsoring ab 2027).
 - bikedress-Eventseite zeigt inzwischen die Ausgabe 2027 (30.07.–01.08.2027, ~380 km, 2.400 Hm laut bikedress; bergauf nannte 3.700 Hm → Höhenmeter weggelassen). Velluto dort nicht genannt (Sponsoren: Porsche Zentrum Olympiapark, Monaco Velo Club, Red Bull).
 - sporting-women Programmseite = Camp 2027 Roßhaupten, 26.–29.08.2027; Velluto-Backlink auf der Partnerseite vorhanden.
+
+## Backlink-Anfragen (14.12.2026, vom Nutzer gesendet)
+- Andi (bergauf.cc): Shop-Link im MVC-Artikel + Update-Hinweis deutsche Shoptexte. Antwort offen.
+- Pia Janßen (Enjoy Your Brands): Markentext für enjoyyourbike.com/velluto + Link. Antwort offen.
+- Nicht anfragen: weitere Links in gesponserten Tests (bergauf-Test verlinkt schon velluto-shop.com), sportingWOMEN (2 Links vorhanden).
+- 2027: MVC/bikedress und Volharding nach Nennung + Link fragen.
