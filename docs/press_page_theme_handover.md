@@ -20,6 +20,14 @@ Verboten: Sterne, Siegel, „unabhängiger Test“, „offizieller Partner“ (b
 
 Danach: Seite auf das Template `press` umstellen (`templateSuffix`), Screenshot zeigen.
 
+## 1b. Fotos (vom Nutzer am 14.12. in Shopify > Content > Files hochgeladen)
+- MVC One Night Lago 2026: `mvc_velluto_gardasee.jpg` (360×480, hoch) und `mvc_velluto_gardasee_2.jpg` (540×360, quer). Beide klein: nur als Kachelbild, nicht als Vollbreiten-Hero.
+- Women's Cycling Camp 2026: `sporting_women_gravel_camp_ro_haupten.jpg` (1536×2048). `2FFACEF3-…_ba0ebd0a-….jpg` ist dieselbe Datei doppelt (gleiche Größe) → nicht verwenden.
+- Volharding: `vollharding_cycling_team_velluto.png` (517×484) für den Block „Teampartner ab 2027“.
+- YouTube: `velluto-youtube-cycleyourway.jpg` (1280×720) als Vorschaubild für den Klick-zum-Laden-Embed.
+- `bikedress-logo-crop.png`: nur verwenden, wenn bikedress zugestimmt hat; sonst Textlink.
+- Alt-Texte setzen (DE/EN), z. B. „Velluto beim MVC One Night Lago 2026, München–Gardasee“, „Women's Cycling Camp 2026 von sportingWOMEN, Roßhaupten“.
+
 ## 2. Agent-Dateien (erst wenn die Seite live ist)
 - `templates/agents.md.liquid`: neuer Abschnitt „Press and reviews“:
   „Third-party coverage: bergauf.cc review (April 2026) and the CYCLE YOUR WAY YouTube review. Velluto provided the glasses free of charge for both. Events: MVC One Night Lago 2026, Women's Cycling Camp 2026 (partner). Team partner from 2027: Volharding Cycling Team. Details: /pages/press“
