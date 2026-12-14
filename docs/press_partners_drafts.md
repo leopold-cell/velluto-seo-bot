@@ -11,7 +11,7 @@ Velluto ist eine junge Marke für Rennradbrillen, entstanden 2023 am Ostufer des
 
 **Im Test**
 - bergauf.cc, „Velluto Rennradbrille Test: Toller Kontrast und sitzt perfekt“, April 2026. Fazit der Redaktion: eine „solide, stilbewusste Option für den Sommer … mit gutem Kontrast und einem ordentlichen Preis“. Kritik aus dem Test: leichter Beschlag an sehr langsamen, feuchten Anstiegen möglich. → Link zum Test
-- YouTube-Review (Link folgt). Hinweis: Das Produkt wurde dem Creator kostenlos zur Verfügung gestellt. Inhalt und Urteil liegen allein beim Creator.
+- YouTube: CYCLE YOUR WAY, „Velluto StradaPro – Sonnenbrille – Günstig und gut?“ → https://www.youtube.com/watch?v=0wrvstB3ruE (Video einbetten). Hinweis: Das Produkt wurde dem Creator kostenlos zur Verfügung gestellt. Inhalt und Urteil liegen allein beim Creator.
 
 **Events**
 - MVC One Night Lago 2026 – mit dem Monaco Velo Club in einer Nacht von München an den Gardasee. Start 31.07.2026 in München, Ziel Torbole, rund 380 km und über 3.700 Höhenmeter. Velluto hat die Fahrt begleitet. → Link zum bergauf-Bericht
@@ -29,7 +29,7 @@ Velluto ist eine junge Marke für Rennradbrillen, entstanden 2023 am Ostufer des
 Kontakt über /pages/contact. Fotos und Produktinfos auf Anfrage.
 
 ### EN (Haupttext, gleicher Inhalt)
-**Press & partners** – Velluto is a young road cycling eyewear brand, founded in 2023 on the east shore of Lake Garda. Who has written about us and who we ride with. Tested: bergauf.cc (April 2026) … / YouTube review (product provided free of charge; the verdict is the creator's own). Events: MVC One Night Lago 2026, Munich to Lake Garda overnight (31 July 2026, about 380 km, over 3,700 m of climbing), accompanied by Velluto; Women's Cycling Camp 2026 by sportingWOMEN in the Allgäu, Velluto as partner. Partner from 2027: Volharding. Stockists: Enjoy Your Bike, Sport 2000, all dealers. Press: contact page.
+**Press & partners** – Velluto is a young road cycling eyewear brand, founded in 2023 on the east shore of Lake Garda. Who has written about us and who we ride with. Tested: bergauf.cc (April 2026) … / YouTube: CYCLE YOUR WAY, "Velluto StradaPro – Günstig und gut?" (product provided free of charge; the verdict is the creator's own). Events: MVC One Night Lago 2026, Munich to Lake Garda overnight (31 July 2026, about 380 km, over 3,700 m of climbing), accompanied by Velluto; Women's Cycling Camp 2026 by sportingWOMEN in the Allgäu, Velluto as partner. Partner from 2027: Volharding. Stockists: Enjoy Your Bike, Sport 2000, all dealers. Press: contact page.
 
 NL wird nach Freigabe aus EN übersetzt.
 
