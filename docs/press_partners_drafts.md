@@ -50,3 +50,10 @@ Bewusst NICHT drin: keine Sterne/Siegel, kein „unabhängiger Test“, kein „
 | Sport 2000 | OFFEN | Link nötig |
 | Monaco Velo Club / bikedress Eventseite | keine Velluto-Nennung gefunden | Nennung + Link für 2027 anfragen |
 | Volharding | ab 2027 | Sponsorenlink auf Website |
+
+## Update 14.12. (abends)
+- Shopify-Seite angelegt, UNVERÖFFENTLICHT: Page/177451368789, Handle `press` (DE `presse`, NL `pers`), EN/DE/NL. Sport 2000 fehlt noch (kein Link).
+- Bergauf: Brille kostenlos erhalten (Nutzer bestätigt) → Transparenzhinweis gilt für beide Tests.
+- Volharding Cycling Team: Männer- und Frauenteam, Seite listet Velluto noch nicht (Sponsoring ab 2027).
+- bikedress-Eventseite zeigt inzwischen die Ausgabe 2027 (30.07.–01.08.2027, ~380 km, 2.400 Hm laut bikedress; bergauf nannte 3.700 Hm → Höhenmeter weggelassen). Velluto dort nicht genannt (Sponsoren: Porsche Zentrum Olympiapark, Monaco Velo Club, Red Bull).
+- sporting-women Programmseite = Camp 2027 Roßhaupten, 26.–29.08.2027; Velluto-Backlink auf der Partnerseite vorhanden.
