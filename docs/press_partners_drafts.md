@@ -63,3 +63,9 @@ Bewusst NICHT drin: keine Sterne/Siegel, kein „unabhängiger Test“, kein „
 - Pia Janßen (Enjoy Your Brands): Markentext für enjoyyourbike.com/velluto + Link. Antwort offen.
 - Nicht anfragen: weitere Links in gesponserten Tests (bergauf-Test verlinkt schon velluto-shop.com), sportingWOMEN (2 Links vorhanden).
 - 2027: MVC/bikedress und Volharding nach Nennung + Link fragen.
+
+## Live (15.12.2026)
+- /pages/press (DE /de/pages/presse, NL /nl/pages/pers) veröffentlicht, Template `press` (Shopify-Sitzung).
+- Footer-Link „Press & partners“ gesetzt (Menu footer), Titel in allen 10 Sprachen übersetzt.
+- agents.md: Abschnitt „Press and reviews“ live; llms.txt: Index-Zeile live.
+- Geprüft: Transparenzhinweis sichtbar, YouTube über youtube-nocookie, keine Höhenmeter, kein Sport 2000, kein „unabhängig“.
