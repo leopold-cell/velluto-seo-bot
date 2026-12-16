@@ -1526,6 +1526,8 @@ def _featured_alt(title: str, keyword: str = "") -> str:
     to any crawler (including the AI crawlers) reading the page.
     """
     subject = (keyword or title or "cycling glasses").strip()
+    if is_apparel_topic(f"{keyword} {title}"):
+        return f"Velluto winter collection: {subject}"[:120]
     return f"Velluto StradaPro cycling glasses — {subject}"[:120]
 
 
@@ -1563,7 +1565,7 @@ def publish(title: str, body_html: str, meta_desc: str, tags: str, featured_url:
 
 @retry(max_attempts=3, delay=5, label="replace-article")
 def replace_article(article_id: int, title: str, body_html: str, meta_desc: str,
-                    tags: str) -> bool:
+                    tags: str, featured_url: str | None = None, keyword: str = "") -> bool:
     """Replace an existing article's title/body/meta IN PLACE and re-publish it —
     same handle/URL (Shopify keeps the handle when only the title changes). Used by
     the legal compliance rewrite to bring a drafted article back clean without
@@ -1574,10 +1576,16 @@ def replace_article(article_id: int, title: str, body_html: str, meta_desc: str,
         "body_html":       body_html,
         "published":       True,
         "author":          "Velluto",
-        "tags":            _safe_tags(tags, title),
+        "tags":            _safe_tags(tags, f"{keyword} {title}"),
         "metafields": [{"key": "description_tag", "value": meta_desc[:155],
                         "type": "single_line_text_field", "namespace": "global"}],
     }}
+    if featured_url:
+        sep = "&" if "?" in featured_url else "?"
+        payload["article"]["image"] = {
+            "src": f"{featured_url}{sep}width=1200&height=800&crop=center",
+            "alt": _featured_alt(title, keyword),
+        }
     r = requests.put(
         f"https://{SHOPIFY_STORE}/admin/api/2024-01/blogs/{BLOG_ID}/articles/{article_id}.json",
         headers=SHOPIFY_HEADERS, json=payload, timeout=20)
@@ -2947,7 +2955,9 @@ def publish_de_primary(kw: dict, products: list[dict], commercial: dict | None =
         # and re-publish it. No duplicate-handle guard (we WANT to overwrite).
         replace_article(replace_id, post["title"], body_html,
                         post.get("meta_description", "")[:155],
-                        post.get("tags", ",".join(ALLOWED_TAGS)))
+                        post.get("tags", ",".join(ALLOWED_TAGS)),
+                        featured_url=cover_url if is_apparel_topic(keyword) else None,
+                        keyword=keyword)
         aid, handle = replace_id, None
     else:
         # Guard: check if an article with this title's handle already exists (prevents -1 duplicates)
@@ -2971,8 +2981,9 @@ def publish_de_primary(kw: dict, products: list[dict], commercial: dict | None =
             keyword=keyword,
         )
 
-    mark_en_keyword_used(keyword)
-    increment_quality_day()
+    if not replace_id:            # a rewrite is not a new article
+        mark_en_keyword_used(keyword)
+        increment_quality_day()
 
     # Register market adaptations
     print(f"   Fetching translatable digests for article {aid}...")
