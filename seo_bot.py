@@ -631,6 +631,67 @@ ALLOWED_HANDLES = {
     # (Launch stock was 4 units; the operator confirmed ~100 by early November.)
 }
 
+# Winter collection. Articles about these products must link, show and price THE
+# product from their title, not the glasses (before 16.12. a balaclava article
+# got a StradaPro product card, a glasses hero and "from 69 EUR").
+# match: regex on keyword/title (EN/DE/NL/FR/ES/IT); price: the "from" price.
+WINTER_PRODUCTS = [
+    {"handle": "velluto-fleece-balaclava",
+     "match": r"balaclava|sturmhaube|bivakmuts|cagoule|passamontagna|pasamonta",
+     "price": "from 19.90 EUR"},
+    {"handle": "velluto-thermal-cycling-gloves",
+     "match": r"glove|handschuh|handschoen|gants|guante|guanti",
+     "price": "from 39.90 EUR"},
+    {"handle": "velluto-thermal-socks",
+     "match": r"sock|socken|sokken|chaussette|calcet|calze",
+     "price": "from 24.90 EUR"},
+    {"handle": "velluto-winter-thermal-jersey",
+     "match": r"jersey|trikot|shirt|maillot|maglia|camiseta",
+     "price": "149.90 EUR"},
+    {"handle": "velluto-winter-thermal-bib-tights",
+     "match": r"\bbib|tights|trägerhose|broek|cuissard|culotte|salopette",
+     "price": "169.90 EUR"},
+    {"handle": "velluto-winter-kit-jersey-bib-tights",
+     "match": r"clothing|kleidung|kleding|outfit|winter kit|winterset|v[eê]tement|ropa|abbigliamento",
+     "price": "299.90 EUR"},
+]
+WINTER_HANDLES = {w["handle"] for w in WINTER_PRODUCTS}
+# Gift / accessory round-ups without a single product: the small winter items.
+_WINTER_ROUNDUP = ["velluto-fleece-balaclava", "velluto-thermal-cycling-gloves",
+                   "velluto-thermal-socks"]
+
+
+def winter_match(text: str) -> list[dict]:
+    """WINTER_PRODUCTS entries named in text, in order of first appearance."""
+    t = (text or "").lower()
+    hits = []
+    for w in WINTER_PRODUCTS:
+        m = re.search(w["match"], t, re.I)
+        if m:
+            hits.append((m.start(), w))
+    return [w for _, w in sorted(hits, key=lambda x: x[0])]
+
+
+def featured_for_topic(text: str, products: list[dict]) -> tuple[list[dict], str | None]:
+    """(product cards, price string) for an apparel topic; ([], None) otherwise.
+    Glasses topics keep the existing StradaPro rotation."""
+    if not is_apparel_topic(text):
+        return [], None
+    by_handle = {p["handle"]: p for p in products}
+    hits = winter_match(text)
+    handles = [w["handle"] for w in hits] or _WINTER_ROUNDUP
+    cards = [by_handle[h] for h in handles if h in by_handle][:2]
+    price = hits[0]["price"] if hits else "from 19.90 EUR"
+    return cards, (price if cards else None)
+
+
+def winter_cover(text: str, products: list[dict]) -> str | None:
+    """Hero image for an apparel topic: the featured image of the product in the
+    title (AI-made product images are labelled via data/ai_media_inventory.json)."""
+    cards, _ = featured_for_topic(text, products)
+    return next((c["image"] for c in cards if c.get("image")), None)
+
+
 @retry(max_attempts=3, delay=5, label="get_products")
 def get_products() -> list[dict]:
     r = requests.get(
@@ -640,7 +701,7 @@ def get_products() -> list[dict]:
     products = []
     for p in r.json().get("products", []):
         if p.get("status") != "active": continue
-        if p["handle"] not in ALLOWED_HANDLES: continue
+        if p["handle"] not in ALLOWED_HANDLES and p["handle"] not in WINTER_HANDLES: continue
         img = p.get("image", {}).get("src", "") if p.get("image") else ""
         products.append({
             "title":  p["title"],
@@ -1245,8 +1306,12 @@ def generate(topic: str, trends: str, cover_url: str, products: list[dict]) -> t
 
     # Featured glasses: rotate daily through 4 colours
     featured_glasses = get_featured_glasses(products)
-    accessories = [p for p in products if "stradapro" not in p["handle"]][:1]
+    accessories = [p for p in products if "stradapro" not in p["handle"]
+                   and p["handle"] not in WINTER_HANDLES][:1]
     featured_products = [p for p in [featured_glasses] + accessories if p][:2]
+    _winter_cards, _ = featured_for_topic(topic, products)
+    if _winter_cards:
+        featured_products = _winter_cards
 
     product_json = json.dumps([{
         "title": p["title"], "url": p["url"], "image": p["image"]
@@ -1436,17 +1501,7 @@ ALLOWED_TAGS = ["cycling glasses", "road cycling", "velluto", "StradaPro"]
 # article tagged "cycling glasses" was listed as CYCLING GLASSES on the blog.
 # Those articles keep only "road cycling" + "velluto" (existing tag pages, so no
 # new thin tag pages appear).
-_APPAREL_RE = re.compile(
-    r"glove|balaclava|sock|jersey|bib|tights|clothing|apparel|accessor|gift|"
-    r"handschuh|sturmhaube|socken|trikot|kleidung|geschenk|"
-    r"handschoen|bivakmuts|sokken|kleding|cadeau", re.I)
-_GLASSES_RE = re.compile(r"glass|sunglass|eyewear|lens|brille|bril\b|gläser|glazen", re.I)
-
-
-def is_apparel_topic(text: str) -> bool:
-    """True for winter apparel/accessory/gift topics that are not about glasses."""
-    t = text or ""
-    return bool(_APPAREL_RE.search(t)) and not _GLASSES_RE.search(t)
+from briefs.topic import is_apparel_topic  # noqa: E402
 
 
 def _safe_tags(raw: str, topic: str = "") -> str:
@@ -1764,8 +1819,71 @@ def generate_de_primary(kw: dict, products: list[dict], quality: dict,
         faq_count  = max(faq_count, 6)
 
     glasses = get_featured_glasses(products)
-    accessories = [p for p in products if "stradapro" not in p["handle"]][:1]
+    accessories = [p for p in products if "stradapro" not in p["handle"]
+                   and p["handle"] not in WINTER_HANDLES][:1]
     featured = [p for p in [glasses] + accessories if p][:2]
+    # Apparel topics (balaclava, gloves, socks, jersey, bib, gifts): link and price
+    # the product from the title, never the glasses.
+    _winter_cards, _winter_price = featured_for_topic(f"{keyword} {title_hint}", products)
+    _product_card_block = f"""[Product card — use EXACTLY this structure:
+<div class="product">
+  <div class="product-media">
+    <span class="product-tag">Editor's Pick</span>
+    <img src="[APPROVED CDN URL]" alt="[REQUIRED descriptive alt — product name + colour + context, e.g. 'Velluto StradaPro cycling glasses in Nero with high-contrast lens']">
+  </div>
+  <div class="product-info">
+    <div class="product-eyebrow">Road Cycling Glasses · Road &amp; Gravel</div>
+    <h3 class="product-name">Velluto StradaPro<br>Glasses <em>— [Colour]</em></h3>
+    <dl class="product-specs">
+      <div class="spec"><dt>Weight</dt><dd>25 g</dd></div>
+      <div class="spec"><dt>Protection</dt><dd>UV400</dd></div>
+      <div class="spec"><dt>Nose pad</dt><dd>Adjustable</dd></div>
+      <div class="spec"><dt>Lenses</dt><dd>Interchangeable</dd></div>
+    </dl>
+    <div class="product-price">{primary_price_str} <small>· Free shipping</small></div>
+    <div class="product-cta-row">
+      <a class="product-cta" href="[PRODUCT URL]">Buy now <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+      <a class="product-cta secondary" href="[PRODUCT URL]">Details</a>
+    </div>
+  </div>
+</div>]
+
+[Colour variants strip:
+<div class="variants">
+  [4x <a href="[PRODUCT URL]"><img src="[CDN URL]" alt="[REQUIRED: 'Velluto StradaPro cycling glasses in [Colour]' — never blank or '...']"><div class="v-info"><span class="v-name">[Colour]</span><span class="v-price">{primary_price_str}</span></div></a>]
+</div>]
+"""
+    _winter_focus = ""
+    if _winter_cards:
+        featured = _winter_cards
+        primary_price_str = _winter_price
+        _product_card_block = f"""[Product card for EACH product in PRODUCTS (one or two cards) — use EXACTLY this structure:
+<div class="product">
+  <div class="product-media">
+    <span class="product-tag">Editor's Pick</span>
+    <img src="[that product's image URL from PRODUCTS]" alt="[REQUIRED descriptive alt — exact product name + context]">
+  </div>
+  <div class="product-info">
+    <div class="product-eyebrow">Velluto Winter Collection</div>
+    <h3 class="product-name">[Exact product name from PRODUCTS]</h3>
+    <dl class="product-specs">
+      [2-4 <div class="spec"><dt>..</dt><dd>..</dd></div> taken ONLY from BRAND_FACTS for this product — no temperature, waterproof/windproof or safety claims]
+    </dl>
+    <div class="product-price">{primary_price_str} <small>· Free shipping</small></div>
+    <div class="product-cta-row">
+      <a class="product-cta" href="[that product's URL]">Buy now <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+      <a class="product-cta secondary" href="[that product's URL]">Details</a>
+    </div>
+  </div>
+</div>]
+NO colour-variants strip and NO glasses card in this article.
+"""
+        _names = " and ".join(c["title"] for c in _winter_cards)
+        _winter_focus = (
+            f"PRODUCT FOCUS (HARD): this article is about {_names}. Every product card, "
+            "CTA and product link goes to the product(s) above. Do NOT build a card for, "
+            "link to or recommend the StradaPro, the Chromo or any glasses as the answer "
+            "to this topic; glasses may appear at most once as a side note without a card.\n")
     product_json = json.dumps([{
         "title": p["title"], "url": p["url"], "image": p["image"]
     } for p in featured], indent=2)
@@ -1982,10 +2100,10 @@ Content angle: {angle if angle else title_hint}
 Article number: {art_num}
 Quality level {quality['day']} — target: {word_count} words, {faq_count} FAQ questions
 {retry_block}{brief_block}
-{cdn_images_hint}
+{cdn_images_hint if not _winter_cards else ""}
 PRODUCTS (use only these exact URLs):
 {product_json}
-
+{_winter_focus}
 Write a complete English magazine article in the Velluto HTML template format.
 
 REQUIRED STRUCTURE for ===BODY=== (article content only — Hero, Author, Ride and Related are rendered by the Shopify Liquid template):
@@ -2003,34 +2121,7 @@ REQUIRED STRUCTURE for ===BODY=== (article content only — Hero, Author, Ride a
 - <div class="pullquote"><q>Quote</q><cite>Source</cite></div>
 - <figure class="inline-figure"><img src="[CDN URL]" alt="[REQUIRED descriptive alt — describe the scene + glasses, e.g. 'Road cyclist wearing Velluto StradaPro glasses on a mountain descent'. Never leave blank or '...']"><div class="cap"><span>FIG. 0N: Label</span><span>Caption</span></div></figure>]
 
-[Product card — use EXACTLY this structure:
-<div class="product">
-  <div class="product-media">
-    <span class="product-tag">Editor's Pick</span>
-    <img src="[APPROVED CDN URL]" alt="[REQUIRED descriptive alt — product name + colour + context, e.g. 'Velluto StradaPro cycling glasses in Nero with high-contrast lens']">
-  </div>
-  <div class="product-info">
-    <div class="product-eyebrow">Road Cycling Glasses · Road &amp; Gravel</div>
-    <h3 class="product-name">Velluto StradaPro<br>Glasses <em>— [Colour]</em></h3>
-    <dl class="product-specs">
-      <div class="spec"><dt>Weight</dt><dd>25 g</dd></div>
-      <div class="spec"><dt>Protection</dt><dd>UV400</dd></div>
-      <div class="spec"><dt>Nose pad</dt><dd>Adjustable</dd></div>
-      <div class="spec"><dt>Lenses</dt><dd>Interchangeable</dd></div>
-    </dl>
-    <div class="product-price">{primary_price_str} <small>· Free shipping</small></div>
-    <div class="product-cta-row">
-      <a class="product-cta" href="[PRODUCT URL]">Buy now <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      <a class="product-cta secondary" href="[PRODUCT URL]">Details</a>
-    </div>
-  </div>
-</div>]
-
-[Colour variants strip:
-<div class="variants">
-  [4x <a href="[PRODUCT URL]"><img src="[CDN URL]" alt="[REQUIRED: 'Velluto StradaPro cycling glasses in [Colour]' — never blank or '...']"><div class="v-info"><span class="v-name">[Colour]</span><span class="v-price">{primary_price_str}</span></div></a>]
-</div>]
-
+{_product_card_block}
 [REQUIRED: FAQ as the last section:
 <h2 id="sfaq"><span class="sec-num">0{faq_count} · FAQ</span>Frequently Asked Questions</h2>
 <div class="faq">
@@ -2775,7 +2866,7 @@ def publish_de_primary(kw: dict, products: list[dict], commercial: dict | None =
     quality = get_quality_targets()
     print(f"   Quality Day {quality['day']} — target: {quality['word_count']} words, {quality['faq_count']} FAQ")
 
-    cover_url = pick_cover(keyword, keyword)
+    cover_url = winter_cover(keyword, products) or pick_cover(keyword, keyword)
 
     # Generate EN article — up to 3 attempts; retries inject specific failures as feedback.
     # Legal compliance is handled by PREVENTION (the generation prompt bakes in the UWG
@@ -2976,7 +3067,7 @@ def readapt_all_translations(article_id: int, post: dict, commercial: dict | Non
 def publish_one(topic: str, trends: str, products: list[dict], post_num: int):
     print(f"\n── Post {post_num}/3 ─────────────────────────────")
     print(f"📝 Topic: {topic}")
-    cover_url = pick_cover(topic, topic)
+    cover_url = winter_cover(topic, products) or pick_cover(topic, topic)
 
     post = generate(topic, trends, cover_url, products)
 

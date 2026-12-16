@@ -1137,8 +1137,15 @@ def gate(post: dict, brief: dict | None, market_code: str = "US",
     fixed_body, injected = ensure_homepage_link(fixed_body)
     if injected:
         auto_fixes.append("injected mandatory homepage link")
-    # Auto-fix 2b: ensure a contextual money-page (StradaPro collection) link
-    fixed_body, money_linked = ensure_money_page_link(fixed_body)
+    # Auto-fix 2b: ensure a contextual money-page (StradaPro collection) link.
+    # Not for winter apparel articles (balaclava, gloves, socks, …): their money
+    # page is the product itself, and a glasses link there is off-topic.
+    _topic = f"{primary_keyword} {post.get('title', '')}"
+    from briefs.topic import is_apparel_topic as _is_apparel
+    if _is_apparel(_topic):
+        money_linked = False
+    else:
+        fixed_body, money_linked = ensure_money_page_link(fixed_body)
     if money_linked:
         auto_fixes.append("injected StradaPro collection (money-page) link")
     # Auto-fix 2c: deepen internal linking with contextual related-article links
