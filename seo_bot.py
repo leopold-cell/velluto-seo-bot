@@ -1431,9 +1431,30 @@ def validate(post: dict, products: list[dict]) -> list[str]:
 ALLOWED_TAGS = ["cycling glasses", "road cycling", "velluto", "StradaPro"]
 
 
-def _safe_tags(raw: str) -> str:
+# Winter apparel / accessory topics are not about glasses. The theme shows the
+# first tag (alphabetical) as the article's category, so a balaclava or glove
+# article tagged "cycling glasses" was listed as CYCLING GLASSES on the blog.
+# Those articles keep only "road cycling" + "velluto" (existing tag pages, so no
+# new thin tag pages appear).
+_APPAREL_RE = re.compile(
+    r"glove|balaclava|sock|jersey|bib|tights|clothing|apparel|accessor|gift|"
+    r"handschuh|sturmhaube|socken|trikot|kleidung|geschenk|"
+    r"handschoen|bivakmuts|sokken|kleding|cadeau", re.I)
+_GLASSES_RE = re.compile(r"glass|sunglass|eyewear|lens|brille|bril\b|gläser|glazen", re.I)
+
+
+def is_apparel_topic(text: str) -> bool:
+    """True for winter apparel/accessory/gift topics that are not about glasses."""
+    t = text or ""
+    return bool(_APPAREL_RE.search(t)) and not _GLASSES_RE.search(t)
+
+
+def _safe_tags(raw: str, topic: str = "") -> str:
     """Clamp generated tags to ALLOWED_TAGS (case-insensitive, order-stable).
-    Falls back to the base set if nothing matches, so tag pages stay stable."""
+    Falls back to the base set if nothing matches, so tag pages stay stable.
+    Apparel topics never get the glasses tags (see is_apparel_topic)."""
+    if is_apparel_topic(topic):
+        return "road cycling,velluto"
     allowed = {t.lower(): t for t in ALLOWED_TAGS}
     kept = [allowed[t.strip().lower()] for t in (raw or "").split(",")
             if t.strip().lower() in allowed]
@@ -1462,7 +1483,7 @@ def publish(title: str, body_html: str, meta_desc: str, tags: str, featured_url:
         # Brand voice, NOT an editorial/independent byline — avoids the disguised-
         # advertising / Trennungsgebot problem (§ 5a UWG, Anhang Nr. 11).
         "author":          "Velluto",
-        "tags":            _safe_tags(tags),
+        "tags":            _safe_tags(tags, f"{keyword} {title}"),
         "template_suffix": "velluto-magazine",
         "metafields": [{"key": "description_tag", "value": meta_desc[:155],
                         "type": "single_line_text_field", "namespace": "global"}]
@@ -1498,7 +1519,7 @@ def replace_article(article_id: int, title: str, body_html: str, meta_desc: str,
         "body_html":       body_html,
         "published":       True,
         "author":          "Velluto",
-        "tags":            _safe_tags(tags),
+        "tags":            _safe_tags(tags, title),
         "metafields": [{"key": "description_tag", "value": meta_desc[:155],
                         "type": "single_line_text_field", "namespace": "global"}],
     }}
