@@ -72,6 +72,7 @@ step "remove night glow (daily)"   python3 scripts/remove_night_glow.py --apply
 # One-off (2026-12-16): rewrite the 4 winter articles that carried glasses cards, in
 # place (same URL), then re-translate. State in data/winter_rewrite_state.json; a no-op once done.
 step "winter rewrite (one-off)"    python3 scripts/winter_rewrite.py --apply
+step "strip self links (daily)"  python3 scripts/strip_self_links.py --apply
 # Guarded duplicate merge (7d gate inside the script): only unambiguous winners, max 5
 # per run, losers unpublished + 301, log in data/merge_duplicates_log.json.
 step "merge duplicates (auto, 7d gate)" python3 scripts/merge_duplicates.py --auto
