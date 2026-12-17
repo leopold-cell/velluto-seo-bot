@@ -1635,6 +1635,7 @@ def fetch_recent_articles(limit: int = 50) -> list[dict]:
             if not h:
                 continue
             out.append({
+                "id":         a.get("id"),
                 "title":      a.get("title", ""),
                 "handle":     h,
                 "tags":       a.get("tags", ""),
@@ -2884,6 +2885,8 @@ def publish_de_primary(kw: dict, products: list[dict], commercial: dict | None =
     from briefs.quality_gate import gate as _quality_gate, check_compliance as _check_legal
     from briefs.legal_heal import heal_post as _legal_heal
     recent_articles = fetch_recent_articles()   # related-link candidates (internal-linking depth)
+    if replace_id:   # a rewrite must not link to itself (its new title no longer matches)
+        recent_articles = [a for a in recent_articles if a.get("id") != replace_id]
     post = generate_de_primary(kw_ctx, products, quality, commercial=commercial, brief=brief)
     qa = None
     for attempt in range(3):
