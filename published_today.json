@@ -1,145 +1,37 @@
 [
   {
-    "title": "Buy Cycling Balaclava: The Complete Winter Ride Guide",
-    "url": "https://velluto-shop.com/blogs/velluto-the-magazine/None",
-    "topic": "buy cycling balaclava",
-    "keyword": "buy cycling balaclava",
+    "title": "Best Balaclava Under a Cycling Helmet: Fit, Warmth and Glasses",
+    "url": "https://velluto-shop.com/blogs/velluto-the-magazine/best-balaclava-under-a-cycling-helmet-fit-warmth-and-glasses",
+    "topic": "best balaclava under a cycling helmet",
+    "keyword": "best balaclava under a cycling helmet",
     "lang": "en",
-    "phase": "rewrite",
+    "phase": 1,
     "tags": "road cycling,velluto",
     "translations": {
       "de": {
-        "keyword": "Fahrrad Sturmhaube kaufen",
-        "intent": "German cyclist searching to purchase a cycling balaclava with clear buying intent.",
-        "volume": 0
+        "keyword": "beste sturmhaube unter dem radhelm",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
       },
       "nl": {
-        "keyword": "fiets balaclava kopen",
-        "intent": "Dutch cyclist looking to buy a cycling balaclava with purchase intent.",
-        "volume": 0
+        "keyword": "beste bivakmuts onder fietshelm",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
       },
       "fr": {
-        "keyword": "acheter cagoule cyclisme",
-        "intent": "French cyclist searching to purchase a cycling balaclava for riding.",
-        "volume": 0
+        "keyword": "meilleure cagoule sous casque v\u00e9lo",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
       },
       "es": {
-        "keyword": "comprar pasamonta\u00f1a ciclismo",
-        "intent": "Spanish cyclist ready to buy a cycling balaclava.",
-        "volume": 0
+        "keyword": "mejor pasamonta\u00f1as bajo casco bici",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
       },
       "it": {
-        "keyword": "acquistare passamontagna ciclismo",
-        "intent": "Italian cyclist looking to purchase a cycling balaclava.",
-        "volume": 0
-      }
-    }
-  },
-  {
-    "title": "Winter Cycling Gifts Under 50 Euro: Balaclava and Gloves",
-    "url": "https://velluto-shop.com/blogs/velluto-the-magazine/None",
-    "topic": "winter cycling gifts under 50 euro",
-    "keyword": "winter cycling gifts under 50 euro",
-    "lang": "en",
-    "phase": "rewrite",
-    "tags": "road cycling,velluto",
-    "translations": {
-      "de": {
-        "keyword": "Winterrad Zubeh\u00f6r unter 50 Euro kaufen",
-        "intent": "German cyclists searching to buy affordable winter cycling gifts within a specific budget.",
-        "volume": 0
-      },
-      "nl": {
-        "keyword": "winterfiets cadeaus tot 50 euro kopen",
-        "intent": "Dutch cyclists looking to buy winter cycling gift ideas within their budget.",
-        "volume": 0
-      },
-      "fr": {
-        "keyword": "cadeau cyclisme hiver moins de 50 euros",
-        "intent": "French riders searching for affordable winter cycling gift options to purchase.",
-        "volume": 0
-      },
-      "es": {
-        "keyword": "regalos ciclismo invierno baratos hasta 50 euros",
-        "intent": "Spanish cyclists ready to buy budget winter cycling gifts for themselves or others.",
-        "volume": 0
-      },
-      "it": {
-        "keyword": "regali ciclismo invernale sotto 50 euro",
-        "intent": "Italian cyclists looking to purchase affordable winter cycling gift options.",
-        "volume": 0
-      }
-    }
-  },
-  {
-    "title": "Buy Thermal Cycling Gloves: The Complete Winter Guide",
-    "url": "https://velluto-shop.com/blogs/velluto-the-magazine/None",
-    "topic": "buy thermal cycling gloves",
-    "keyword": "buy thermal cycling gloves",
-    "lang": "en",
-    "phase": "rewrite",
-    "tags": "road cycling,velluto",
-    "translations": {
-      "de": {
-        "keyword": "Thermische Fahrradhandschuhe kaufen",
-        "intent": "German cyclist searching to purchase thermal cycling gloves with direct buying intent.",
-        "volume": 0
-      },
-      "nl": {
-        "keyword": "thermische fietshandschoenen kopen",
-        "intent": "Dutch cyclist looking to buy thermal cycling gloves with immediate purchase intent.",
-        "volume": 0
-      },
-      "fr": {
-        "keyword": "gants de v\u00e9lo thermiques pas cher",
-        "intent": "French cyclist seeking affordable thermal cycling gloves with price-conscious buying intent.",
-        "volume": 0
-      },
-      "es": {
-        "keyword": "comprar guantes de ciclismo t\u00e9rmicos",
-        "intent": "Spanish cyclist ready to purchase thermal cycling gloves online.",
-        "volume": 0
-      },
-      "it": {
-        "keyword": "guanti termici bici offerta",
-        "intent": "Italian cyclist searching for thermal cycling gloves deals or special offers.",
-        "volume": 0
-      }
-    }
-  },
-  {
-    "title": "Best Winter Cycling Gloves with Touchscreen: 2027 Guide",
-    "url": "https://velluto-shop.com/blogs/velluto-the-magazine/None",
-    "topic": "best winter cycling gloves with touchscreen",
-    "keyword": "best winter cycling gloves with touchscreen",
-    "lang": "en",
-    "phase": "rewrite",
-    "tags": "road cycling,velluto",
-    "translations": {
-      "de": {
-        "keyword": "beste Winterradhandschuhe mit Touchscreen kaufen",
-        "intent": "Cyclist ready to purchase winter cycling gloves with touchscreen capability in German-speaking markets.",
-        "volume": 0
-      },
-      "nl": {
-        "keyword": "winterfietsen handschoenen touchscreen beste kopen",
-        "intent": "Dutch cyclist seeking to purchase high-quality winter cycling gloves with touchscreen-compatible fingertips.",
-        "volume": 0
-      },
-      "fr": {
-        "keyword": "gants v\u00e9lo hiver tactile meilleur prix",
-        "intent": "French cyclist looking to buy winter cycling gloves with touchscreen at competitive pricing.",
-        "volume": 0
-      },
-      "es": {
-        "keyword": "guantes ciclismo invierno pantalla t\u00e1ctil comprar",
-        "intent": "Spanish cyclist ready to purchase winter cycling gloves with touchscreen functionality.",
-        "volume": 0
-      },
-      "it": {
-        "keyword": "guanti bici inverno touchscreen miglior prezzo",
-        "intent": "Italian cyclist comparing winter cycling gloves with touchscreen to find the best deal.",
-        "volume": 0
+        "keyword": "miglior passamontagna sotto casco bici",
+        "volume": 0,
+        "intent": "reader ready to buy or choose; fixed by the operator"
       }
     }
   }

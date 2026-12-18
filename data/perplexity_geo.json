@@ -13049,5 +13049,780 @@
   ],
   "brand_answers": 0,
   "brand_cited": 0
+ },
+ {
+  "schema": 2,
+  "date": "2026-12-18",
+  "repeats": 2,
+  "questions": 72,
+  "velluto_cited": 12,
+  "rate": 16.67,
+  "by_market": {
+   "en": {
+    "questions": 9,
+    "details": [
+     {
+      "question": "What are the best cycling glasses in 2026?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingnews.com",
+       "cyclingweekly.com",
+       "outdoorgearlab.com",
+       "whatsthebest.co.uk",
+       "cyclist.co.uk",
+       "bike-magazin.de",
+       "cycloscope.net",
+       "bikeradar.com"
+      ]
+     },
+     {
+      "question": "What are the best Oakley alternatives for road cycling?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 2,
+      "mentioned": 0,
+      "velluto_cited": true,
+      "top_domains": [
+       "velluto-shop.com",
+       "bexst.com",
+       "polarizedclub.com",
+       "onlineglassesreview.com",
+       "rydecruz.com",
+       "opumo.com"
+      ]
+     },
+     {
+      "question": "What are the best lightweight cycling sunglasses?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingnews.com",
+       "bikerumor.com",
+       "bikeradar.com",
+       "bicycling.com",
+       "road.cc",
+       "bikehikesafari.com",
+       "gearinstitute.com",
+       "cyclist.co.uk"
+      ]
+     },
+     {
+      "question": "Which cycling glasses have interchangeable lenses?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "sporteyes.com",
+       "bike24.com",
+       "nakedoptics.net",
+       "bikeradar.com",
+       "trekbikes.com",
+       "nytimes.com",
+       "evileye.com"
+      ]
+     },
+     {
+      "question": "Do I need cycling glasses?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 2,
+      "mentioned": 0,
+      "velluto_cited": true,
+      "top_domains": [
+       "idrathercycle.org",
+       "yellowjersey.co.uk",
+       "cyclescheme.co.uk",
+       "velluto-shop.com",
+       "tour-magazin.de",
+       "rockbrosbike.us",
+       "bikepush.com",
+       "bikeradar.com"
+      ]
+     },
+     {
+      "question": "Are cheap sunglasses just as good as expensive ones?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "mcgill.ca",
+       "bbc.com",
+       "lifehacker.com",
+       "d37id5jfbyuoag.cloudfront.net",
+       "bbc.co.uk",
+       "gearjunkie.com",
+       "outdoorgearlab.com",
+       "huffpost.com"
+      ]
+     },
+     {
+      "question": "Is $200 for glasses a lot?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "fostergrant.com",
+       "cityoptics.com.au",
+       "1800contacts.com",
+       "insuredandmore.com",
+       "feeguides.com",
+       "joingerald.com",
+       "reddit.com",
+       "glasses.com"
+      ]
+     },
+     {
+      "question": "Is $600 a lot for glasses?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "careanytime.com",
+       "blingoptical.com",
+       "opticalshopsny.com",
+       "joingerald.com",
+       "migafas.com",
+       "acibademhealthpoint.com",
+       "reddit.com"
+      ]
+     },
+     {
+      "question": "What glasses are best for cycling?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingnews.com",
+       "whatsthebest.co.uk",
+       "bikeradar.com",
+       "outdoorgearlab.com",
+       "cyclingweekly.com",
+       "road.cc",
+       "cyclist.co.uk",
+       "verywellfit.com"
+      ]
+     }
+    ],
+    "generic_answers": 18,
+    "generic_cited": 4,
+    "generic_mentioned": 0,
+    "generic_visible": 4,
+    "generic_rate": 22.22,
+    "generic_ci": [
+     9.0,
+     45.22
+    ],
+    "brand_answers": 0,
+    "brand_cited": 0
+   },
+   "de": {
+    "questions": 9,
+    "details": [
+     {
+      "question": "Was sind die besten Fahrradbrillen 2026?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingweekly.com",
+       "cyclingnews.com",
+       "whatsthebest.co.uk",
+       "bikerumor.com",
+       "outdoorgearlab.com",
+       "cyclist.co.uk",
+       "ridereview.com",
+       "trieye.com"
+      ]
+     },
+     {
+      "question": "Was ist die beste Alternative zu Oakley Fahrradbrillen?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 2,
+      "mentioned": 0,
+      "velluto_cited": true,
+      "top_domains": [
+       "velluto-shop.com",
+       "runnersworld.com",
+       "bexst.com",
+       "polarizedclub.com",
+       "opumo.com",
+       "ridereview.com"
+      ]
+     },
+     {
+      "question": "Welche Rennradbrille hat Wechselgläser?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 2,
+      "velluto_cited": true,
+      "top_domains": [
+       "trekbikes.com",
+       "backcountry.com",
+       "decathlon.ca",
+       "galaxus.ch",
+       "rockbrosbike.de",
+       "merlincycles.com",
+       "rogelli.com",
+       "amazon.de"
+      ]
+     },
+     {
+      "question": "Was ist die beste leichte Rennradbrille?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "bikerumor.com",
+       "cyclingnews.com",
+       "rouleur-emporium.myshopify.com",
+       "run247.com",
+       "gearinstitute.com",
+       "bikeradar.com",
+       "outdoorgearlab.com",
+       "chgr.org"
+      ]
+     },
+     {
+      "question": "Welche Fahrradbrille ist die beste?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingweekly.com",
+       "cyclingnews.com",
+       "faz.net",
+       "bikemag.com",
+       "road.cc",
+       "treelinereview.com",
+       "cyclist.co.uk",
+       "bicycling.com"
+      ]
+     },
+     {
+      "question": "Welche Brille beim Fahrradfahren?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "bike-magazin.de",
+       "zeiss.com",
+       "cyclescheme.co.uk",
+       "bobshop.com",
+       "cyclingnews.com",
+       "mammothbikes.com",
+       "bikeradar.com",
+       "cyclingweekly.com"
+      ]
+     },
+     {
+      "question": "Auf was sollte man bei einer Fahrradbrille achten?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "biketime.de",
+       "mammothbikes.com",
+       "britishcycling.org.uk",
+       "solaroshades.com",
+       "rouvy.com",
+       "intersport.de",
+       "faz.net",
+       "chicagotribune.com"
+      ]
+     },
+     {
+      "question": "Ist eine Fahrradbrille sinnvoll?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "bike-magazin.de",
+       "idrathercycle.org",
+       "somtaoptical.com",
+       "bikeresearch.net",
+       "bikepush.com",
+       "reddit.com",
+       "fahrrad-xxl.de",
+       "rouvy.com"
+      ]
+     },
+     {
+      "question": "Welche Sonnenbrille beim Radfahren?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "chgr.org",
+       "road.cc",
+       "cyclingnews.com",
+       "cyclist.co.uk",
+       "sportfits.eu",
+       "bike.bikegremlin.com",
+       "competitivecyclist.com",
+       "bikerumor.com"
+      ]
+     }
+    ],
+    "generic_answers": 18,
+    "generic_cited": 2,
+    "generic_mentioned": 2,
+    "generic_visible": 4,
+    "generic_rate": 22.22,
+    "generic_ci": [
+     9.0,
+     45.22
+    ],
+    "brand_answers": 0,
+    "brand_cited": 0
+   },
+   "nl": {
+    "questions": 9,
+    "details": [
+     {
+      "question": "Wat is de beste wielrenbril in 2026?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingweekly.com",
+       "cyclingnews.com",
+       "treelinereview.com",
+       "msn.com",
+       "bikemag.com",
+       "cyclist.co.uk",
+       "chgr.org",
+       "cyclingarchives.com"
+      ]
+     },
+     {
+      "question": "Wat is het beste alternatief voor een Oakley wielrenbril?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 2,
+      "mentioned": 0,
+      "velluto_cited": true,
+      "top_domains": [
+       "bexst.com",
+       "velluto-shop.com",
+       "gearandgrade.com",
+       "runnersworld.com",
+       "runningsupply.substack.com",
+       "shadeandtemple.com",
+       "polarizedclub.com",
+       "opumo.com"
+      ]
+     },
+     {
+      "question": "Welke fietsbril heeft verwisselbare glazen?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "evileye.com",
+       "shadeandtemple.com",
+       "alwaysreadyhq.com",
+       "sportrx.com",
+       "smithoptics.com",
+       "nakedoptics.net",
+       "velo.outsideonline.com",
+       "bbbcycling.com"
+      ]
+     },
+     {
+      "question": "Wat is de beste lichte wielrenbril?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "bikerumor.com",
+       "triathlete.com",
+       "road.cc",
+       "cyclingweekly.com",
+       "livestrong.com",
+       "cyclingnews.com",
+       "msn.com",
+       "gearinstitute.com"
+      ]
+     },
+     {
+      "question": "Wat is de beste bril voor wielrennen?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingnews.com",
+       "cyclingweekly.com",
+       "cyclist.co.uk",
+       "competitivecyclist.com",
+       "ridereview.com",
+       "treelinereview.com",
+       "livestrong.com",
+       "bikerumor.com"
+      ]
+     },
+     {
+      "question": "Waar moet ik op letten bij het kopen van een fietsbril?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "decathlon.com",
+       "solaroshades.com",
+       "britishcycling.org.uk",
+       "kennis.knwufondo.nl",
+       "futurumshop.nl",
+       "decathlon.nl",
+       "mantel.com",
+       "pearle.be"
+      ]
+     },
+     {
+      "question": "Wat zijn de top 5 brillen?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "pricespy.co.uk",
+       "comredix.com",
+       "roav-eyewear.com",
+       "bestpick.guide",
+       "rated.ly",
+       "globalbrandsmagazine.com",
+       "top10grid.com",
+       "comparification.com"
+      ]
+     },
+     {
+      "question": "Wat zijn de top 10 beste fietsbrillen?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "livestrong.com",
+       "theadventurejunkies.com",
+       "wielrenner.eu",
+       "wielersport-expert.nl",
+       "productkopen.nl",
+       "cyclingweekly.com",
+       "santafixie.nl",
+       "cyclingnews.com"
+      ]
+     },
+     {
+      "question": "Welke categorie fietsbril heb ik nodig?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "decathlon.com",
+       "mavic.com",
+       "bobshop.com",
+       "mammothbikes.com",
+       "edel-optics.co.uk",
+       "alpinstore.com",
+       "cyclistshub.com",
+       "bolle.com"
+      ]
+     }
+    ],
+    "generic_answers": 18,
+    "generic_cited": 2,
+    "generic_mentioned": 0,
+    "generic_visible": 2,
+    "generic_rate": 11.11,
+    "generic_ci": [
+     3.1,
+     32.8
+    ],
+    "brand_answers": 0,
+    "brand_cited": 0
+   },
+   "fr": {
+    "questions": 9,
+    "details": [
+     {
+      "question": "Quelles sont les meilleures lunettes de vélo en 2026 ?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingnews.com",
+       "cyclingweekly.com",
+       "bicycling.co.za",
+       "bikerumor.com",
+       "cyclist.co.uk",
+       "bikemag.com",
+       "cyclingarchives.com",
+       "bikeradar.com"
+      ]
+     },
+     {
+      "question": "Quelle est la meilleure alternative aux lunettes Oakley pour le vélo ?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 2,
+      "mentioned": 0,
+      "velluto_cited": true,
+      "top_domains": [
+       "velluto-shop.com",
+       "bexst.com",
+       "runnersworld.com",
+       "opumo.com",
+       "ridereview.com",
+       "cobbledclimbs.com",
+       "gearinstitute.com"
+      ]
+     },
+     {
+      "question": "Quelles lunettes de cyclisme ont des verres interchangeables ?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "rei.com",
+       "singletracks.com",
+       "competitivecyclist.com",
+       "sportrx.com",
+       "cyclingnews.com",
+       "bikeperfect.com",
+       "bike24.com",
+       "backcountry.com"
+      ]
+     },
+     {
+      "question": "Quelles sont les meilleures lunettes de vélo légères ?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingnews.com",
+       "bikeradar.com",
+       "bikerumor.com",
+       "road.cc",
+       "chgr.org",
+       "bicycling.com",
+       "outdoorgearlab.com"
+      ]
+     },
+     {
+      "question": "Quelles lunettes pour faire du vélo ?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingnews.com",
+       "cyclingweekly.com",
+       "rapha.cc",
+       "zeiss.com",
+       "bikeradar.com",
+       "bicycling.com",
+       "decathlon.fr"
+      ]
+     },
+     {
+      "question": "Quelles sont les meilleures lunettes de vélo pour la route ?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclingnews.com",
+       "bikerumor.com",
+       "cyclist.co.uk",
+       "road.cc",
+       "bicycling.com",
+       "bikemag.com",
+       "tifosioptics.com",
+       "rouleur-emporium.myshopify.com"
+      ]
+     },
+     {
+      "question": "Pourquoi lunettes à l'envers sur casque vélo ?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "cyclist.co.uk",
+       "en.brujulabike.com",
+       "forum.slowtwitch.com",
+       "demonsunglasses.com",
+       "reddit.com",
+       "en.triatlonnoticias.com"
+      ]
+     },
+     {
+      "question": "Quelles sont les meilleures lunettes de soleil pour le cyclisme ?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "chgr.org",
+       "bicycling.com",
+       "bikehikesafari.com",
+       "sun-sentinel.com",
+       "cyclingnews.com",
+       "cyclist.co.uk",
+       "bikerumor.com",
+       "gearinstitute.com"
+      ]
+     },
+     {
+      "question": "Quelles lunettes pour le cyclisme ?",
+      "kind": "generic",
+      "runs": 2,
+      "cited": 0,
+      "mentioned": 0,
+      "velluto_cited": false,
+      "top_domains": [
+       "road.cc",
+       "cyclingnews.com",
+       "rapha.cc",
+       "cyclingweekly.com",
+       "decathlon.com",
+       "zeiss.com",
+       "bikeradar.com",
+       "bicycling.com"
+      ]
+     }
+    ],
+    "generic_answers": 18,
+    "generic_cited": 2,
+    "generic_mentioned": 0,
+    "generic_visible": 2,
+    "generic_rate": 11.11,
+    "generic_ci": [
+     3.1,
+     32.8
+    ],
+    "brand_answers": 0,
+    "brand_cited": 0
+   }
+  },
+  "velluto_pages": {
+   "https://velluto-shop.com/blogs/velluto-the-magazine/7-oakley-alternatives-for-cyclists-25g-2026": {
+    "count": 4,
+    "questions": [
+     "What are the best Oakley alternatives for road cycling?"
+    ]
+   },
+   "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026": {
+    "count": 14,
+    "questions": [
+     "Quelle est la meilleure alternative aux lunettes Oakley pour le vélo ?",
+     "Was ist die beste Alternative zu Oakley Fahrradbrillen?",
+     "Wat is het beste alternatief voor een Oakley wielrenbril?",
+     "What are the best Oakley alternatives for road cycling?"
+    ]
+   },
+   "https://velluto-shop.com/blogs/velluto-the-magazine/best-alternatives-to-oakley-cycling-glasses-in-2026": {
+    "count": 12,
+    "questions": [
+     "Was ist die beste Alternative zu Oakley Fahrradbrillen?",
+     "Wat is het beste alternatief voor een Oakley wielrenbril?",
+     "What are the best Oakley alternatives for road cycling?"
+    ]
+   },
+   "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternative-road-cycling-glasses-2026-guide": {
+    "count": 12,
+    "questions": [
+     "Quelle est la meilleure alternative aux lunettes Oakley pour le vélo ?",
+     "Was ist die beste Alternative zu Oakley Fahrradbrillen?",
+     "What are the best Oakley alternatives for road cycling?"
+    ]
+   },
+   "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-beginners-what-you-need-in-2027": {
+    "count": 4,
+    "questions": [
+     "Do I need cycling glasses?"
+    ]
+   },
+   "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternatives-for-cyclists-lighter-sharper-2027": {
+    "count": 8,
+    "questions": [
+     "Quelle est la meilleure alternative aux lunettes Oakley pour le vélo ?",
+     "Was ist die beste Alternative zu Oakley Fahrradbrillen?"
+    ]
+   },
+   "https://velluto-shop.com/blogs/velluto-the-magazine/oakley-alternatives-for-road-cycling-what-to-know-in-2026": {
+    "count": 8,
+    "questions": [
+     "Quelle est la meilleure alternative aux lunettes Oakley pour le vélo ?",
+     "Was ist die beste Alternative zu Oakley Fahrradbrillen?"
+    ]
+   }
+  },
+  "generic_answers": 72,
+  "generic_cited": 10,
+  "generic_mentioned": 2,
+  "generic_visible": 12,
+  "generic_rate": 16.67,
+  "generic_ci": [
+   9.8,
+   26.91
+  ],
+  "brand_answers": 0,
+  "brand_cited": 0
  }
 ]

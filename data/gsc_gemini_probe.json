@@ -1,60 +1,60 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "types": {
   "web": {
    "ok": true,
-   "clicks": 373,
-   "impressions": 30303,
+   "clicks": 383,
+   "impressions": 25073,
    "top_pages": [
     [
      "https://velluto-shop.com/de/products/velluto-night-glow-led-valve-caps",
+     52,
+     1725
+    ],
+    [
+     "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
      46,
      1579
     ],
     [
-     "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
-     45,
-     1570
-    ],
-    [
      "https://velluto-shop.com/",
-     37,
-     1346
+     35,
+     1357
     ],
     [
      "https://velluto-shop.com/de",
      30,
-     430
+     441
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
      20,
-     10187
+     11075
     ],
     [
      "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
      17,
-     611
+     615
     ],
     [
      "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
-     15,
-     520
+     16,
+     545
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
      14,
-     1216
+     1217
+    ],
+    [
+     "https://velluto-shop.com/de/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes",
+     14,
+     786
     ],
     [
      "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
      14,
-     521
-    ],
-    [
-     "https://velluto-shop.com/de/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes",
-     13,
-     786
+     514
     ]
    ]
   },
@@ -110,17 +110,12 @@
   [
    "TRANSLATED_RESULT",
    0,
-   28
+   29
   ],
   [
    "PRODUCT_SNIPPETS",
-   45,
-   2026
-  ],
-  [
-   "MERCHANT_LISTINGS",
-   0,
-   1
+   51,
+   2086
   ]
  ],
  "found": []
