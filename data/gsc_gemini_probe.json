@@ -1,60 +1,60 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "types": {
   "web": {
    "ok": true,
-   "clicks": 388,
-   "impressions": 25501,
+   "clicks": 385,
+   "impressions": 25472,
    "top_pages": [
     [
      "https://velluto-shop.com/de/products/velluto-night-glow-led-valve-caps",
      56,
-     1808
-    ],
-    [
-     "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
-     42,
-     1509
+     1813
     ],
     [
      "https://velluto-shop.com/",
-     40,
-     1377
+     43,
+     1369
+    ],
+    [
+     "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
+     39,
+     1488
     ],
     [
      "https://velluto-shop.com/de",
-     31,
-     463
+     32,
+     460
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
-     19,
-     11403
+     20,
+     11502
     ],
     [
      "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
      16,
-     583
-    ],
-    [
-     "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
-     15,
-     1259
+     603
     ],
     [
      "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
      15,
-     607
+     598
+    ],
+    [
+     "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
+     14,
+     1269
     ],
     [
      "https://velluto-shop.com/de/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes",
-     15,
-     779
+     14,
+     756
     ],
     [
      "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
      14,
-     473
+     455
     ]
    ]
   },
@@ -110,12 +110,12 @@
   [
    "TRANSLATED_RESULT",
    0,
-   29
+   27
   ],
   [
    "PRODUCT_SNIPPETS",
    54,
-   2236
+   2310
   ]
  ],
  "found": []

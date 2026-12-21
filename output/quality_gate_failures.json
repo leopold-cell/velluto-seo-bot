@@ -7,38 +7,6 @@
       "replaced em-dashes with commas"
     ],
     "hard_issues": [
-      "[FACT] claims photochromic lenses — Velluto doesn't offer these"
-    ],
-    "primary_keyword": "Rudy Project alternative cycling glasses",
-    "market": "US",
-    "checked_at": "2026-07-06T04:53:12.253522Z",
-    "title": "Rudy Project Alternative Cycling Glasses 2026 | Velluto vs. Rudy",
-    "brief_topic": "Rudy Project alternative cycling glasses"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
-      "[META] meta_description length 165 > 160"
-    ],
-    "primary_keyword": "Rudy Project alternative cycling glasses",
-    "market": "US",
-    "checked_at": "2026-07-06T04:55:38.614143Z",
-    "title": "Rudy Project Alternative Cycling Glasses 2026 | Velluto StradaPro",
-    "brief_topic": "Rudy Project alternative cycling glasses"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
       "[PRICE] Velluto-context price '100 USD' but config expects '149 USD' for US",
       "[PRICE] Velluto-context price '350 USD' but config expects '149 USD' for US"
     ],
@@ -3397,6 +3365,37 @@
     "market": "US",
     "checked_at": "2026-12-11T05:55:56.894116Z",
     "title": "Winter Cycling Gifts Under 50 Euro: 5 Ideas for Cyclists",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected 2 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[FACT] claims photochromic lenses — attributed to the StradaPro, which is not; only the Chromo is — Stelle: „…it is a separate product from the stradapro and is the only velluto model with a photochromic, mirrored lens.…“",
+      "[FACT] claims mirrored lenses — attributed to the StradaPro, which is not; only the Chromo is — Stelle: „…a separate product from the stradapro and is the only velluto model with a photochromic, mirrored lens.…“"
+    ],
+    "primary_keyword": "best winter cycling accessories for road cyclists",
+    "market": "US",
+    "checked_at": "2026-12-21T06:02:50.725442Z",
+    "title": "Best Winter Cycling Accessories for Road Cyclists 2027",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected 2 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[FACT] claims photochromic lenses — attributed to the StradaPro, which is not; only the Chromo is — Stelle: „…lens approach: interchangeable or photochromic? the stradapro with the vellutopuro and vellutovisione lenses is the right cho…“"
+    ],
+    "primary_keyword": "best winter cycling accessories for road cyclists",
+    "market": "US",
+    "checked_at": "2026-12-21T06:06:48.777180Z",
+    "title": "Best Winter Cycling Accessories for Road Cyclists 2027",
     "brief_topic": null
   }
 ]
