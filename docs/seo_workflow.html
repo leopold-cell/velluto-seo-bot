@@ -1,0 +1,169 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<style>
+:root{--ink:#16181d;--mute:#5d6470;--line:#d9dde3;--bg:#f5f4f0;--card:#fff;
+--core:#1f3a5f;--coreL:#e6edf6;--maint:#6b4e16;--maintL:#f7eedb;--geo:#1d5b4a;--geoL:#e1f1ea;
+--out:#6a2c56;--outL:#f4e4ef;--rep:#3d3f8a;--repL:#e7e7f7;--sys:#444;--sysL:#ececec;--warn:#b3261e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+.wrap{width:1800px;padding:40px 44px 36px}
+h1{font-size:40px;margin:0;letter-spacing:-.02em}
+.sub{color:var(--mute);font-size:17px;margin:6px 0 22px}
+.kpis{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-bottom:24px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font-size:30px;letter-spacing:-.02em}.kpi span{font-size:13px;color:var(--mute)}
+.row{display:grid;gap:16px;align-items:stretch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;position:relative}
+.panel h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;display:flex;justify-content:space-between;align-items:center}
+.cx{font-size:11px;font-weight:700;letter-spacing:.05em;padding:3px 8px;border-radius:20px;color:#fff}
+.cx.h{background:var(--warn)}.cx.m{background:#c07a12}.cx.l{background:#5b8a3a}
+.step{border-radius:8px;padding:7px 10px;margin:6px 0;font-size:13.5px;line-height:1.3;border-left:4px solid}
+.step small{display:block;color:var(--mute);font-size:11.5px;margin-top:2px}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:4px;margin-left:4px;vertical-align:1px}
+.llm{background:#111;color:#fff}.gate{background:#fff;border:1px solid #999;color:#333}.off{background:#ddd;color:#666;text-decoration:line-through}
+.core .step{background:var(--coreL);border-color:var(--core)}.core h2{color:var(--core)}
+.maint .step{background:var(--maintL);border-color:var(--maint)}.maint h2{color:var(--maint)}
+.geo .step{background:var(--geoL);border-color:var(--geo)}.geo h2{color:var(--geo)}
+.out .step{background:var(--outL);border-color:var(--out)}.out h2{color:var(--out)}
+.rep .step{background:var(--repL);border-color:var(--rep)}.rep h2{color:var(--rep)}
+.sys .step{background:var(--sysL);border-color:var(--sys)}.sys h2{color:var(--sys)}
+.flow{display:flex;flex-direction:column}
+.arrow{text-align:center;color:var(--core);font-size:16px;line-height:1;margin:-2px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ext{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 12px;font-size:13px}
+.chip i{font-style:normal;color:var(--mute);font-size:11.5px}
+.legend{display:flex;gap:18px;font-size:12.5px;color:var(--mute);margin-top:16px;flex-wrap:wrap;align-items:center}
+.big{font-size:12.5px;color:var(--mute);margin-top:6px}
+.connector{position:absolute;right:-17px;top:50%;font-size:22px;color:#9aa3ad}
+</style></head><body><div class="wrap">
+<h1>Velluto SEO/GEO-Workflow</h1>
+<div class="sub">Läuft täglich um 04:30 UTC auf dem VPS (cron → <b>run.sh</b>). Jeder Schritt läuft weiter, auch wenn ein anderer scheitert; am Ende Commit + Push nach GitHub und Bericht per Mail. Stand 22.12.2026.</div>
+
+<div class="kpis">
+ <div class="kpi"><b>33</b><span>Schritte pro Tageslauf</span></div>
+ <div class="kpi"><b>~26.000</b><span>Zeilen Python</span></div>
+ <div class="kpi"><b>92</b><span>Dateien: 37 Kernmodule, 47 Skripte, 8 Brief-Module</span></div>
+ <div class="kpi"><b>8</b><span>externe Dienste/APIs</span></div>
+ <div class="kpi"><b>6</b><span>Sprachen je Artikel (EN + DE, NL, FR, ES, IT)</span></div>
+ <div class="kpi"><b>3×/Woche</b><span>neuer Artikel (Mo, Mi, Fr)</span></div>
+ <div class="kpi"><b>13</b><span>Konfig-Dateien (Preise, Regeln, Markt…)</span></div>
+</div>
+
+<div class="row" style="grid-template-columns:270px 1fr 1fr">
+ <div class="panel sys flow"><h2>1 · Start &amp; Eingaben <span class="cx l">niedrig</span></h2>
+  <div class="step">Cron 04:30 UTC → run.sh</div>
+  <div class="step">git pull (neuester Code)</div>
+  <div class="step">Shopify-Token erzeugen <small>24 h gültig, aus Client-ID/Secret</small></div>
+  <div class="step">Keyword-Queue <small>nur Kaufabsicht, Winter-Priorität bis März</small></div>
+  <div class="step">Search Console <small>Klicks, lange Suchanfragen, Seiten</small></div>
+  <div class="step">DataForSEO <small>Suchvolumen je Markt</small></div>
+  <div class="step">Konfiguration <small>Katalogpreise, Positionierung, Wettbewerber, Lieferländer EU + CH</small></div>
+  <div class="step">Feedback <small>Antworten auf die Seeding-Mail</small></div>
+ </div>
+
+ <div class="panel core flow"><h2>2 · Artikel-Pipeline (seo_bot.py) <span class="cx h">hoch</span></h2>
+  <div class="split">
+   <div>
+    <div class="step">Veröffentlichungstag? <span class="tag gate">Mo/Mi/Fr</span><small>sonst übersprungen</small></div><div class="arrow">↓</div>
+    <div class="step">Keyword wählen <small>Entscheidungsschicht oder Queue; Doppel-Check gegen bereits veröffentlichte</small></div><div class="arrow">↓</div>
+    <div class="step">Markt-Keywords in 6 Sprachen <span class="tag llm">LLM</span></div><div class="arrow">↓</div>
+    <div class="step">Artikel schreiben (EN) <span class="tag llm">Claude</span><small>BRAND_FACTS, Produkt passend zum Titel (Brille oder Winterartikel), Preis, Vorlage</small></div><div class="arrow">↓</div>
+    <div class="step">Qualitäts-Gate <small>Länge, Keyword in H2, ≥3 interne Links, Preise gegen Katalog, Fragen (PAA); bis zu 3 Versuche</small></div>
+   </div>
+   <div>
+    <div class="step">Rechts-Heilung <span class="tag llm">LLM</span><small>UWG: keine Fake-Tests, keine Herabsetzung, keine Temperatur-/Sicherheitsversprechen</small></div><div class="arrow">↓</div>
+    <div class="step">KI-Kennzeichnung <small>AI Act: Hinweis unten im Artikel, KI-Bilder markiert</small></div><div class="arrow">↓</div>
+    <div class="step">Titelbild <small>Fotopool (nur echte Fotos) oder Produktbild</small></div><div class="arrow">↓</div>
+    <div class="step">Veröffentlichen in Shopify (EN) <small>Kategorie-Tags, Meta, FAQ- und Artikel-Schema</small></div><div class="arrow">↓</div>
+    <div class="step">Übersetzen &amp; anpassen <span class="tag llm">LLM</span><small>DE, NL, FR, ES, IT via Translate &amp; Adapt, je Markt geprüft</small></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="panel maint flow"><h2>3 · Pflege bestehender Inhalte <span class="cx m">mittel</span></h2>
+  <div class="split">
+   <div>
+    <div class="step">SEO-Optimierer <span class="tag llm">LLM</span><small>Titel/Meta nach GSC</small></div>
+    <div class="step">CTR-Optimierer <span class="tag llm">LLM</span></div>
+    <div class="step">Content-Retrofit <span class="tag gate">28 Tage</span><span class="tag llm">LLM</span></div>
+    <div class="step">Zitierte Seiten stärken <small>30-Tage-Test auf Seiten, die KI zitiert</small></div>
+    <div class="step">Produktmodul <small>StradaPro-Karte in Top-Artikeln</small></div>
+    <div class="step">Waisen-Links reparieren</div>
+    <div class="step">Duplikate zusammenführen <span class="tag gate">7 Tage</span><small>max. 5, mit 301</small></div>
+   </div>
+   <div>
+    <div class="step">Weiterleitungsketten glätten</div>
+    <div class="step">Selbst-Links entfernen</div>
+    <div class="step">Abgelaufene Angebote entfernen</div>
+    <div class="step">Night Glow entfernen</div>
+    <div class="step">KI-Hinweis nachrüsten <small>25 Artikel pro Lauf</small></div>
+    <div class="step">Lieferhinweis Norwegen</div>
+    <div class="step">Winter-Neufassung <small>einmalig, erledigt 17.12.</small></div>
+    <div class="step">Rechts-Wächter <span class="tag gate">7 Tage</span></div>
+   </div>
+  </div>
+ </div>
+</div>
+
+<div class="row" style="grid-template-columns:1fr 1fr 1fr 1fr;margin-top:16px">
+ <div class="panel geo"><h2>4 · GEO-Messung <span class="cx m">mittel</span></h2>
+  <div class="step">Perplexity-Monitor <span class="tag gate">7 Tage</span><small>288 Fragen, Anteil Velluto-Nennungen</small></div>
+  <div class="step">Gemini-Monitor <span class="tag gate">7 Tage</span></div>
+  <div class="step">ChatGPT-Monitor <span class="tag off">pausiert</span><small>OpenAI-Key fehlt</small></div>
+  <div class="step">GEO-Zusammenfassung <small>täglich, mit Konfidenzintervallen</small></div>
+  <div class="step">GSC: lange Suchanfragen, Gemini-Test, Mail-Wächter</div>
+  <div class="step">AI-Act-Wächter <span class="tag gate">7 Tage</span></div>
+ </div>
+ <div class="panel out"><h2>5 · Outreach &amp; Backlinks <span class="cx l">niedrig</span></h2>
+  <div class="step">Seeding-Ziele <span class="tag gate">7 Tage</span><small>Mail nur an Instinct (Reddit, Backlinks)</small></div>
+  <div class="step">Feedback-Leser <small>skip / done / später / log aus Mail-Antworten</small></div>
+  <div class="step">Reddit-Arbeitsliste <small>Instinct postet, Velluto-Bezug offengelegt</small></div>
+  <div class="step">Reddit-Linkbuilder <span class="tag off">pausiert</span></div>
+  <div class="step">Pinterest <span class="tag off">pausiert</span></div>
+ </div>
+ <div class="panel rep"><h2>6 · Berichte &amp; Kontrolle <span class="cx l">niedrig</span></h2>
+  <div class="step">Dashboard</div>
+  <div class="step">Tagesbericht per Mail <small>mit Alarm bei Fehlern</small></div>
+  <div class="step">SEO-Umsatzbericht <small>monatlich</small></div>
+  <div class="step">Meta-Ads-Wochenbericht</div>
+  <div class="step">API-Kosten- und Ressourcen-Wächter</div>
+  <div class="step">Blog-Review <span class="tag gate">28 Tage</span><small>plus 28-Tage-Programmreview, nächste 30.12.</small></div>
+ </div>
+ <div class="panel sys"><h2>7 · Sichern &amp; Schützen <span class="cx m">mittel</span></h2>
+  <div class="step">Secret-Scan Stufe 1 <small>Schlüssel-Dateien aus dem Commit nehmen</small></div>
+  <div class="step">Secret-Scan Stufe 2 <small>Token im Inhalt → kein Push</small></div>
+  <div class="step">Commit „daily update“ + Push nach GitHub <small>3 Versuche</small></div>
+  <div class="step">Fehlerliste → Tagesbericht</div>
+ </div>
+</div>
+
+<div class="row" style="grid-template-columns:1.35fr 1fr;margin-top:16px">
+ <div class="panel"><h2>Externe Dienste</h2>
+  <div class="ext">
+   <span class="chip"><b>Shopify Admin API</b> <i>Artikel, Übersetzungen, Weiterleitungen, Produkte</i></span>
+   <span class="chip"><b>Claude API</b> <i>Schreiben, Prüfen, Übersetzen</i></span>
+   <span class="chip"><b>Google Search Console</b></span>
+   <span class="chip"><b>DataForSEO</b></span>
+   <span class="chip"><b>Perplexity</b></span>
+   <span class="chip"><b>Gemini</b></span>
+   <span class="chip"><b>OpenAI</b> <i>ChatGPT-Messung pausiert</i></span>
+   <span class="chip"><b>Gmail</b> <i>Berichte, Seeding, Feedback</i></span>
+  </div>
+ </div>
+ <div class="panel"><h2>Außerhalb des Tageslaufs</h2>
+  <div class="ext">
+   <span class="chip"><b>Shopify-Sitzung</b> <i>Theme, agents.md, llms.txt</i></span>
+   <span class="chip"><b>Instinct</b> <i>Reddit &amp; Backlinks per Mail</i></span>
+   <span class="chip"><b>Instagram-Reel</b> <i>3×/Tag, eigener Cron</i></span>
+   <span class="chip"><b>Du</b> <i>Freigaben, 28-Tage-Review</i></span>
+  </div>
+ </div>
+</div>
+
+<div class="legend">
+ <span><span class="cx h">hoch</span> <span class="cx m">mittel</span> <span class="cx l">niedrig</span> Komplexität (Logik, LLM-Aufrufe, Fehlerquellen)</span>
+ <span><span class="tag llm">LLM</span> ruft ein Sprachmodell auf (kostet Tokens)</span>
+ <span><span class="tag gate">7 Tage</span> läuft nur in diesem Abstand, sonst sofortiges Ende</span>
+ <span><span class="tag off">pausiert</span> abgeschaltet</span>
+ <span>Reihenfolge im Lauf grob 1 → 2 → 3/4 → 5 → 6 → 7, Tagesbericht ganz am Ende</span>
+</div>
+</div></body></html>
