@@ -32,31 +32,31 @@
  "Gemini": {
   "now": {
    "generic_answers": 288,
-   "generic_cited": 7,
+   "generic_cited": 6,
    "generic_mentioned": 0,
-   "generic_visible": 7,
-   "generic_rate": 2.43,
+   "generic_visible": 6,
+   "generic_rate": 2.08,
    "generic_ci": [
-    1.18,
-    4.93
+    0.96,
+    4.47
    ],
    "brand_answers": 0,
    "brand_cited": 0
   },
   "before": {
    "generic_answers": 288,
-   "generic_cited": 9,
+   "generic_cited": 10,
    "generic_mentioned": 0,
-   "generic_visible": 9,
-   "generic_rate": 3.12,
+   "generic_visible": 10,
+   "generic_rate": 3.47,
    "generic_ci": [
-    1.65,
-    5.83
+    1.9,
+    6.27
    ],
    "brand_answers": 0,
    "brand_cited": 0
   },
   "verdict": "keine nachweisbare Veränderung",
-  "last": "2026-12-15"
+  "last": "2026-12-22"
  }
 }
