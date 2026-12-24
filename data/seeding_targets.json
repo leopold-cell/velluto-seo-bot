@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-24",
  "seeding": [
   {
    "domain": "youtube.com",
@@ -7,9 +7,9 @@
    "name": "",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 14,
-   "ai_cited_velluto_absent": 10,
-   "score": 98
+   "ai_cited": 16,
+   "ai_cited_velluto_absent": 12,
+   "score": 100
   },
   {
    "domain": "reddit.com",
@@ -17,19 +17,9 @@
    "name": "",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 25,
-   "ai_cited_velluto_absent": 18,
+   "ai_cited": 22,
+   "ai_cited_velluto_absent": 16,
    "score": 95
-  },
-  {
-   "domain": "wielrenner.eu",
-   "type": "editorial",
-   "name": "Wielrenner",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 16,
-   "ai_cited_velluto_absent": 15,
-   "score": 90
   },
   {
    "domain": "bike-magazin.de",
@@ -37,39 +27,29 @@
    "name": "Bike Magazin",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 15,
-   "ai_cited_velluto_absent": 12,
+   "ai_cited": 18,
+   "ai_cited_velluto_absent": 15,
    "score": 90
   },
   {
-   "domain": "rennrad-news.de",
+   "domain": "wielrenner.eu",
    "type": "editorial",
-   "name": "Rennrad News",
+   "name": "Wielrenner",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 13,
-   "ai_cited_velluto_absent": 11,
-   "score": 86
+   "ai_cited": 15,
+   "ai_cited_velluto_absent": 14,
+   "score": 90
   },
   {
-   "domain": "polarizedclub.com",
+   "domain": "gearinstitute.com",
    "type": "editorial",
-   "name": "Polarizedclub",
+   "name": "",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 12,
-   "ai_cited_velluto_absent": 1,
-   "score": 84
-  },
-  {
-   "domain": "agu.com",
-   "type": "editorial",
-   "name": "AGU",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 12,
-   "ai_cited_velluto_absent": 12,
-   "score": 84
+   "ai_cited": 11,
+   "ai_cited_velluto_absent": 10,
+   "score": 82
   },
   {
    "domain": "fahrrad-xxl.de",
@@ -77,18 +57,8 @@
    "name": "Fahrrad XXL",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 12,
-   "ai_cited_velluto_absent": 12,
-   "score": 84
-  },
-  {
-   "domain": "opumo.com",
-   "type": "editorial",
-   "name": "",
-   "keywords": [],
-   "best_rank": 99,
    "ai_cited": 11,
-   "ai_cited_velluto_absent": 3,
+   "ai_cited_velluto_absent": 11,
    "score": 82
   },
   {
@@ -97,9 +67,19 @@
    "name": "",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 9,
-   "ai_cited_velluto_absent": 9,
-   "score": 78
+   "ai_cited": 10,
+   "ai_cited_velluto_absent": 10,
+   "score": 80
+  },
+  {
+   "domain": "nakedoptics.net",
+   "type": "editorial",
+   "name": "Nakedoptics.net",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 10,
+   "ai_cited_velluto_absent": 8,
+   "score": 80
   },
   {
    "domain": "cyclescheme.co.uk",
@@ -107,19 +87,19 @@
    "name": "",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 9,
+   "ai_cited": 10,
    "ai_cited_velluto_absent": 8,
-   "score": 78
+   "score": 80
   },
   {
-   "domain": "sport-schuster.de",
+   "domain": "rennrad-news.de",
    "type": "editorial",
-   "name": "",
+   "name": "Rennrad News",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 9,
-   "ai_cited_velluto_absent": 9,
-   "score": 78
+   "ai_cited": 10,
+   "ai_cited_velluto_absent": 8,
+   "score": 80
   },
   {
    "domain": "bicycling.nl",
@@ -127,8 +107,18 @@
    "name": "BI",
    "keywords": [],
    "best_rank": 99,
+   "ai_cited": 10,
+   "ai_cited_velluto_absent": 10,
+   "score": 80
+  },
+  {
+   "domain": "ridereview.com",
+   "type": "editorial",
+   "name": "",
+   "keywords": [],
+   "best_rank": 99,
    "ai_cited": 9,
-   "ai_cited_velluto_absent": 9,
+   "ai_cited_velluto_absent": 6,
    "score": 78
   },
   {
@@ -142,24 +132,24 @@
    "score": 76
   },
   {
+   "domain": "sport-schuster.de",
+   "type": "editorial",
+   "name": "",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 8,
+   "ai_cited_velluto_absent": 8,
+   "score": 76
+  },
+  {
    "domain": "materiel-velo.com",
    "type": "editorial",
    "name": "",
    "keywords": [],
    "best_rank": 99,
    "ai_cited": 8,
-   "ai_cited_velluto_absent": 6,
-   "score": 76
-  },
-  {
-   "domain": "gearinstitute.com",
-   "type": "editorial",
-   "name": "",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 7,
    "ai_cited_velluto_absent": 7,
-   "score": 74
+   "score": 76
   },
   {
    "domain": "treelinereview.com",
@@ -167,8 +157,38 @@
    "name": "Treelinereview",
    "keywords": [],
    "best_rank": 99,
+   "ai_cited": 8,
+   "ai_cited_velluto_absent": 8,
+   "score": 76
+  },
+  {
+   "domain": "rouvy.com",
+   "type": "editorial",
+   "name": "Rouvy",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 8,
+   "ai_cited_velluto_absent": 8,
+   "score": 76
+  },
+  {
+   "domain": "agu.com",
+   "type": "editorial",
+   "name": "AGU",
+   "keywords": [],
+   "best_rank": 99,
    "ai_cited": 7,
    "ai_cited_velluto_absent": 7,
+   "score": 74
+  },
+  {
+   "domain": "fflose.com",
+   "type": "editorial",
+   "name": "",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 7,
+   "ai_cited_velluto_absent": 5,
    "score": 74
   },
   {
@@ -177,70 +197,20 @@
    "name": "Rockbros",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 7,
-   "ai_cited_velluto_absent": 4,
-   "score": 74
-  },
-  {
-   "domain": "mantel.com",
-   "type": "editorial",
-   "name": "Mantel",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 7,
-   "ai_cited_velluto_absent": 7,
-   "score": 74
-  },
-  {
-   "domain": "rouvy.com",
-   "type": "editorial",
-   "name": "Rouvy",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 7,
-   "ai_cited_velluto_absent": 7,
-   "score": 74
+   "ai_cited": 6,
+   "ai_cited_velluto_absent": 2,
+   "score": 72
   }
  ],
  "hard": [
-  {
-   "domain": "bikeradar.com",
-   "type": "hard",
-   "name": "",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 68,
-   "ai_cited_velluto_absent": 63,
-   "score": 90
-  },
   {
    "domain": "cyclingweekly.com",
    "type": "hard",
    "name": "",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 62,
+   "ai_cited": 61,
    "ai_cited_velluto_absent": 57,
-   "score": 90
-  },
-  {
-   "domain": "cyclist.co.uk",
-   "type": "hard",
-   "name": "Cyclist",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 19,
-   "ai_cited_velluto_absent": 17,
-   "score": 90
-  },
-  {
-   "domain": "outdoorgearlab.com",
-   "type": "hard",
-   "name": "Outdoorgearlab",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 49,
-   "ai_cited_velluto_absent": 45,
    "score": 90
   },
   {
@@ -249,8 +219,8 @@
    "name": "",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 61,
-   "ai_cited_velluto_absent": 55,
+   "ai_cited": 69,
+   "ai_cited_velluto_absent": 63,
    "score": 90
   },
   {
@@ -259,8 +229,38 @@
    "name": "Bikerumor",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 54,
-   "ai_cited_velluto_absent": 47,
+   "ai_cited": 57,
+   "ai_cited_velluto_absent": 50,
+   "score": 90
+  },
+  {
+   "domain": "cyclist.co.uk",
+   "type": "hard",
+   "name": "Cyclist",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 26,
+   "ai_cited_velluto_absent": 24,
+   "score": 90
+  },
+  {
+   "domain": "outdoorgearlab.com",
+   "type": "hard",
+   "name": "Outdoorgearlab",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 47,
+   "ai_cited_velluto_absent": 42,
+   "score": 90
+  },
+  {
+   "domain": "bicycling.com",
+   "type": "hard",
+   "name": "BI",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 26,
+   "ai_cited_velluto_absent": 26,
    "score": 90
   }
  ],
@@ -271,9 +271,9 @@
    "name": "Futurumshop",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 16,
-   "ai_cited_velluto_absent": 16,
-   "score": 90
+   "ai_cited": 14,
+   "ai_cited_velluto_absent": 14,
+   "score": 88
   },
   {
    "domain": "bergzeit.de",
@@ -281,29 +281,9 @@
    "name": "Bergzeit",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 12,
-   "ai_cited_velluto_absent": 11,
-   "score": 84
-  },
-  {
-   "domain": "decathlon.fr",
-   "type": "retailer",
-   "name": "",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 12,
-   "ai_cited_velluto_absent": 12,
-   "score": 84
-  },
-  {
-   "domain": "amazon.com.be",
-   "type": "retailer",
-   "name": "",
-   "keywords": [],
-   "best_rank": 99,
-   "ai_cited": 11,
-   "ai_cited_velluto_absent": 10,
-   "score": 82
+   "ai_cited": 9,
+   "ai_cited_velluto_absent": 8,
+   "score": 78
   },
   {
    "domain": "amazon.de",
@@ -311,12 +291,12 @@
    "name": "",
    "keywords": [],
    "best_rank": 99,
-   "ai_cited": 9,
-   "ai_cited_velluto_absent": 7,
-   "score": 78
+   "ai_cited": 8,
+   "ai_cited_velluto_absent": 5,
+   "score": 76
   },
   {
-   "domain": "decathlon.nl",
+   "domain": "decathlon.fr",
    "type": "retailer",
    "name": "",
    "keywords": [],
@@ -326,13 +306,23 @@
    "score": 76
   },
   {
-   "domain": "bike24.com",
+   "domain": "decathlon.nl",
+   "type": "retailer",
+   "name": "",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 7,
+   "ai_cited_velluto_absent": 7,
+   "score": 74
+  },
+  {
+   "domain": "galaxus.ch",
    "type": "retailer",
    "name": "",
    "keywords": [],
    "best_rank": 99,
    "ai_cited": 6,
-   "ai_cited_velluto_absent": 6,
+   "ai_cited_velluto_absent": 2,
    "score": 72
   },
   {
@@ -344,9 +334,19 @@
    "ai_cited": 6,
    "ai_cited_velluto_absent": 6,
    "score": 72
+  },
+  {
+   "domain": "bike24.fr",
+   "type": "retailer",
+   "name": "",
+   "keywords": [],
+   "best_rank": 99,
+   "ai_cited": 6,
+   "ai_cited_velluto_absent": 5,
+   "score": 72
   }
  ],
  "contacted": [],
  "activity": [],
- "n_domains": 309
+ "n_domains": 299
 }

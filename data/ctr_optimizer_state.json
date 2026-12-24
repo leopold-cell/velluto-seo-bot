@@ -135,16 +135,16 @@
   }
  },
  "https://velluto-shop.com/blogs/velluto-the-magazine/road-cycling-glasses-vs-regular-sunglasses-2026-velluto": {
-  "last_optimized": "2026-12-10",
+  "last_optimized": "2026-12-24",
   "article_id": 616578580821,
   "before": {
-   "ctr": 0.81,
-   "position": 7.5,
-   "impressions": 492,
+   "ctr": 0.3,
+   "position": 7.0,
+   "impressions": 672,
    "title": "Road Cycling Glasses vs Regular Sunglasses 2026 | Velluto"
   },
-  "seo_title": "Cycling Glasses vs Sunglasses: What's Worth It",
-  "meta_description": "Cycling glasses offer UV400, lens swaps & aerodynamic fit. Compare specs, features and costs to find what suits your riding conditions.",
+  "seo_title": "Cycling vs Regular Sunglasses: Key Differences",
+  "meta_description": "Cycling glasses vs everyday sunglasses: UV400 protection, lens swaps, weight & fit. Find what suits your needs. German design, proven specs.",
   "measured": null
  },
  "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternative-cycling-sunglasses-2026-velluto": {
@@ -435,7 +435,12 @@
   },
   "seo_title": "Best Cycling Glasses 2026 - UV400, Lightweight",
   "meta_description": "Find your ideal cycling glasses. UV400 protection, lightweight designs, interchangeable lenses. Compare styles for road and mountain biking.",
-  "measured": null
+  "measured": {
+   "date": "2026-12-24",
+   "ctr_before": 1.47,
+   "ctr_after": 1.86,
+   "outcome": "improved"
+  }
  },
  "https://velluto-shop.com/blogs/velluto-the-magazine/7-oakley-alternatives-for-cyclists-2026-picks": {
   "last_optimized": "2026-12-14",

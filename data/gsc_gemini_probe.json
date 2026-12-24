@@ -1,10 +1,10 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "types": {
   "web": {
    "ok": true,
-   "clicks": 378,
-   "impressions": 25564,
+   "clicks": 372,
+   "impressions": 25502,
    "top_pages": [
     [
      "https://velluto-shop.com/de/products/velluto-night-glow-led-valve-caps",
@@ -13,48 +13,48 @@
     ],
     [
      "https://velluto-shop.com/",
-     42,
-     1335
+     38,
+     1326
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
      36,
-     1425
+     1402
     ],
     [
      "https://velluto-shop.com/de",
-     29,
-     445
+     27,
+     440
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
-     24,
-     11906
+     23,
+     11978
     ],
     [
      "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
      17,
-     591
+     578
     ],
     [
      "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
      15,
-     616
+     624
     ],
     [
      "https://velluto-shop.com/es/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
      14,
-     266
+     261
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes",
      13,
-     1004
+     1060
     ],
     [
-     "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-lens-colors-guide-which-tint-wins",
+     "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
      13,
-     1242
+     417
     ]
    ]
   },
@@ -105,7 +105,7 @@
   [
    "REVIEW_SNIPPET",
    0,
-   2
+   1
   ],
   [
    "TRANSLATED_RESULT",
@@ -114,8 +114,8 @@
   ],
   [
    "PRODUCT_SNIPPETS",
-   52,
-   2379
+   53,
+   2364
   ]
  ],
  "found": []
