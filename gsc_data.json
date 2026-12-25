@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "top_queries": [
     {
       "keys": [
         "velluto"
       ],
-      "clicks": 26,
-      "impressions": 1257,
-      "ctr": 0.020684168655529037,
-      "position": 4.517104216388226
+      "clicks": 23,
+      "impressions": 1240,
+      "ctr": 0.018548387096774192,
+      "position": 4.345161290322581
     },
     {
       "keys": [
         "oakley alternatives"
       ],
       "clicks": 3,
-      "impressions": 120,
-      "ctr": 0.025,
-      "position": 5.575
+      "impressions": 122,
+      "ctr": 0.02459016393442623,
+      "position": 5.565573770491803
     },
     {
       "keys": [
         "best cycling sunglasses 2026"
       ],
       "clicks": 2,
-      "impressions": 84,
-      "ctr": 0.023809523809523808,
-      "position": 7.833333333333333
+      "impressions": 81,
+      "ctr": 0.024691358024691357,
+      "position": 7.925925925925926
     },
     {
       "keys": [
@@ -42,9 +42,9 @@
         "cycling glasses for small faces"
       ],
       "clicks": 2,
-      "impressions": 59,
-      "ctr": 0.03389830508474576,
-      "position": 6.186440677966102
+      "impressions": 58,
+      "ctr": 0.034482758620689655,
+      "position": 6.275862068965517
     },
     {
       "keys": [
@@ -54,15 +54,6 @@
       "impressions": 15,
       "ctr": 0.13333333333333333,
       "position": 5.466666666666667
-    },
-    {
-      "keys": [
-        "led presta valve caps"
-      ],
-      "clicks": 2,
-      "impressions": 3,
-      "ctr": 0.6666666666666666,
-      "position": 2
     },
     {
       "keys": [
@@ -78,27 +69,18 @@
         "mejores gafas ciclismo"
       ],
       "clicks": 2,
-      "impressions": 70,
-      "ctr": 0.02857142857142857,
-      "position": 13.957142857142857
-    },
-    {
-      "keys": [
-        "30"
-      ],
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 1,
-      "position": 4
+      "impressions": 66,
+      "ctr": 0.030303030303030304,
+      "position": 13.909090909090908
     },
     {
       "keys": [
         "alternative to oakley sunglasses"
       ],
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 0.08333333333333333,
-      "position": 8.166666666666668
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 8
     },
     {
       "keys": [
@@ -108,15 +90,6 @@
       "impressions": 16,
       "ctr": 0.0625,
       "position": 25.875
-    },
-    {
-      "keys": [
-        "bike valve cap lights"
-      ],
-      "clicks": 1,
-      "impressions": 3,
-      "ctr": 0.3333333333333333,
-      "position": 3.6666666666666665
     },
     {
       "keys": [
@@ -132,18 +105,18 @@
         "foto"
       ],
       "clicks": 1,
-      "impressions": 1,
-      "ctr": 1,
-      "position": 1
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 2
     },
     {
       "keys": [
         "gravel brille"
       ],
       "clicks": 1,
-      "impressions": 75,
-      "ctr": 0.013333333333333334,
-      "position": 22.72
+      "impressions": 71,
+      "ctr": 0.014084507042253521,
+      "position": 22.971830985915492
     },
     {
       "keys": [
@@ -222,9 +195,36 @@
         "oakley radar alternative"
       ],
       "clicks": 1,
-      "impressions": 19,
-      "ctr": 0.05263157894736842,
-      "position": 5.631578947368421
+      "impressions": 22,
+      "ctr": 0.045454545454545456,
+      "position": 5.318181818181818
+    },
+    {
+      "keys": [
+        "oakley radar ev alternative"
+      ],
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 0.16666666666666666,
+      "position": 3.6666666666666665
+    },
+    {
+      "keys": [
+        "oakley radar ev dupe"
+      ],
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 0.3333333333333333,
+      "position": 4.666666666666666
+    },
+    {
+      "keys": [
+        "rennrad brille schmales gesicht"
+      ],
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 3.642857142857143
     }
   ],
   "top_pages": [
@@ -232,55 +232,55 @@
       "keys": [
         "https://velluto-shop.com/de/products/velluto-night-glow-led-valve-caps"
       ],
-      "clicks": 56,
-      "impressions": 1813,
-      "ctr": 0.03088803088803089,
-      "position": 7.239933811362383
+      "clicks": 55,
+      "impressions": 1796,
+      "ctr": 0.030623608017817373,
+      "position": 7.247772828507795
     },
     {
       "keys": [
         "https://velluto-shop.com/"
       ],
-      "clicks": 38,
-      "impressions": 1326,
-      "ctr": 0.02865761689291101,
-      "position": 5.560331825037707
+      "clicks": 36,
+      "impressions": 1328,
+      "ctr": 0.02710843373493976,
+      "position": 5.5745481927710845
     },
     {
       "keys": [
         "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide"
       ],
       "clicks": 36,
-      "impressions": 1402,
-      "ctr": 0.025677603423680456,
-      "position": 7.120542082738944
+      "impressions": 1393,
+      "ctr": 0.025843503230437905,
+      "position": 7.111988513998564
     },
     {
       "keys": [
         "https://velluto-shop.com/de"
       ],
-      "clicks": 27,
-      "impressions": 440,
-      "ctr": 0.06136363636363636,
-      "position": 3.643181818181818
+      "clicks": 25,
+      "impressions": 431,
+      "ctr": 0.058004640371229696,
+      "position": 3.7006960556844546
     },
     {
       "keys": [
         "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026"
       ],
-      "clicks": 23,
-      "impressions": 11978,
-      "ctr": 0.0019201870095174487,
-      "position": 6.975538487226582
+      "clicks": 24,
+      "impressions": 12212,
+      "ctr": 0.001965280052407468,
+      "position": 6.954389125450376
     },
     {
       "keys": [
         "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026"
       ],
-      "clicks": 17,
-      "impressions": 578,
-      "ctr": 0.029411764705882353,
-      "position": 4.7145328719723185
+      "clicks": 16,
+      "impressions": 573,
+      "ctr": 0.027923211169284468,
+      "position": 4.776614310645725
     },
     {
       "keys": [
@@ -289,46 +289,37 @@
       "clicks": 15,
       "impressions": 624,
       "ctr": 0.02403846153846154,
-      "position": 5.759615384615385
+      "position": 5.793269230769231
     },
     {
       "keys": [
         "https://velluto-shop.com/es/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide"
       ],
-      "clicks": 14,
-      "impressions": 261,
-      "ctr": 0.05363984674329502,
-      "position": 5.061302681992337
+      "clicks": 15,
+      "impressions": 260,
+      "ctr": 0.057692307692307696,
+      "position": 4.973076923076923
     },
     {
       "keys": [
         "https://velluto-shop.com/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes"
       ],
-      "clicks": 13,
-      "impressions": 1060,
-      "ctr": 0.012264150943396227,
-      "position": 5.580188679245283
+      "clicks": 14,
+      "impressions": 1105,
+      "ctr": 0.012669683257918552,
+      "position": 5.462443438914027
     },
     {
       "keys": [
         "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide"
       ],
       "clicks": 13,
-      "impressions": 417,
-      "ctr": 0.03117505995203837,
-      "position": 7.184652278177458
+      "impressions": 395,
+      "ctr": 0.03291139240506329,
+      "position": 7.091139240506329
     }
   ],
   "daily_trend": [
-    {
-      "keys": [
-        "2026-11-26"
-      ],
-      "clicks": 36,
-      "impressions": 1713,
-      "ctr": 0.021015761821366025,
-      "position": 6.827203736135435
-    },
     {
       "keys": [
         "2026-11-27"
@@ -562,6 +553,15 @@
       "impressions": 2116,
       "ctr": 0.007088846880907372,
       "position": 6.7017958412098295
+    },
+    {
+      "keys": [
+        "2026-12-23"
+      ],
+      "clicks": 14,
+      "impressions": 2061,
+      "ctr": 0.006792819019893256,
+      "position": 6.204269771955362
     }
   ],
   "by_country": {
@@ -581,27 +581,27 @@
             "oakley alternatives"
           ],
           "clicks": 1,
-          "impressions": 4,
-          "ctr": 0.25,
-          "position": 2.5
+          "impressions": 3,
+          "ctr": 0.3333333333333333,
+          "position": 1.6666666666666665
         },
         {
           "keys": [
             "velluto"
           ],
           "clicks": 1,
-          "impressions": 95,
-          "ctr": 0.010526315789473684,
-          "position": 7.28421052631579
+          "impressions": 84,
+          "ctr": 0.011904761904761904,
+          "position": 4.5476190476190474
         },
         {
           "keys": [
             "alternatives to oakley"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 5,
           "ctr": 0,
-          "position": 5.75
+          "position": 5
         },
         {
           "keys": [
@@ -626,9 +626,9 @@
             "ar brillen 2026"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 3,
           "ctr": 0,
-          "position": 9.5
+          "position": 9
         },
         {
           "keys": [
@@ -653,9 +653,9 @@
             "best oakley alternative cycling sunglasses"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 8.666666666666668
+          "position": 8
         },
         {
           "keys": [
@@ -711,7 +711,7 @@
           "clicks": 1,
           "impressions": 8,
           "ctr": 0.125,
-          "position": 5.125
+          "position": 4.125
         },
         {
           "keys": [
@@ -727,9 +727,9 @@
             "https://velluto-shop.com/nl"
           ],
           "clicks": 1,
-          "impressions": 80,
-          "ctr": 0.0125,
-          "position": 5.55
+          "impressions": 76,
+          "ctr": 0.013157894736842105,
+          "position": 5.776315789473684
         },
         {
           "keys": [
@@ -738,7 +738,7 @@
           "clicks": 0,
           "impressions": 45,
           "ctr": 0,
-          "position": 4.4
+          "position": 4.355555555555556
         },
         {
           "keys": [
@@ -754,27 +754,27 @@
             "https://velluto-shop.com/blogs/velluto-the-magazine/7-oakley-alternatives-for-cyclists-25g-2026"
           ],
           "clicks": 0,
-          "impressions": 16,
+          "impressions": 15,
           "ctr": 0,
-          "position": 9.9375
+          "position": 9.933333333333334
         },
         {
           "keys": [
             "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 10,
           "ctr": 0,
-          "position": 10
+          "position": 9.6
         },
         {
           "keys": [
             "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 15,
           "ctr": 0,
-          "position": 4.285714285714286
+          "position": 4.333333333333334
         },
         {
           "keys": [
@@ -853,27 +853,27 @@
             "https://velluto-shop.com/blogs/velluto-the-magazine/blurry-vision-at-high-speed-cycling-causes-and-fixes"
           ],
           "clicks": 0,
-          "impressions": 22,
+          "impressions": 26,
           "ctr": 0,
-          "position": 5.363636363636363
+          "position": 5.230769230769231
         },
         {
           "keys": [
             "https://velluto-shop.com/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 9,
           "ctr": 0,
-          "position": 5
+          "position": 4.888888888888889
         },
         {
           "keys": [
             "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-dont-fit-with-helmet-heres-why"
           ],
           "clicks": 0,
-          "impressions": 33,
+          "impressions": 36,
           "ctr": 0,
-          "position": 6.03030303030303
+          "position": 5.75
         },
         {
           "keys": [
@@ -886,7 +886,7 @@
         }
       ],
       "clicks": 3,
-      "impressions": 138
+      "impressions": 125
     },
     "DE": {
       "queries": [
@@ -894,10 +894,10 @@
           "keys": [
             "velluto"
           ],
-          "clicks": 14,
-          "impressions": 191,
-          "ctr": 0.07329842931937172,
-          "position": 2.2722513089005236
+          "clicks": 11,
+          "impressions": 180,
+          "ctr": 0.06111111111111111,
+          "position": 2.2111111111111112
         },
         {
           "keys": [
@@ -919,21 +919,12 @@
         },
         {
           "keys": [
-            "bike valve cap lights"
-          ],
-          "clicks": 1,
-          "impressions": 3,
-          "ctr": 0.3333333333333333,
-          "position": 3.6666666666666665
-        },
-        {
-          "keys": [
             "gravel brille"
           ],
           "clicks": 1,
-          "impressions": 38,
-          "ctr": 0.02631578947368421,
-          "position": 18.05263157894737
+          "impressions": 37,
+          "ctr": 0.02702702702702703,
+          "position": 17.756756756756758
         },
         {
           "keys": [
@@ -1024,6 +1015,15 @@
           "impressions": 8,
           "ctr": 0.125,
           "position": 8.875
+        },
+        {
+          "keys": [
+            "40 \u20ac"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
         }
       ],
       "pages": [
@@ -1031,10 +1031,10 @@
           "keys": [
             "https://velluto-shop.com/de"
           ],
-          "clicks": 11,
-          "impressions": 227,
-          "ctr": 0.048458149779735685,
-          "position": 3.409691629955947
+          "clicks": 9,
+          "impressions": 218,
+          "ctr": 0.04128440366972477,
+          "position": 3.4128440366972477
         },
         {
           "keys": [
@@ -1052,16 +1052,16 @@
           "clicks": 3,
           "impressions": 57,
           "ctr": 0.05263157894736842,
-          "position": 5.12280701754386
+          "position": 5.052631578947368
         },
         {
           "keys": [
             "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide"
           ],
           "clicks": 2,
-          "impressions": 29,
-          "ctr": 0.06896551724137931,
-          "position": 7.103448275862069
+          "impressions": 28,
+          "ctr": 0.07142857142857142,
+          "position": 7.142857142857143
         },
         {
           "keys": [
@@ -1074,48 +1074,39 @@
         },
         {
           "keys": [
-            "https://velluto-shop.com/de/collections/vendors?q=velluto"
-          ],
-          "clicks": 2,
-          "impressions": 164,
-          "ctr": 0.012195121951219513,
-          "position": 2.402439024390244
-        },
-        {
-          "keys": [
             "https://velluto-shop.com/collections/all"
           ],
           "clicks": 1,
-          "impressions": 114,
-          "ctr": 0.008771929824561403,
-          "position": 1.7719298245614035
+          "impressions": 116,
+          "ctr": 0.008620689655172414,
+          "position": 1.7586206896551724
         },
         {
           "keys": [
             "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026"
           ],
           "clicks": 1,
-          "impressions": 63,
-          "ctr": 0.015873015873015872,
-          "position": 5.920634920634921
+          "impressions": 60,
+          "ctr": 0.016666666666666666,
+          "position": 6.083333333333333
         },
         {
           "keys": [
             "https://velluto-shop.com/de/blogs/velluto-the-magazine/gravel-cycling-glasses-what-actually-works-off-road"
           ],
           "clicks": 1,
-          "impressions": 63,
-          "ctr": 0.015873015873015872,
-          "position": 18.26984126984127
+          "impressions": 62,
+          "ctr": 0.016129032258064516,
+          "position": 18.096774193548388
         },
         {
           "keys": [
-            "https://velluto-shop.com/products/velluto-night-glow-led-valve-caps"
+            "https://velluto-shop.com/de/collections/vendors?q=velluto"
           ],
           "clicks": 1,
-          "impressions": 7,
-          "ctr": 0.14285714285714285,
-          "position": 6.714285714285714
+          "impressions": 159,
+          "ctr": 0.006289308176100629,
+          "position": 2.40251572327044
         },
         {
           "keys": [
@@ -1140,36 +1131,36 @@
             "https://velluto-shop.com/blogs/velluto-the-magazine/7-oakley-alternatives-for-cyclists-25g-2026"
           ],
           "clicks": 0,
-          "impressions": 48,
+          "impressions": 49,
           "ctr": 0,
-          "position": 9.604166666666666
+          "position": 9.653061224489797
         },
         {
           "keys": [
             "https://velluto-shop.com/blogs/velluto-the-magazine/anti-fog-cycling-glasses-what-actually-works-in-2026"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 6
+          "position": 5.666666666666667
         },
         {
           "keys": [
             "https://velluto-shop.com/blogs/velluto-the-magazine/are-expensive-cycling-glasses-worth-it-2026-guide-velluto"
           ],
           "clicks": 0,
-          "impressions": 15,
+          "impressions": 18,
           "ctr": 0,
-          "position": 5.866666666666666
+          "position": 5.888888888888889
         },
         {
           "keys": [
             "https://velluto-shop.com/blogs/velluto-the-magazine/best-alternatives-to-oakley-cycling-glasses-in-2026"
           ],
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 11,
           "ctr": 0,
-          "position": 8.666666666666668
+          "position": 7.7272727272727275
         },
         {
           "keys": [
@@ -1185,18 +1176,18 @@
             "https://velluto-shop.com/blogs/velluto-the-magazine/best-alternatives-to-oakley-cycling-glasses-in-2026#s3"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 4,
           "ctr": 0,
-          "position": 8.2
+          "position": 7.75
         },
         {
           "keys": [
             "https://velluto-shop.com/blogs/velluto-the-magazine/best-alternatives-to-oakley-cycling-glasses-in-2026#s4"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 3,
           "ctr": 0,
-          "position": 9.75
+          "position": 9.666666666666666
         },
         {
           "keys": [
@@ -1206,22 +1197,22 @@
           "impressions": 5,
           "ctr": 0,
           "position": 8.8
+        },
+        {
+          "keys": [
+            "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-tour-de-france-conditions-2026"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
         }
       ],
-      "clicks": 30,
-      "impressions": 368
+      "clicks": 26,
+      "impressions": 354
     },
     "BE": {
       "queries": [
-        {
-          "keys": [
-            "led presta valve caps"
-          ],
-          "clicks": 2,
-          "impressions": 3,
-          "ctr": 0.6666666666666666,
-          "position": 2
-        },
         {
           "keys": [
             "velluto"
@@ -1347,18 +1338,18 @@
           "impressions": 1,
           "ctr": 0,
           "position": 8
+        },
+        {
+          "keys": [
+            "bivakmuts voor onder fietshelm"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 12
         }
       ],
       "pages": [
-        {
-          "keys": [
-            "https://velluto-shop.com/products/velluto-night-glow-led-valve-caps"
-          ],
-          "clicks": 2,
-          "impressions": 5,
-          "ctr": 0.4,
-          "position": 4.6
-        },
         {
           "keys": [
             "https://velluto-shop.com/"
@@ -1490,9 +1481,9 @@
             "https://velluto-shop.com/collections/all"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 4,
           "ctr": 0,
-          "position": 6
+          "position": 5
         },
         {
           "keys": [
@@ -1523,6 +1514,15 @@
         },
         {
           "keys": [
+            "https://velluto-shop.com/fr"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "keys": [
             "https://velluto-shop.com/fr/blogs/velluto-the-magazine/best-balaclava-under-a-cycling-helmet-fit-warmth-and-glasses"
           ],
           "clicks": 0,
@@ -1531,8 +1531,8 @@
           "position": 11
         }
       ],
-      "clicks": 4,
-      "impressions": 65
+      "clicks": 2,
+      "impressions": 63
     },
     "AT": {
       "queries": [
@@ -1541,9 +1541,9 @@
             "velluto"
           ],
           "clicks": 2,
-          "impressions": 17,
-          "ctr": 0.11764705882352941,
-          "position": 1.7647058823529411
+          "impressions": 18,
+          "ctr": 0.1111111111111111,
+          "position": 1.7222222222222223
         },
         {
           "keys": [
@@ -1610,12 +1610,21 @@
         },
         {
           "keys": [
+            "fahrradbrille antibeschlag"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "keys": [
             "fahrradbrille mit wechselgl\u00e4ser"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 7,
           "ctr": 0,
-          "position": 26.666666666666668
+          "position": 25.428571428571427
         },
         {
           "keys": [
@@ -1658,18 +1667,9 @@
             "gravel brille"
           ],
           "clicks": 0,
-          "impressions": 33,
+          "impressions": 30,
           "ctr": 0,
-          "position": 29.696969696969695
-        },
-        {
-          "keys": [
-            "gravelbike brille"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 11
+          "position": 31.2
         }
       ],
       "pages": [
@@ -1678,18 +1678,18 @@
             "https://velluto-shop.com/de"
           ],
           "clicks": 2,
-          "impressions": 22,
-          "ctr": 0.09090909090909091,
-          "position": 4.318181818181818
+          "impressions": 24,
+          "ctr": 0.08333333333333333,
+          "position": 4.541666666666666
         },
         {
           "keys": [
             "https://velluto-shop.com/de/collections/vendors?q=velluto"
           ],
           "clicks": 1,
-          "impressions": 12,
-          "ctr": 0.08333333333333333,
-          "position": 1.6666666666666665
+          "impressions": 13,
+          "ctr": 0.07692307692307693,
+          "position": 1.6153846153846154
         },
         {
           "keys": [
@@ -1813,9 +1813,9 @@
             "https://velluto-shop.com/de/blogs/velluto-the-magazine/anti-fog-cycling-sunglasses-what-actually-works-in-2026"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 8,
           "ctr": 0,
-          "position": 5.25
+          "position": 7.125
         },
         {
           "keys": [
@@ -1849,9 +1849,9 @@
             "https://velluto-shop.com/de/blogs/velluto-the-magazine/cycling-glasses-interchangeable-lenses-one-frame-all-conditions"
           ],
           "clicks": 0,
-          "impressions": 17,
+          "impressions": 18,
           "ctr": 0,
-          "position": 23.941176470588236
+          "position": 23.61111111111111
         }
       ],
       "clicks": 3,

@@ -2,32 +2,32 @@
  "Perplexity": {
   "now": {
    "generic_answers": 288,
-   "generic_cited": 48,
+   "generic_cited": 46,
    "generic_mentioned": 7,
-   "generic_visible": 55,
-   "generic_rate": 19.1,
+   "generic_visible": 53,
+   "generic_rate": 18.4,
    "generic_ci": [
-    14.98,
-    24.03
+    14.35,
+    23.28
    ],
    "brand_answers": 0,
    "brand_cited": 0
   },
   "before": {
    "generic_answers": 288,
-   "generic_cited": 18,
-   "generic_mentioned": 0,
-   "generic_visible": 18,
-   "generic_rate": 6.25,
+   "generic_cited": 24,
+   "generic_mentioned": 1,
+   "generic_visible": 25,
+   "generic_rate": 8.68,
    "generic_ci": [
-    3.99,
-    9.66
+    5.95,
+    12.5
    ],
    "brand_answers": 0,
    "brand_cited": 0
   },
   "verdict": "▲ gestiegen (Intervalle überlappen nicht)",
-  "last": "2026-12-18"
+  "last": "2026-12-25"
  },
  "Gemini": {
   "now": {
