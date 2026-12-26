@@ -1,60 +1,60 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "types": {
   "web": {
    "ok": true,
-   "clicks": 365,
-   "impressions": 25830,
+   "clicks": 356,
+   "impressions": 25481,
    "top_pages": [
     [
      "https://velluto-shop.com/de/products/velluto-night-glow-led-valve-caps",
-     55,
-     1796
-    ],
-    [
-     "https://velluto-shop.com/",
-     36,
-     1328
+     52,
+     1763
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
      36,
-     1393
+     1329
+    ],
+    [
+     "https://velluto-shop.com/",
+     35,
+     1309
     ],
     [
      "https://velluto-shop.com/de",
      25,
-     431
+     428
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
      24,
-     12212
+     12298
     ],
     [
      "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
      16,
-     573
-    ],
-    [
-     "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
-     15,
-     624
+     555
     ],
     [
      "https://velluto-shop.com/es/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
      15,
-     260
+     262
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes",
      14,
-     1105
+     1132
     ],
     [
-     "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-cycling-glasses-2026-the-complete-buying-guide",
-     13,
-     395
+     "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
+     14,
+     626
+    ],
+    [
+     "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-winter-riding-2027-complete-guide",
+     12,
+     257
     ]
    ]
   },
@@ -109,13 +109,13 @@
   ],
   [
    "TRANSLATED_RESULT",
-   0,
-   30
+   1,
+   32
   ],
   [
    "PRODUCT_SNIPPETS",
-   50,
-   2340
+   48,
+   2328
   ]
  ],
  "found": []
