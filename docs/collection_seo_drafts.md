@@ -1,4 +1,6 @@
-# Kollektion „Velluto Cycling Glasses“ – SEO-Entwurf (NICHT live)
+# Kollektion „Velluto Cycling Glasses“ – SEO-Text (LIVE seit 28.12.2026)
+
+Live in EN, DE, FR, IT, NL, ES. Abweichungen vom Entwurf: „Wechselglas-System ab 69 €“ (das Starter Kit hat ein Glas, weitere Gläser einzeln), kein „kostenloser Versand ab 89 €“ für EU+CH (Versandkosten an der Kasse). Alte Texte: data/collection_seo_backup_2026-12-28.json. DA/NB/PL/PT/SV zeigen noch den alten Einzeiler.
 
 Stand 28.12.2026. Collection/645868847445, Handle `velluto-stradapro-cycling-glasses`, 8 Produkte
 (4× StradaPro Starter Vision Kit 69 €, 4× Chromo 119 €).
