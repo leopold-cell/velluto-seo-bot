@@ -23,6 +23,16 @@ APPLY = "--apply" in sys.argv
 LOG = os.path.join(ROOT, "data", "merge_duplicates_log.json")
 STATE = os.path.join(ROOT, "data", "consolidate_rewrite_state.json")
 
+# Market keywords for the translations: the buying guide is the blog page closest to
+# the category head terms, so its translations target them (DataForSEO volumes,
+# data/keyword_volume_cache.json): radsportbrille 6600 / fahrradbrille 8100 (DE),
+# lunettes cyclisme 2900 (FR), occhiali ciclismo 3600 (IT), fietsbril kopen 50 (NL).
+MARKET_KEYWORDS = {
+    "cycling glasses buying guide": {"de": "radsportbrille kaufen", "nl": "fietsbril kopen",
+                                     "fr": "lunettes cyclisme", "it": "occhiali ciclismo",
+                                     "es": "gafas de ciclismo"},
+}
+
 # keyword + what the single page must now cover (from the merged variants)
 BRIEFS = {
     "oakley alternatives for cyclists": (
@@ -88,7 +98,7 @@ def main() -> None:
         try:
             seo_bot.publish_de_primary(
                 {"keyword": g, "keyword_en": g, "phase": "consolidate", "art_num": None,
-                 "angle": BRIEFS[g]},
+                 "angle": BRIEFS[g], "market_keywords": MARKET_KEYWORDS.get(g)},
                 products, commercial=commercial, replace_id=arts[0]["id"])
         except Exception as e:
             print(f"   ❌ Neufassung fehlgeschlagen: {e}")
