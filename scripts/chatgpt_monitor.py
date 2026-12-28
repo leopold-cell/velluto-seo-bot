@@ -166,6 +166,10 @@ def ask(client, question: str) -> tuple[bool, bool, list[str]]:
         except Exception:
             pass
 
+    for u in urls:                      # which Velluto pages ChatGPT cites
+        if DOMAIN in u:                   # (read by strengthen_cited_pages.py)
+            k = u.split("?")[0].split("#")[0]
+            VELLUTO_PAGES[k] = VELLUTO_PAGES.get(k, 0) + 1
     cited = any(DOMAIN in u for u in urls) or DOMAIN in text
     # A brand question already contains the name, so its answer echoes it; a
     # mention there proves nothing (see geo_questions.is_brand_question).
@@ -174,6 +178,7 @@ def ask(client, question: str) -> tuple[bool, bool, list[str]]:
 
 
 _TRIED: set = set()
+VELLUTO_PAGES: dict = {}
 
 
 def _model_unavailable(exc: Exception) -> bool:
@@ -328,7 +333,10 @@ def main() -> None:
     entry = {"schema": 2, "date": dt.date.today().isoformat(), "model": MODEL,
              "repeats": REPEATS, "questions": t["generic_answers"],
              "velluto_cited": t["generic_visible"], "rate": t["generic_rate"],
-             "by_market": by_market, **t}
+             "by_market": by_market,
+             "velluto_pages": {u: {"count": n} for u, n in
+                               sorted(VELLUTO_PAGES.items(), key=lambda kv: -kv[1])},
+             **t}
     hist.append(entry)
     os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
     with open(HISTORY, "w", encoding="utf-8") as f:

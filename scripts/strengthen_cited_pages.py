@@ -52,9 +52,9 @@ _TRIAL = re.compile(r"30[- ]day|30[- ]days trial|30[- ]tage", re.I)
 
 
 def cited_handles() -> list[str]:
-    """Blog handles cited by Gemini or Perplexity in their most recent runs, most-cited first."""
+    """Blog handles cited by Gemini, Perplexity or ChatGPT in their most recent runs, most-cited first."""
     counts: dict[str, int] = {}
-    for f in ("gemini_geo.json", "perplexity_geo.json"):
+    for f in ("gemini_geo.json", "perplexity_geo.json", "chatgpt_geo.json"):
         try:
             hist = json.load(open(os.path.join(ROOT, "data", f), encoding="utf-8"))
         except Exception:
