@@ -81,6 +81,8 @@ step "strip self links (daily)"  python3 scripts/strip_self_links.py --apply
 step "merge duplicates (auto, 7d gate)" python3 scripts/merge_duplicates.py --auto
 # After the operator-approved merges (28.12.): rewrite each group's winner once, in place.
 step "consolidate rewrite (one-off)" python3 scripts/consolidate_rewrite.py --apply
+# One-off (28.12.): German translations of 4 articles re-targeted to German buying keywords.
+step "retarget translations (one-off)" python3 scripts/retarget_translations.py --apply
 # AI-content label on articles published before 2026-11-25 (25 per run, idempotent).
 step "ai disclosure retrofit (daily)" python3 scripts/ai_disclosure_retrofit.py --apply
 # One-line delivery notice (DE/AT/CH/NL only) on the translations for countries we do not serve.
