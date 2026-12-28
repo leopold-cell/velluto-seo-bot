@@ -58,7 +58,7 @@ MODEL   = os.getenv("CHATGPT_MONITOR_MODEL", "gpt-5")
 # 22.12. on (OpenAI dashboard, API errors) — the only reason nothing was ever
 # recorded. When the configured model is not available, pick the first of these
 # that models.list() offers this key (all support the web_search tool).
-FALLBACK_MODELS = ["gpt-5.2", "gpt-5.1", "gpt-5", "gpt-5-mini", "gpt-4.1", "gpt-4.1-mini",
+FALLBACK_MODELS = ["gpt-5-search-api", "gpt-5.2", "gpt-5.1", "gpt-5", "gpt-5-mini", "gpt-4.1", "gpt-4.1-mini",
                    "gpt-4o", "gpt-4o-mini"]
 
 
@@ -124,11 +124,18 @@ def _iter_annotations(payload) -> list[dict]:
 
 def ask(client, question: str) -> tuple[bool, bool, list[str]]:
     """(cited, mentioned, cited_domains) for one web-grounded ChatGPT answer."""
-    resp = client.responses.create(
-        model=MODEL,
-        tools=[{"type": "web_search"}],
-        input=question,
-    )
+    if "search" in MODEL:
+        # Search models (gpt-5-search-api, gpt-4o-search-preview …) always search
+        # and run on Chat Completions, not on the Responses web_search tool.
+        resp = client.chat.completions.create(
+            model=MODEL, web_search_options={},
+            messages=[{"role": "user", "content": question}])
+    else:
+        resp = client.responses.create(
+            model=MODEL,
+            tools=[{"type": "web_search"}],
+            input=question,
+        )
 
     try:
         payload = resp.model_dump()
@@ -137,8 +144,12 @@ def ask(client, question: str) -> tuple[bool, bool, list[str]]:
 
     urls: list[str] = []
     for ann in _iter_annotations(payload):
-        if ann.get("type") in (None, "url_citation") and ann.get("url"):
-            urls.append(ann["url"])
+        if ann.get("type") not in (None, "url_citation"):
+            continue
+        # Responses API: {"url": …}; Chat Completions: {"url_citation": {"url": …}}
+        url = ann.get("url") or (ann.get("url_citation") or {}).get("url")
+        if url:
+            urls.append(url)
 
     domains: list[str] = []
     for u in urls:
@@ -150,7 +161,10 @@ def ask(client, question: str) -> tuple[bool, bool, list[str]]:
     try:
         text = resp.output_text or ""
     except Exception:
-        pass
+        try:
+            text = resp.choices[0].message.content or ""
+        except Exception:
+            pass
 
     cited = any(DOMAIN in u for u in urls) or DOMAIN in text
     # A brand question already contains the name, so its answer echoes it; a
