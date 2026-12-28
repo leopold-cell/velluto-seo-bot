@@ -149,7 +149,12 @@ def build() -> tuple[str, str]:
         cg = _load("data/chatgpt_geo.json", None)
         cg_last = (cg[-1].get("date") if isinstance(cg, list) and cg else None)
         if not cg_last or (TODAY - datetime.date.fromisoformat(cg_last)).days > 21:
-            notes.append("ChatGPT-Messung fehlt oder ist älter als 21 Tage: OpenAI-Key in .env prüfen.")
+            st = _load("data/chatgpt_status.json", None) or {}
+            why = st.get("reason") if not st.get("ok") else ""
+            err = st.get("error", "")
+            notes.append("ChatGPT-Messung fehlt oder ist älter als 21 Tage"
+                         + (f" — Grund ({st.get('date')}): {why}" if why else ": Grund noch unbekannt")
+                         + (f" [{err[:160]}]" if err else "") + ".")
     except Exception:
         pass
     try:

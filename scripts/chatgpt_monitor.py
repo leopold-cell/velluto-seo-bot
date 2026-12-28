@@ -55,6 +55,19 @@ REPEATS = repeats_for("chatgpt")      # answers per question, see geo_questions
 API_KEY = os.getenv("OPENAI_API_KEY", "")
 MODEL   = os.getenv("CHATGPT_MONITOR_MODEL", "gpt-5")
 HISTORY = os.path.join(ROOT, "data", "chatgpt_geo.json")
+# Why the last run did not record anything. The VPS log is not in the repo, so the
+# reason used to be invisible; the daily report reads this file.
+STATUS  = os.path.join(ROOT, "data", "chatgpt_status.json")
+
+
+def _status(ok: bool, reason: str, **extra) -> None:
+    try:
+        os.makedirs(os.path.dirname(STATUS), exist_ok=True)
+        with open(STATUS, "w", encoding="utf-8") as f:
+            json.dump({"date": dt.date.today().isoformat(), "ok": ok, "model": MODEL,
+                       "reason": reason, **extra}, f, ensure_ascii=False, indent=1)
+    except Exception:
+        pass
 DOMAIN  = "velluto-shop.com"
 BRAND   = "velluto"
 
@@ -136,6 +149,12 @@ def _fatal_reason(exc: Exception) -> str:
     if name == "RateLimitError" or "429" in msg or "insufficient_quota" in msg:
         return ("OpenAI rate/quota limit (429). Usually an empty billing balance — "
                 "check platform.openai.com/settings/organization/billing.")
+    if name == "AttributeError" and "responses" in msg:
+        return ("openai SDK too old (no Responses API). On the VPS: "
+                "source venv/bin/activate && pip install -U openai")
+    if "web_search" in msg and ("not supported" in msg or "invalid" in msg.lower()):
+        return (f"Model '{MODEL}' does not support the web_search tool. Set "
+                "CHATGPT_MONITOR_MODEL in .env to one that does.")
     if name == "NotFoundError" or "model_not_found" in msg or "does not exist" in msg:
         return (f"Model '{MODEL}' is not available on this key. Set "
                 f"CHATGPT_MONITOR_MODEL in .env to one you have access to.")
@@ -164,11 +183,13 @@ def main() -> None:
     force = "--force" in sys.argv
     if not API_KEY:
         print("   ChatGPT GEO: OPENAI_API_KEY missing — skipping")
+        _status(False, "OPENAI_API_KEY fehlt in .env")
         return
     try:
         from openai import OpenAI
     except ImportError:
         print("   ChatGPT GEO: openai SDK missing — pip install openai")
+        _status(False, "openai-Paket fehlt im venv (pip install openai)")
         return
 
     client = OpenAI(api_key=API_KEY)
@@ -183,6 +204,7 @@ def main() -> None:
         return
 
     by_market, all_rows, calls = {}, [], 0
+    last_err = ""
     for lang in GEO_MARKETS:
         questions = build_questions(lang)
         print(f"💬 ChatGPT GEO [{lang}] — {len(questions)} questions x {REPEATS} answers")
@@ -200,9 +222,11 @@ def main() -> None:
                     fatal = _fatal_reason(e)
                     if fatal:
                         print(f"   ✗ {fatal}")
+                        _status(False, fatal, error=str(e)[:300])
                         print("   → nothing recorded; the baseline stays untouched.")
                         return
                     print(f"   ⚠️  '{q[:40]}': {str(e)[:120]}")
+                    last_err = f"{type(e).__name__}: {str(e)[:300]}"
                     continue
                 calls += 1
                 ok += 1
@@ -227,6 +251,7 @@ def main() -> None:
 
     if not all_rows:
         print("   ChatGPT GEO: no successful queries — not recording")
+        _status(False, "keine einzige Antwort erfolgreich", error=last_err)
         return
 
     t = tally(all_rows)
@@ -239,6 +264,7 @@ def main() -> None:
     with open(HISTORY, "w", encoding="utf-8") as f:
         json.dump(hist[-52:], f, ensure_ascii=False, indent=1)
 
+    _status(True, "ok", calls=calls)
     lo, hi = t["generic_ci"]
     print(f"   ✓ GENERIC visibility {t['generic_visible']}/{t['generic_answers']} = "
           f"{t['generic_rate']}% (95%: {lo}–{hi}%) — cited {t['generic_cited']}, "
