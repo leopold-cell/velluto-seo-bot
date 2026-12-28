@@ -54,6 +54,31 @@ REPEATS = repeats_for("chatgpt")      # answers per question, see geo_questions
 
 API_KEY = os.getenv("OPENAI_API_KEY", "")
 MODEL   = os.getenv("CHATGPT_MONITOR_MODEL", "gpt-5")
+# The key's project answered 404 "model not found" for gpt-5 every day from
+# 22.12. on (OpenAI dashboard, API errors) — the only reason nothing was ever
+# recorded. When the configured model is not available, pick the first of these
+# that models.list() offers this key (all support the web_search tool).
+FALLBACK_MODELS = ["gpt-5.2", "gpt-5.1", "gpt-5", "gpt-5-mini", "gpt-4.1", "gpt-4.1-mini",
+                   "gpt-4o", "gpt-4o-mini"]
+
+
+def pick_model(client) -> str:
+    """MODEL if this key can use it, else the best available fallback, else MODEL."""
+    global MODEL
+    try:
+        ids = {m.id for m in client.models.list()}
+    except Exception as e:
+        print(f"   ⚠️  models.list failed ({str(e)[:80]}) — trying {MODEL}")
+        return MODEL
+    if MODEL in ids:
+        return MODEL
+    for m in FALLBACK_MODELS:
+        if m in ids:
+            print(f"   ⓘ model '{MODEL}' not available on this key — using '{m}'")
+            MODEL = m
+            return m
+    print(f"   ⚠️  none of {FALLBACK_MODELS} available; key offers e.g. {sorted(ids)[:8]}")
+    return MODEL
 HISTORY = os.path.join(ROOT, "data", "chatgpt_geo.json")
 # Why the last run did not record anything. The VPS log is not in the repo, so the
 # reason used to be invisible; the daily report reads this file.
@@ -193,6 +218,7 @@ def main() -> None:
         return
 
     client = OpenAI(api_key=API_KEY)
+    pick_model(client)
 
     if "--dry-run" in sys.argv:
         _dry_run(client)
