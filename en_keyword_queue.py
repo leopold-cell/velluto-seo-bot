@@ -841,6 +841,38 @@ _QUEUE_DIR = os.path.dirname(os.path.abspath(__file__))
 EN_USED_LOG = os.path.join(_QUEUE_DIR, "en_keywords_used.json")
 
 
+def _geo_gap_entries() -> list[dict]:
+    """Keywords scripts/geo_gap_keywords.py derived from GEO gaps (questions AI search
+    answers without citing Velluto). Appended after the curated list, so they follow
+    the current priority (winter until March). Vetoed ones (mail reply) are left out;
+    the queue's compatibility, intent and quality-gate rules apply to them as well."""
+    try:
+        st = json.load(open(os.path.join(_QUEUE_DIR, "data", "geo_gap_keywords.json"),
+                            encoding="utf-8"))
+    except Exception:
+        return []
+    known = {k["keyword"].lower() for k in EN_KEYWORDS}
+    out = []
+    for a in st.get("added", []):
+        kw = (a.get("keyword") or "").strip()
+        if a.get("status") != "queued" or not kw or kw.lower() in known:
+            continue
+        rivals = ", ".join(a.get("rivals") or [])
+        out.append({
+            "keyword": kw, "volume": 0, "phase": 1, "source": "geo_gap",
+            "angle": (f"AI search engines ({', '.join(a.get('surfaces') or [])}) answer the "
+                      f"buyer question \"{a.get('question', kw)}\" without citing Velluto"
+                      + (f"; they cite {rivals} instead" if rivals else "") + ". Answer that "
+                      "question directly in the first paragraph (40-70 words, quotable), "
+                      "then go deeper with evidenced Velluto facts only. Recommend only "
+                      "products Velluto sells that truly fit the question."),
+        })
+    return out
+
+
+EN_KEYWORDS.extend(_geo_gap_entries())
+
+
 def _load_used() -> set:
     if os.path.exists(EN_USED_LOG):
         return set(json.load(open(EN_USED_LOG, encoding="utf-8")))

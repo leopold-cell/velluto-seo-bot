@@ -236,6 +236,26 @@ def build() -> tuple[str, str]:
         L += [f"   • {n}" for n in notes]
         L.append("")
 
+    # Semi-automatic GEO gap keywords (scripts/geo_gap_keywords.py): show the queued
+    # ones so the operator can strike them by replying.
+    try:
+        gk = _load("data/geo_gap_keywords.json", {}) or {}
+        queued = [a for a in gk.get("added", []) if a.get("status") == "queued"]
+        try:
+            from en_keyword_queue import _load_used
+            done_kw = {u.lower() for u in _load_used()}
+        except Exception:
+            done_kw = set()
+        queued = [a for a in queued if a["keyword"].lower() not in done_kw]
+        if queued:
+            L.append("🧭 NEUE KEYWORDS AUS GEO-LÜCKEN (in der Queue)")
+            for a in queued[:6]:
+                L.append(f"   • {a['keyword']}  ← „{a.get('question', '')[:70]}“ "
+                         f"({', '.join(a.get('surfaces') or [])}, seit {a.get('added')})")
+            L.append("   Streichen: auf diese Mail antworten mit  streichen <keyword>")
+            L.append("")
+    except Exception:
+        pass
     L.append("📝 HEUTE VERÖFFENTLICHT")
     if pub_titles:
         L += [f"   • {t}" for t in pub_titles]

@@ -48,6 +48,9 @@ step "gemini geo (7d gate)"        python3 scripts/gemini_monitor.py
 # until a monitor has recorded a cited page. Idempotent, no LLM.
 step "strengthen cited pages"      python3 scripts/strengthen_cited_pages.py --apply
 step "geo summary (daily)"        python3 scripts/geo_summary.py
+# GEO gaps -> keyword queue, semi-automatic: max 3 keywords per week, filtered by the queue
+# rules; operator strikes one by replying "streichen <keyword>" to the daily report.
+step "geo gap keywords (7d gate)"  python3 scripts/geo_gap_keywords.py
 step "legal watchdog (7d gate)"    python3 scripts/legal_watchdog.py
 step "gsc gemini probe"            python3 scripts/gsc_gemini_probe.py
 step "gsc long queries (7d gate)"  python3 scripts/gsc_long_queries.py
