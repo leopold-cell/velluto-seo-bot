@@ -159,6 +159,36 @@ def ask(client, question: str) -> tuple[bool, bool, list[str]]:
     return cited, mentioned, domains
 
 
+_TRIED: set = set()
+
+
+def _model_unavailable(exc: Exception) -> bool:
+    msg, name = str(exc), type(exc).__name__
+    return (name in ("NotFoundError", "PermissionDeniedError") or "model_not_found" in msg
+            or "does not exist" in msg or "not allowed" in msg.lower()
+            or "does not have access to model" in msg)
+
+
+def ask_any(client, question: str):
+    """ask() with the configured model; if the project does not allow it (404/403),
+    switch to the next model from FALLBACK_MODELS and retry. Project allowlists
+    are not reflected in models.list(), so this is decided by the call itself.
+    (22.12.2026: project 'Velluto1' allows only gpt-4o-mini of these.)"""
+    global MODEL
+    while True:
+        try:
+            return ask(client, question)
+        except Exception as e:
+            if not _model_unavailable(e):
+                raise
+            _TRIED.add(MODEL)
+            nxt = next((m for m in FALLBACK_MODELS if m not in _TRIED), None)
+            if not nxt:
+                raise
+            print(f"   ⓘ model '{MODEL}' not usable in this project — trying '{nxt}'")
+            MODEL = nxt
+
+
 def _fatal_reason(exc: Exception) -> str:
     """Actionable one-liner for errors where retrying the other 39 questions is
     pointless, '' when the error is per-question and the loop should continue.
@@ -191,7 +221,7 @@ def _dry_run(client) -> None:
     q = build_questions("en")[0]
     print(f"🔬 DRY-RUN · model={MODEL}\n   Q: {q}\n")
     try:
-        cited, mentioned, domains = ask(client, q)
+        cited, mentioned, domains = ask_any(client, q)
     except Exception as e:
         reason = _fatal_reason(e)
         print(f"   ✗ {reason or str(e)[:200]}")
@@ -240,7 +270,7 @@ def main() -> None:
             doms: list[str] = []
             for _ in range(REPEATS):
                 try:
-                    cited, mentioned, domains = ask(client, q)
+                    cited, mentioned, domains = ask_any(client, q)
                 except Exception as e:
                     # Config-level failures (dead key, no quota, wrong model) hit
                     # every remaining call — stop instead of repeating the same
