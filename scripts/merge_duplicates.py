@@ -59,6 +59,31 @@ MIN_AGE_DAYS = 14            # a zero-click winner needs an old member to be cre
 # Pages that must never be a merge loser (or part of an automatic merge at all).
 _PROTECTED = re.compile(r"gift|geschenk|night-glow|chromo|black-friday", re.I)
 
+# Groups the operator approved by name (2026-12-28). The handle rules below miss them
+# (the variants differ in claim words like "25g", "7", "lighter-sharper"). They are
+# merged by --auto without the ambiguity/limit guards; GSC still picks the winner
+# (most clicks, then impressions, then oldest). Handles not live any more are ignored.
+MANUAL_GROUPS = {
+    "oakley alternatives for cyclists": [
+        "best-oakley-alternatives-for-cyclists-2026",
+        "oakley-alternative-cycling-sunglasses-why-riders-switch",
+        "oakley-alternative-road-cycling-glasses-2026-guide",
+        "best-alternatives-to-oakley-cycling-glasses-in-2026",
+        "oakley-alternatives-for-road-cycling-what-to-know-in-2026",
+        "oakley-alternatives-for-cyclists-lighter-sharper-2027",
+        "oakley-alternatives-25g-cycling-glasses-2027",
+        "7-oakley-alternatives-for-cyclists-25g-2026",
+        "7-oakley-alternatives-for-cyclists-2026-from-69-eur",
+    ],
+    "cycling glasses buying guide": [
+        "cycling-glasses-buying-guide-2026-what-actually-matters",
+        "cycling-glasses-buying-guide-2026-road-optics-that-deliver",
+        "cycling-glasses-buying-guide-2027-performance-meets-style",
+        "cycling-glasses-buying-guide-2027-clarity-without-the-markup",
+        "cycling-glasses-buying-guide-2026-optics-fit-and-value",
+    ],
+}
+
 # Words that describe the FORMAT or the CLAIM of an article, not its topic.
 # Two handles that agree after removing these target the same query.
 _STRIP = {
@@ -245,6 +270,22 @@ def main() -> None:
             key = core(min((m["handle"] for m in members), key=len)) or frozenset({root})
             dupes[key] = members
 
+    # Operator-approved groups: replace any automatic group that overlaps them.
+    manual_keys = set()
+    manual_names: dict = {}
+    for name, hs in MANUAL_GROUPS.items():
+        members = [by_handle_obj[h] for h in hs if h in by_handle_obj]
+        if len(members) < 2:
+            continue
+        mset = {m["handle"] for m in members}
+        for k in [k for k, v in dupes.items() if mset & {m["handle"] for m in v}]:
+            members += [m for m in dupes.pop(k) if m["handle"] not in mset]
+            mset = {m["handle"] for m in members}
+        key = frozenset(name.split())
+        dupes[key] = members
+        manual_keys.add(key)
+        manual_names[key] = name
+
     # Near-misses: big overlap but not equal. Reported, never acted on.
     keys = [k for k in groups if k]
     near = []
@@ -279,7 +320,13 @@ def main() -> None:
             print()
             continue
         winner = ranked[0]
-        if AUTO:
+        if AUTO and k in manual_keys:
+            if not all(a["handle"] in stats_all for a in ranked):
+                print("   ⏸ GSC-Daten unvollständig — Sieger unklar, nächster Lauf\n")
+                held.append({"winner": winner["handle"], "reason": "GSC-Daten unvollständig"})
+                continue
+            print("   ✓ vom Betreiber freigegebene Gruppe (28.12.)")
+        elif AUTO:
             why = _auto_ok(ranked, stats_all)
             if not why and merged + len(ranked) - 1 > MAX_AUTO_LOSERS:
                 why = f"Limit von {MAX_AUTO_LOSERS} Zusammenlegungen pro Lauf erreicht"
@@ -296,6 +343,7 @@ def main() -> None:
             merged += ok1 and ok2
             if ok1 and ok2:
                 done.append({"loser": loser["handle"], "winner": winner["handle"],
+                             "group": manual_names.get(k, ""),
                              "winner_clicks": stats_all.get(winner["handle"], {}).get("clicks"),
                              "loser_clicks": stats_all.get(loser["handle"], {}).get("clicks")})
         print()
