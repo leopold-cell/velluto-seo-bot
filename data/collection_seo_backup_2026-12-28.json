@@ -1,7 +1,58 @@
-{"collection": "gid://shopify/Collection/645868847445",
- "en": {"body_html": "<p>StradaPro with interchangeable lenses | Chromo with photochromic lenses | UV400 on every model | 30-day risk-free trial</p>", "meta_title": "Cycling Glasses | Velluto StradaPro & Chromo", "meta_description": "Velluto cycling glasses for road and gravel: the StradaPro with interchangeable lenses and the photochromic Chromo. UV400 on every model, 30-day risk-free trial."},
- "de": {"body_html": "<p>StradaPro mit Wechselgläsern | Chromo mit photochromen Gläsern | UV400 bei jedem Modell | 30 Tage risikofrei testen</p>", "meta_title": "Fahrradbrillen | Velluto StradaPro & Chromo", "meta_description": "Velluto Fahrradbrillen für Rennrad und Gravel: die StradaPro mit Wechselgläsern und die photochrome Chromo. UV400 bei jedem Modell, 30 Tage risikofrei testen."},
- "fr": {"body_html": "<p>StradaPro à verres interchangeables | Chromo à verres photochromiques | UV400 sur chaque modèle | Essai de 30 jours sans risque</p>", "meta_title": "Lunettes de vélo | Velluto StradaPro & Chromo", "meta_description": "Lunettes de vélo Velluto pour la route et le gravel : la StradaPro à verres interchangeables et la Chromo photochromique. UV400 sur chaque modèle, essai de 30 jours sans risque."},
- "it": {"body_html": "<p>StradaPro con lenti intercambiabili | Chromo con lenti fotocromatiche | UV400 su ogni modello | Prova di 30 giorni senza rischi</p>", "meta_title": "Occhiali da ciclismo | Velluto StradaPro & Chromo", "meta_description": "Occhiali da ciclismo Velluto per strada e gravel: lo StradaPro con lenti intercambiabili e il Chromo fotocromatico. UV400 su ogni modello, prova di 30 giorni senza rischi."},
- "nl": {"body_html": "<p>StradaPro met verwisselbare glazen | Chromo met fotochrome glazen | UV400 bij elk model | 30 dagen risicoloos testen</p>", "meta_title": "Fietsbrillen | Velluto StradaPro & Chromo", "meta_description": "Velluto fietsbrillen voor racefiets en gravel: de StradaPro met verwisselbare glazen en de fotochrome Chromo. UV400 bij elk model, 30 dagen risicoloos testen."},
- "es": {"body_html": "<p>StradaPro con lentes intercambiables | Chromo con lentes fotocromáticas | UV400 en todos los modelos | Prueba de 30 días sin riesgo</p>", "meta_title": "Gafas de ciclismo | Velluto StradaPro & Chromo", "meta_description": "Gafas de ciclismo Velluto para carretera y gravel: las StradaPro con lentes intercambiables y las Chromo fotocromáticas. UV400 en todos los modelos, prueba de 30 días sin riesgo."}}
+{
+ "collection": "gid://shopify/Collection/645868847445",
+ "en": {
+  "body_html": "<p>StradaPro with interchangeable lenses | Chromo with photochromic lenses | UV400 on every model | 30-day risk-free trial</p>",
+  "meta_title": "Cycling Glasses | Velluto StradaPro & Chromo",
+  "meta_description": "Velluto cycling glasses for road and gravel: the StradaPro with interchangeable lenses and the photochromic Chromo. UV400 on every model, 30-day risk-free trial."
+ },
+ "de": {
+  "body_html": "<p>StradaPro mit Wechselgläsern | Chromo mit photochromen Gläsern | UV400 bei jedem Modell | 30 Tage risikofrei testen</p>",
+  "meta_title": "Fahrradbrillen | Velluto StradaPro & Chromo",
+  "meta_description": "Velluto Fahrradbrillen für Rennrad und Gravel: die StradaPro mit Wechselgläsern und die photochrome Chromo. UV400 bei jedem Modell, 30 Tage risikofrei testen."
+ },
+ "fr": {
+  "body_html": "<p>StradaPro à verres interchangeables | Chromo à verres photochromiques | UV400 sur chaque modèle | Essai de 30 jours sans risque</p>",
+  "meta_title": "Lunettes de vélo | Velluto StradaPro & Chromo",
+  "meta_description": "Lunettes de vélo Velluto pour la route et le gravel : la StradaPro à verres interchangeables et la Chromo photochromique. UV400 sur chaque modèle, essai de 30 jours sans risque."
+ },
+ "it": {
+  "body_html": "<p>StradaPro con lenti intercambiabili | Chromo con lenti fotocromatiche | UV400 su ogni modello | Prova di 30 giorni senza rischi</p>",
+  "meta_title": "Occhiali da ciclismo | Velluto StradaPro & Chromo",
+  "meta_description": "Occhiali da ciclismo Velluto per strada e gravel: lo StradaPro con lenti intercambiabili e il Chromo fotocromatico. UV400 su ogni modello, prova di 30 giorni senza rischi."
+ },
+ "nl": {
+  "body_html": "<p>StradaPro met verwisselbare glazen | Chromo met fotochrome glazen | UV400 bij elk model | 30 dagen risicoloos testen</p>",
+  "meta_title": "Fietsbrillen | Velluto StradaPro & Chromo",
+  "meta_description": "Velluto fietsbrillen voor racefiets en gravel: de StradaPro met verwisselbare glazen en de fotochrome Chromo. UV400 bij elk model, 30 dagen risicoloos testen."
+ },
+ "es": {
+  "body_html": "<p>StradaPro con lentes intercambiables | Chromo con lentes fotocromáticas | UV400 en todos los modelos | Prueba de 30 días sin riesgo</p>",
+  "meta_title": "Gafas de ciclismo | Velluto StradaPro & Chromo",
+  "meta_description": "Gafas de ciclismo Velluto para carretera y gravel: las StradaPro con lentes intercambiables y las Chromo fotocromáticas. UV400 en todos los modelos, prueba de 30 días sin riesgo."
+ },
+ "da": {
+  "body_html": "<p>StradaPro med udskiftelige glas | Chromo med fotokromiske glas | UV400 på alle modeller | 30 dages risikofri prøveperiode</p>",
+  "meta_title": "Cykelbriller | Velluto StradaPro & Chromo",
+  "meta_description": "Velluto cykelbriller til landevej og gravel: StradaPro med udskiftelige glas og den fotokromiske Chromo. UV400 på alle modeller, 30 dages risikofri prøveperiode."
+ },
+ "nb": {
+  "body_html": "<p>StradaPro med utskiftbare glass | Chromo med fotokromiske glass | UV400 på alle modeller | 30 dagers risikofri prøveperiode</p>",
+  "meta_title": "Sykkelbriller | Velluto StradaPro & Chromo",
+  "meta_description": "Velluto sykkelbriller for landevei og gravel: StradaPro med utskiftbare glass og den fotokromiske Chromo. UV400 på alle modeller, 30 dagers risikofri prøveperiode."
+ },
+ "pl": {
+  "body_html": "<p>StradaPro z wymiennymi szkłami | Chromo ze szkłami fotochromowymi | UV400 w każdym modelu | 30 dni testowania bez ryzyka</p>",
+  "meta_title": "Okulary rowerowe | Velluto StradaPro & Chromo",
+  "meta_description": "Okulary rowerowe Velluto na szosę i gravel: StradaPro z wymiennymi szkłami i fotochromowe Chromo. UV400 w każdym modelu, 30 dni testowania bez ryzyka."
+ },
+ "pt-PT": {
+  "body_html": "<p>StradaPro com lentes intercambiáveis | Chromo com lentes fotocromáticas | UV400 em todos os modelos | 30 dias de teste sem risco</p>",
+  "meta_title": "Óculos de ciclismo | Velluto StradaPro & Chromo",
+  "meta_description": "Óculos de ciclismo Velluto para estrada e gravel: os StradaPro com lentes intercambiáveis e os Chromo fotocromáticos. UV400 em todos os modelos, 30 dias de teste sem risco."
+ },
+ "sv": {
+  "body_html": "<p>StradaPro med utbytbara glas | Chromo med fotokromiska glas | UV400 på alla modeller | 30 dagars riskfri provperiod</p>",
+  "meta_title": "Cykelglasögon | Velluto StradaPro & Chromo",
+  "meta_description": "Velluto cykelglasögon för landsväg och gravel: StradaPro med utbytbara glas och den fotokromiska Chromo. UV400 på alla modeller, 30 dagars riskfri provperiod."
+ }
+}
