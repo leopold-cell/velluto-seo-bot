@@ -7,23 +7,6 @@
       "replaced em-dashes with commas"
     ],
     "hard_issues": [
-      "[PRICE] Velluto-context price '100 USD' but config expects '149 USD' for US",
-      "[PRICE] Velluto-context price '350 USD' but config expects '149 USD' for US"
-    ],
-    "primary_keyword": "best road cycling glasses 2026",
-    "market": "US",
-    "checked_at": "2026-07-07T04:54:42.192931Z",
-    "title": "Best Road Cycling Glasses 2026: Tested on Real Rides",
-    "brief_topic": "best road cycling glasses 2026"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
       "[PRICE] Velluto-context price '99 EUR' but config expects '149 USD' for US",
       "[FACT] claims photochromic lenses — Velluto doesn't offer these",
       "[FACT] claims polarized lenses — Velluto doesn't offer these"
@@ -3396,6 +3379,21 @@
     "market": "US",
     "checked_at": "2026-12-21T06:06:48.777180Z",
     "title": "Best Winter Cycling Accessories for Road Cyclists 2027",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected 2 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[LEGAL] implies a test/review/first-hand experience that wasn't performed — no fabricated testing (§ 5/5a UWG, EU fake-review ban); reframe as an honest, spec-based buyer's guide"
+    ],
+    "primary_keyword": "best winter cycling bib tights",
+    "market": "US",
+    "checked_at": "2026-12-28T06:13:45.692235Z",
+    "title": "Best Winter Cycling Bib Tights: Fleece, Fit and Care Guide",
     "brief_topic": null
   }
 ]

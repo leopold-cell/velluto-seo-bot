@@ -8792,7 +8792,25 @@
         }
       ],
       "serps_scanned": 67
+    },
+    "2026-12-28": {
+      "aio_serps": 76,
+      "velluto_cited": 0,
+      "competitor_cited": 0,
+      "velluto_gap": 3,
+      "velluto_citation_rate": 0.0,
+      "competitor_citation_rate": 0.0,
+      "total_citations": 33,
+      "velluto_citations": 0,
+      "owned_citation_share": 0.0,
+      "top_cited_domains": [
+        {
+          "domain": "google.com",
+          "citations": 33
+        }
+      ],
+      "serps_scanned": 195
     }
   },
-  "latest": "2026-12-27"
+  "latest": "2026-12-28"
 }
