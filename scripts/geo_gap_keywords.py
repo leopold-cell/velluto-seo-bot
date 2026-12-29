@@ -77,17 +77,39 @@ _SYN = {"sunglasses": "glasses", "eyewear": "glasses", "shades": "glasses",
 def _tokens(s: str) -> set:
     """Content words, with synonyms folded so 'lightweight cycling sunglasses' and
     'lightweight cycling glasses' count as the same topic (cannibalisation)."""
-    return {_SYN.get(w, w) for w in re.findall(r"[a-z0-9]+", (s or "").lower())
-            if w not in _STOP}
+    out = set()
+    for w in re.findall(r"[a-z0-9]+", (s or "").lower()):
+        if w in _STOP:
+            continue
+        w = _SYN.get(w, w)
+        if len(w) > 4 and w.endswith("s") and not w.endswith(("ss", "ses")):
+            w = w[:-1]                    # alternatives -> alternative
+        out.add(_SYN.get(w, w))
+    return out
 
 
-def _is_dup(kw: str, existing: list[str]) -> str:
+def _published_topics() -> list[str]:
+    """Live article handles (data/content_state.json): a topic can be covered by an
+    article that was never in the keyword queue (e.g. the POC comparison)."""
+    try:
+        st = json.load(open(os.path.join(ROOT, "data", "content_state.json"), encoding="utf-8"))
+        return [u.rstrip("/").split("/")[-1].replace("-", " ") for u in (st.get("articles") or {})]
+    except Exception:
+        return []
+
+
+def _is_dup(kw: str, existing: list[str], contained: bool = False) -> str:
+    """Overlap >= DUP_OVERLAP. contained=True (live article titles, which are long):
+    the keyword's own words are (almost) all in the title."""
     a = _tokens(kw)
     if not a:
         return "empty"
     for e in existing:
         b = _tokens(e)
-        if b and len(a & b) / len(a | b) >= DUP_OVERLAP:
+        if not b:
+            continue
+        score = len(a & b) / (len(a) if contained else len(a | b))
+        if score >= (0.8 if contained else DUP_OVERLAP):
             return e
     return ""
 
@@ -172,6 +194,16 @@ def main() -> None:
     st = _load()
     today = dt.date.today()
 
+    # 0. queued keywords that duplicate a live article (checked daily, the queue may lag)
+    pub = _published_topics()
+    for a in st["added"]:
+        if a["status"] == "queued":
+            dup = _is_dup(a["keyword"], pub, contained=True)
+            if dup:
+                a["status"] = "duplicate"
+                a["duplicate_of"] = dup
+                print(f"   ⏭  aus der Queue (Artikel existiert: {dup}): {a['keyword']}")
+
     # 1. vetoes (daily)
     for v in read_vetoes(st):
         for a in st["added"]:
@@ -189,7 +221,8 @@ def main() -> None:
     from geo_gaps import collect_gaps
     gaps = collect_gaps().get("en", [])
     used = list(q._load_used())
-    existing = [k["keyword"] for k in q.EN_KEYWORDS] + used
+    existing = [k["keyword"] for k in q.EN_KEYWORDS if k.get("source") != "geo_gap"] \
+        + used + _published_topics()
     seen_q = {a["question"] for a in st["added"]} | {r["question"] for r in st["rejected"]}
     added = []
     for g in gaps:
@@ -207,7 +240,8 @@ def main() -> None:
         elif not q.is_high_intent(kw):
             reason = "keine Kaufabsicht"
         else:
-            dup = _is_dup(kw, existing + [a["keyword"] for a in added])
+            dup = (_is_dup(kw, existing + [a["keyword"] for a in added])
+                   or _is_dup(kw, _published_topics(), contained=True))
             if dup:
                 reason = (f"Thema existiert schon ('{dup}'): fehlt nicht als Artikel, "
                           "wird nur nicht zitiert")
