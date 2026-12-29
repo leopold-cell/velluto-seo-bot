@@ -1,0 +1,110 @@
+{
+ "added": [
+  {
+   "keyword": "poc alternative cycling glasses",
+   "question": "POC alternative cycling glasses",
+   "surfaces": [
+    "AI Overview"
+   ],
+   "misses": 1,
+   "runs": 1,
+   "rivals": [],
+   "added": "2026-12-29",
+   "status": "queued"
+  },
+  {
+   "keyword": "sungod vs oakley cycling glasses",
+   "question": "SunGod vs Oakley cycling glasses",
+   "surfaces": [
+    "AI Overview"
+   ],
+   "misses": 1,
+   "runs": 1,
+   "rivals": [],
+   "added": "2026-12-29",
+   "status": "queued"
+  },
+  {
+   "keyword": "affordable premium cycling sunglasses",
+   "question": "affordable premium cycling sunglasses",
+   "surfaces": [
+    "AI Overview"
+   ],
+   "misses": 1,
+   "runs": 1,
+   "rivals": [],
+   "added": "2026-12-29",
+   "status": "queued"
+  }
+ ],
+ "rejected": [
+  {
+   "date": "2026-12-29",
+   "question": "Are cheap sunglasses just as good as expensive ones?",
+   "keyword": "",
+   "reason": "kein Velluto-Produkt / keine Kaufabsicht"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "Is $200 for glasses a lot?",
+   "keyword": "",
+   "reason": "kein Velluto-Produkt / keine Kaufabsicht"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "Is $600 a lot for glasses?",
+   "keyword": "",
+   "reason": "kein Velluto-Produkt / keine Kaufabsicht"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "What are the best cycling glasses in 2026?",
+   "keyword": "best road cycling glasses",
+   "reason": "Thema existiert schon ('buy road bike glasses'): fehlt nicht als Artikel, wird nur nicht zitiert"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "What are the best lightweight cycling sunglasses?",
+   "keyword": "best lightweight cycling sunglasses",
+   "reason": "Thema existiert schon ('buy lightweight cycling glasses'): fehlt nicht als Artikel, wird nur nicht zitiert"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "What glasses are best for cycling?",
+   "keyword": "best road cycling glasses",
+   "reason": "Thema existiert schon ('buy road bike glasses'): fehlt nicht als Artikel, wird nur nicht zitiert"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "Which cycling glasses have interchangeable lenses?",
+   "keyword": "best cycling glasses interchangeable lenses",
+   "reason": "Thema existiert schon ('buy cycling glasses with interchangeable lenses'): fehlt nicht als Artikel, wird nur nicht zitiert"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "Oakley alternative cycling sunglasses",
+   "keyword": "oakley alternative cycling sunglasses",
+   "reason": "Thema existiert schon ('Oakley alternative cycling sunglasses'): fehlt nicht als Artikel, wird nur nicht zitiert"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "SunGod alternative cycling glasses",
+   "keyword": "sungod alternative cycling glasses",
+   "reason": "Thema existiert schon ('SunGod alternative cycling glasses'): fehlt nicht als Artikel, wird nur nicht zitiert"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "SunGod vs Velluto cycling glasses",
+   "keyword": "sungod vs velluto cycling glasses",
+   "reason": "Thema existiert schon ('SunGod vs Velluto cycling glasses'): fehlt nicht als Artikel, wird nur nicht zitiert"
+  },
+  {
+   "date": "2026-12-29",
+   "question": "UV400 cycling sunglasses",
+   "keyword": "uv400 cycling sunglasses",
+   "reason": "keine Kaufabsicht"
+  }
+ ],
+ "processed_mails": [],
+ "last_run": "2026-12-29"
+}

@@ -3,106 +3,6 @@
     "passed": false,
     "auto_fixes": [
       "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
-      "[PRICE] Velluto-context price '99 EUR' but config expects '149 USD' for US",
-      "[FACT] claims photochromic lenses — Velluto doesn't offer these",
-      "[FACT] claims polarized lenses — Velluto doesn't offer these"
-    ],
-    "primary_keyword": "Rudy Project alternative cycling glasses",
-    "market": "US",
-    "checked_at": "2026-07-07T05:22:17.556756Z",
-    "title": "Rudy Project Alternative Cycling Glasses 2026: StradaPro Tested",
-    "brief_topic": "Rudy Project alternative cycling glasses"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
-      "[META] title length 69 > 65"
-    ],
-    "primary_keyword": "Rudy Project alternative cycling glasses",
-    "market": "US",
-    "checked_at": "2026-07-07T05:24:45.138292Z",
-    "title": "Rudy Project Alternative Cycling Glasses 2026: StradaPro vs the Field",
-    "brief_topic": "Rudy Project alternative cycling glasses"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
-      "[PRICE] Velluto-context price '99 EUR' but config expects '149 USD' for US"
-    ],
-    "primary_keyword": "best oakley alternatives",
-    "market": "US",
-    "checked_at": "2026-07-08T04:04:10.610074Z",
-    "title": "Best Oakley Alternatives for Cyclists 2026: Real Performance",
-    "brief_topic": "best oakley alternatives"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
-      "injected 1 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
-      "[FACT] claims photochromic lenses — Velluto doesn't offer these"
-    ],
-    "primary_keyword": "best cycling glasses tour de france conditions",
-    "market": "US",
-    "checked_at": "2026-07-08T04:49:43.774215Z",
-    "title": "Best Cycling Glasses for Tour de France Conditions 2026",
-    "brief_topic": "best cycling glasses tour de france conditions"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
-      "[FACT] claims photochromic lenses — Velluto doesn't offer these"
-    ],
-    "primary_keyword": "best road cycling glasses 2026",
-    "market": "US",
-    "checked_at": "2026-07-08T04:55:21.638568Z",
-    "title": "Best Road Cycling Glasses 2026: Tested & Ranked",
-    "brief_topic": "best road cycling glasses 2026"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
-      "injected 2 related-article internal link(s)",
-      "replaced em-dashes with commas"
-    ],
-    "hard_issues": [
-      "[META] meta_description length 163 > 160",
-      "[PRICE] Velluto-context price '100 USD' but config expects '149 USD' for US",
-      "[PRICE] Velluto-context price '200 USD' but config expects '149 USD' for US"
-    ],
-    "primary_keyword": "are expensive cycling glasses worth it",
-    "market": "US",
-    "checked_at": "2026-07-09T04:06:36.756237Z",
-    "title": "Are Expensive Cycling Glasses Worth It? The Real Answer",
-    "brief_topic": "are expensive cycling glasses worth it"
-  },
-  {
-    "passed": false,
-    "auto_fixes": [
-      "injected StradaPro collection (money-page) link",
       "injected 1 related-article internal link(s)"
     ],
     "hard_issues": [
@@ -3394,6 +3294,114 @@
     "market": "US",
     "checked_at": "2026-12-28T06:13:45.692235Z",
     "title": "Best Winter Cycling Bib Tights: Fleece, Fit and Care Guide",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected StradaPro collection (money-page) link",
+      "injected 2 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[PRICE] Velluto-context price '100 EUR' but config expects '69 EUR' for US — Stelle: „…er\">Yes. Several brands offer UV400-certified road cycling glasses in the 60 to 100 EUR range. The Velluto StradaPro starts from 69 EUR and includes adjustable nose pa…“",
+      "[LEGAL] subjective superiority claim over a named competitor ('better value than X', 'superior to X', 'beats X') — § 6 UWG requires objective, verifiable comparisons; reframe as a neutral comparison or an 'alternative to X', or compare only Velluto's own measurable specs"
+    ],
+    "primary_keyword": "oakley alternatives for cyclists",
+    "market": "US",
+    "checked_at": "2026-12-29T06:42:38.257215Z",
+    "title": "Oakley Alternatives for Cyclists 2027: 7 Picks Compared",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected StradaPro collection (money-page) link",
+      "injected 2 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[PRICE] Velluto-context price '100 EUR' but config expects '69 EUR' for US — Stelle: „…style=\"padding:9px 12px;text-align:center;border-bottom:1px solid #eee;\">Under 100 EUR <td style=\"padding:9p…“",
+      "[PRICE] Velluto-context price '250 EUR' but config expects '69 EUR' for US — Stelle: „…ean, competition-oriented aesthetic. The price point is typically in the 150 to 250 EUR range, placing it in a different segment from the StradaPro.…“",
+      "[PRICE] Velluto-context price '150 EUR' but config expects '69 EUR' for US — Stelle: „…ple lens tints and a tool-free swap system. At around 30 grams and in the 80 to 150 EUR range, it competes directly with the StradaPro on price and lens flexibility. I…“",
+      "[PRICE] Velluto-context price '200 EUR' but config expects '69 EUR' for US — Stelle: „…t ImpactX are the established leaders for a reason. If you are willing to spend 200 EUR or more specifically for lens optics, the StradaPro is not competing at that le…“",
+      "[FACT] claims photochromic lenses — Stelle: „…>is the velluto chromo a photochromic alternative to the stradapro?…“"
+    ],
+    "primary_keyword": "oakley alternatives for cyclists",
+    "market": "US",
+    "checked_at": "2026-12-29T06:46:30.983604Z",
+    "title": "Oakley Alternatives for Cyclists 2027: 7 Picks Compared",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected StradaPro collection (money-page) link",
+      "injected 2 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[FACT] claims photochromic lenses — Stelle: „…>is the velluto chromo a photochromic alternative to the stradapro?…“"
+    ],
+    "primary_keyword": "oakley alternatives for cyclists",
+    "market": "US",
+    "checked_at": "2026-12-29T06:50:05.904946Z",
+    "title": "Oakley Alternatives for Cyclists 2027: 7 Picks Compared",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected StradaPro collection (money-page) link",
+      "injected 2 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[PRICE] Velluto-context price '50 EUR' but config expects '69 EUR' for US — Stelle: „…bike. It is not designed as a fashion frame. You are on a budget under 50 EUR. The StradaPro starts from 69 EUR. If that is above your current budget, there…“"
+    ],
+    "primary_keyword": "cycling glasses buying guide",
+    "market": "US",
+    "checked_at": "2026-12-29T06:54:19.013313Z",
+    "title": "Cycling Glasses Buying Guide 2027: Every Factor Ranked",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected StradaPro collection (money-page) link",
+      "injected 2 related-article internal link(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[PRICE] Velluto-context price '119 EUR' but config expects '69 EUR' for US — Stelle: „…colourways (Nero Fumo, Nero Fuoco, Bianco Lago, Bianco Viola) and is priced at 119 EUR. The Chromo is the only Velluto product with a photochromic or mirrored lens. T…“",
+      "[FACT] claims photochromic lenses — attributed to the StradaPro, which is not; only the Chromo is — Stelle: „…it is a separate product from the stradapro and is the only velluto model with a photochromic or mirrored lens…“",
+      "[FACT] claims mirrored lenses — attributed to the StradaPro, which is not; only the Chromo is — Stelle: „…separate product from the stradapro and is the only velluto model with a photochromic or mirrored lens…“"
+    ],
+    "primary_keyword": "cycling glasses buying guide",
+    "market": "US",
+    "checked_at": "2026-12-29T06:57:38.627666Z",
+    "title": "Cycling Glasses Buying Guide 2027 — Lenses, Fit & Price",
+    "brief_topic": null
+  },
+  {
+    "passed": false,
+    "auto_fixes": [
+      "injected StradaPro collection (money-page) link",
+      "injected 2 related-article internal link(s)",
+      "removed qualifier from 3 Yes/No comparison-table cell(s)",
+      "replaced em-dashes with commas"
+    ],
+    "hard_issues": [
+      "[PRICE] Velluto-context price '119 EUR' but config expects '69 EUR' for US — Stelle: „…/tr> Velluto price from 69 EUR 119 EUR 08 · Pric…“",
+      "[PRICE] Velluto-context price '120 EUR' but config expects '69 EUR' for US — Stelle: „…majority of riders, the performance-to-price ratio flattens significantly above 120 EUR. The Velluto StradaPro sits at the top of the mid-range bracket, starti…“",
+      "[FACT] claims photochromic lenses — attributed to the StradaPro, which is not; only the Chromo is — Stelle: „…feature interchangeable (stradapro) photochromic (chromo)…“",
+      "[FACT] claims polarized lenses — no Velluto product has these — Stelle: „…who this guide is not for: if you are looking for prescription lenses or polarized lenses, those options exist elsewhere in the market but are not part of the velluto ra…“",
+      "[FACT] claims prescription lenses — no Velluto product has these — Stelle: „…who this guide is not for: if you are looking for prescription lenses or polarized lenses, those options exist elsewhere in the market but are not part of th…“"
+    ],
+    "primary_keyword": "cycling glasses buying guide",
+    "market": "US",
+    "checked_at": "2026-12-29T07:01:29.551542Z",
+    "title": "Cycling Glasses Buying Guide 2027 — What Actually Matters",
     "brief_topic": null
   }
 ]

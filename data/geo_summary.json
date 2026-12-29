@@ -29,16 +29,46 @@
   "verdict": "▲ gestiegen (Intervalle überlappen nicht)",
   "last": "2026-12-25"
  },
+ "ChatGPT": {
+  "now": {
+   "generic_answers": 36,
+   "generic_cited": 0,
+   "generic_mentioned": 0,
+   "generic_visible": 0,
+   "generic_rate": 0.0,
+   "generic_ci": [
+    0.0,
+    9.64
+   ],
+   "brand_answers": 0,
+   "brand_cited": 0
+  },
+  "before": {
+   "generic_answers": 0,
+   "generic_cited": 0,
+   "generic_mentioned": 0,
+   "generic_visible": 0,
+   "generic_rate": 0.0,
+   "generic_ci": [
+    0.0,
+    0.0
+   ],
+   "brand_answers": 0,
+   "brand_cited": 0
+  },
+  "verdict": "Baseline (kein Vergleichszeitraum)",
+  "last": "2026-12-29"
+ },
  "Gemini": {
   "now": {
    "generic_answers": 288,
-   "generic_cited": 6,
+   "generic_cited": 4,
    "generic_mentioned": 0,
-   "generic_visible": 6,
-   "generic_rate": 2.08,
+   "generic_visible": 4,
+   "generic_rate": 1.39,
    "generic_ci": [
-    0.96,
-    4.47
+    0.54,
+    3.52
    ],
    "brand_answers": 0,
    "brand_cited": 0
@@ -57,6 +87,6 @@
    "brand_cited": 0
   },
   "verdict": "keine nachweisbare Veränderung",
-  "last": "2026-12-22"
+  "last": "2026-12-29"
  }
 }
