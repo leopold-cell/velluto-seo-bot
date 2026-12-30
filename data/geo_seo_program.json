@@ -53,6 +53,7 @@
   "seeding_feedback": "no replies recorded (data/seeding_feedback.json absent)",
   "changes_between_reviews": "EU+CH delivery (03.12.), winter apparel articles fixed + 4 rewritten (17.12.), press page (15.12.), 12 duplicates merged (29.12.), collection SEO text 11 languages (28.12.), 4 DE translations retargeted (29.12.), ChatGPT measurement fixed, GEO-gap keywords semi-automatic. Several changes at once: the next window cannot attribute effects to one of them.",
   "open": "buying-guide winner rewrite not yet done (retries daily); blog review step failed 30.12.",
-  "adjustment": "German-first for new glasses articles: from January every new glasses article gets a German buying keyword with DataForSEO volume as its DE target, and glasses keywords alternate with the remaining winter keywords (season starts April, articles need 6-10 weeks)."
+  "proposed_adjustment": "German-first for new glasses articles: from January every new glasses article gets a German buying keyword with DataForSEO volume as its DE target, and glasses keywords alternate with the remaining winter keywords (season starts April, articles need 6-10 weeks).",
+  "adjustment_status": "proposed, waiting for operator OK"
  }
 }
