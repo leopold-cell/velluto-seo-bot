@@ -1,7 +1,7 @@
 {
  "goal": "min. 30 SEO/GEO orders per month from season 2027",
  "started": "2026-11-04",
- "next_review": "2026-12-30",
+ "next_review": "2027-01-27",
  "rule": "Change nothing between reviews except the daily queue publishing; at the review compare the 28-day window against this baseline, then adjust once and wait another 28 days.",
  "baseline_2026-11-04": {
   "gsc_28d_clicks": 406,
@@ -37,5 +37,22 @@
   "articles_published_since_2026-11-05": 18,
   "open_issue": "Chromo 2-for-1 text still live in unmarked articles after 2026-11-30 (chromo-2-for-1-cycling-glasses-deal-what-to-know, black-friday-cycling-glasses-what-a-real-deal-looks-like)",
   "share_sessions_from_non_delivery_countries_30d": "68 % (Shopify session, 2026-11-29)"
+ },
+ "review_2_2026-12-30": {
+  "gsc_30d_clicks": 630,
+  "gsc_30d_impressions": 59858,
+  "gsc_position_last_day": 7.5,
+  "gsc_note": "vs review 1: 471 clicks / 55,036 impressions (26d). Non-brand clicks still tiny; DE 26 clicks/28d, almost all brand.",
+  "perplexity_4w": "53 of 288 = 18.4 % (14.3-23.3 %), up vs 8.7 % (intervals do not overlap)",
+  "gemini_4w": "4 of 288 = 1.4 % (0.5-3.5 %), no detectable change vs 3.5 %",
+  "chatgpt": "first measurement 29.12. (gpt-5-search-api): 0 of 36 = 0 % (0-9.6 %), baseline",
+  "ai_overviews": "0 of 37 SERPs cited",
+  "orders_2026-12_to_date": "4 orders, 0 from search or AI; 1 first visit from YouTube (review), 3 direct/unknown",
+  "articles_published_since_2026-12-02": 13,
+  "queue_open_keywords": 13,
+  "seeding_feedback": "no replies recorded (data/seeding_feedback.json absent)",
+  "changes_between_reviews": "EU+CH delivery (03.12.), winter apparel articles fixed + 4 rewritten (17.12.), press page (15.12.), 12 duplicates merged (29.12.), collection SEO text 11 languages (28.12.), 4 DE translations retargeted (29.12.), ChatGPT measurement fixed, GEO-gap keywords semi-automatic. Several changes at once: the next window cannot attribute effects to one of them.",
+  "open": "buying-guide winner rewrite not yet done (retries daily); blog review step failed 30.12.",
+  "adjustment": "German-first for new glasses articles: from January every new glasses article gets a German buying keyword with DataForSEO volume as its DE target, and glasses keywords alternate with the remaining winter keywords (season starts April, articles need 6-10 weeks)."
  }
 }

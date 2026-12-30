@@ -188,7 +188,10 @@ def article_by_handle(handle: str) -> dict | None:
     try:
         r = requests.get(
             f"https://{SHOPIFY_STORE}/admin/api/2024-01/blogs/{BLOG_ID}/articles.json",
-            params={"handle": handle, "fields": "id,title,handle"},
+            # published only: a merged (unpublished, 301'd) article still shows up in
+            # GSC for a while; rewriting its title/meta (29./30.12.) costs tokens for nothing.
+            params={"handle": handle, "fields": "id,title,handle",
+                    "published_status": "published"},
             headers=HEADERS, timeout=20)
         arts = r.json().get("articles", [])
         return arts[0] if arts else None
