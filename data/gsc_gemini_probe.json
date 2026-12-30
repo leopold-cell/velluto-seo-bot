@@ -1,60 +1,60 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "types": {
   "web": {
    "ok": true,
-   "clicks": 345,
-   "impressions": 25342,
+   "clicks": 353,
+   "impressions": 24468,
    "top_pages": [
     [
      "https://velluto-shop.com/de/products/velluto-night-glow-led-valve-caps",
-     43,
-     1598
+     40,
+     1540
     ],
     [
      "https://velluto-shop.com/",
      34,
-     1310
+     1322
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
      31,
-     1238
+     1254
     ],
     [
      "https://velluto-shop.com/de",
-     24,
-     439
+     28,
+     445
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
-     22,
-     11985
+     23,
+     11586
+    ],
+    [
+     "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-winter-riding-2027-complete-guide",
+     17,
+     370
     ],
     [
      "https://velluto-shop.com/de/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
      17,
-     547
-    ],
-    [
-     "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
-     15,
-     639
+     541
     ],
     [
      "https://velluto-shop.com/blogs/velluto-the-magazine/burning-eyes-when-cycling-causes-and-fixes",
-     14,
-     1255
+     15,
+     1305
     ],
     [
-     "https://velluto-shop.com/blogs/velluto-the-magazine/best-cycling-glasses-for-winter-riding-2027-complete-guide",
-     13,
-     324
+     "https://velluto-shop.com/es/blogs/velluto-the-magazine/best-oakley-alternatives-for-cyclists-2026",
+     14,
+     654
     ],
     [
      "https://velluto-shop.com/es/blogs/velluto-the-magazine/cycling-glasses-for-narrow-faces-2026-the-complete-buyers-guide",
-     12,
-     245
+     13,
+     251
     ]
    ]
   },
@@ -110,12 +110,12 @@
   [
    "TRANSLATED_RESULT",
    1,
-   37
+   36
   ],
   [
    "PRODUCT_SNIPPETS",
-   45,
-   2303
+   43,
+   2335
   ]
  ],
  "found": []

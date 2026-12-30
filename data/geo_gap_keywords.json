@@ -10,7 +10,8 @@
    "runs": 1,
    "rivals": [],
    "added": "2026-12-29",
-   "status": "queued"
+   "status": "duplicate",
+   "duplicate_of": "poc cycling glasses vs budget alternatives honest 2026 guide"
   },
   {
    "keyword": "sungod vs oakley cycling glasses",
@@ -105,6 +106,8 @@
    "reason": "keine Kaufabsicht"
   }
  ],
- "processed_mails": [],
+ "processed_mails": [
+  "<CAJTG5uWHVva+PBMzBfSTiHy8A8pCzZmy5SbU=j6uB5C69VWbig@mail.gmail.com>"
+ ],
  "last_run": "2026-12-29"
 }
