@@ -65,9 +65,16 @@ def check_anthropic():
         return ("Anthropic (Captions/Artikel)", OK, "Key gültig")
     except Exception as e:
         msg = str(e)
-        if "401" in msg or "authentication" in msg.lower() or "invalid" in msg.lower():
+        low = msg.lower()
+        # Checked FIRST: an empty balance comes back as a 400 "invalid_request_error",
+        # which the 'invalid' rule below used to report as a dead key (30.12.2026).
+        if "credit balance" in low or "billing" in low:
+            return ("Anthropic (Captions/Artikel)", FAIL,
+                    "Guthaben aufgebraucht: Artikel, Übersetzungen und Reviews laufen nicht. "
+                    "Aufladen unter console.anthropic.com → Plans & Billing")
+        if "401" in msg or "authentication" in low or "invalid x-api-key" in low:
             return ("Anthropic (Captions/Artikel)", FAIL, "Key ungültig/abgelaufen — erneuern")
-        if "429" in msg or "credit" in msg.lower() or "quota" in msg.lower():
+        if "429" in msg or "credit" in low or "quota" in low:
             return ("Anthropic (Captions/Artikel)", WARN, "Rate/Guthaben-Limit — Guthaben prüfen")
         return ("Anthropic (Captions/Artikel)", WARN, f"Check unklar: {msg[:120]}")
 
