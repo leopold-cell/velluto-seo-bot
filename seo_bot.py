@@ -3352,6 +3352,15 @@ def main():
         else:
             STRONG_SIGNAL_SCORE = 90       # only the strongest signals off-season
             MAX_EXTRA_ACTIONS   = 1
+        try:   # operator cap (publishing_rules.yml content.max_extra_articles), 0 = off
+            import yaml as _yaml
+            _cap = ((_yaml.safe_load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                     "config", "publishing_rules.yml"), encoding="utf-8")) or {})
+                    .get("content") or {}).get("max_extra_articles")
+            if _cap is not None:
+                MAX_EXTRA_ACTIONS = min(MAX_EXTRA_ACTIONS, int(_cap))
+        except Exception:
+            pass
         print(f"   Season mode: {'PEAK (front-load)' if _peak_season else 'off-season (conserve)'} "
               f"— extra-article cap {MAX_EXTRA_ACTIONS}, signal ≥{STRONG_SIGNAL_SCORE}")
         try:
