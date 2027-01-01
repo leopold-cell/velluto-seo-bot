@@ -2,32 +2,32 @@
  "Perplexity": {
   "now": {
    "generic_answers": 288,
-   "generic_cited": 46,
+   "generic_cited": 42,
    "generic_mentioned": 7,
-   "generic_visible": 53,
-   "generic_rate": 18.4,
+   "generic_visible": 49,
+   "generic_rate": 17.01,
    "generic_ci": [
-    14.35,
-    23.28
+    13.12,
+    21.78
    ],
    "brand_answers": 0,
    "brand_cited": 0
   },
   "before": {
    "generic_answers": 288,
-   "generic_cited": 24,
-   "generic_mentioned": 1,
-   "generic_visible": 25,
-   "generic_rate": 8.68,
+   "generic_cited": 36,
+   "generic_mentioned": 3,
+   "generic_visible": 39,
+   "generic_rate": 13.54,
    "generic_ci": [
-    5.95,
-    12.5
+    10.07,
+    17.98
    ],
    "brand_answers": 0,
    "brand_cited": 0
   },
-  "verdict": "▲ gestiegen (Intervalle überlappen nicht)",
-  "last": "2026-12-25"
+  "verdict": "keine nachweisbare Veränderung",
+  "last": "2027-01-01"
  },
  "ChatGPT": {
   "now": {
