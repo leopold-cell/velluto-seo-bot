@@ -51,6 +51,9 @@ step "geo summary (daily)"        python3 scripts/geo_summary.py
 # GEO gaps -> keyword queue, semi-automatic: max 3 keywords per week, filtered by the queue
 # rules; operator strikes one by replying "streichen <keyword>" to the daily report.
 step "geo gap keywords (7d gate)"  python3 scripts/geo_gap_keywords.py
+# Content pruning audit (weekly, REPORT ONLY): keep / improve / merge / prune per article,
+# 90-day GSC. Output data/content_pruning.json + docs/content_pruning.md; a human decides.
+step "content pruning audit (7d gate)" python3 scripts/content_pruning.py
 step "legal watchdog (7d gate)"    python3 scripts/legal_watchdog.py
 step "gsc gemini probe"            python3 scripts/gsc_gemini_probe.py
 step "gsc long queries (7d gate)"  python3 scripts/gsc_long_queries.py
