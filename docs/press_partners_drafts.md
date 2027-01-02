@@ -69,3 +69,7 @@ Bewusst NICHT drin: keine Sterne/Siegel, kein „unabhängiger Test“, kein „
 - Footer-Link „Press & partners“ gesetzt (Menu footer), Titel in allen 10 Sprachen übersetzt.
 - agents.md: Abschnitt „Press and reviews“ live; llms.txt: Index-Zeile live.
 - Geprüft: Transparenzhinweis sichtbar, YouTube über youtube-nocookie, keine Höhenmeter, kein Sport 2000, kein „unabhängig“.
+
+## Backlink live (02.01.2027)
+- volhardingcyclingteam.com, Bereich „Sponsors & Partners“: Velluto-Logo verlinkt auf https://velluto-shop.com/ (folgt, kein nofollow/sponsored).
+  Bild-Alt-Text leer → Google sieht keinen Ankertext. Bitte an das Team: alt="Velluto" ergänzen.
